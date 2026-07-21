@@ -1,0 +1,6 @@
+stage,rows
+raw FreeSurfer visits,10526
+labeled visits before scan dedupe,8519
+clean labeled visits,8516
+unlabeled exclusions,2007
+duplicate-scan exclusions,3

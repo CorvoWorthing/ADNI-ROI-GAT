@@ -1,0 +1,9 @@
+file,purpose
+labeled_visits_clean.csv,去重后的有标签访问级数据
+subject_first_scan.csv,每名受试者最早扫描的未标准化主数据
+subject_first_scan_scaled.csv,训练集参数标准化后的主数据
+rid_splits_seed42.csv,固定 RID 切分
+feature_scaler_train.csv,训练集标准化参数
+roi_feature_schema.csv,ROI 特征与半球映射
+exclusion_log.csv,无标签与重复扫描排除记录
+cleaning_summary.csv,清理阶段行数统计

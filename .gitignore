@@ -1,0 +1,5 @@
+# Locally retained source data; do not add to version control.
+Data/Raw_data/
+
+# macOS metadata
+.DS_Store
