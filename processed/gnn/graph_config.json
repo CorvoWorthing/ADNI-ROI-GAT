@@ -1,0 +1,12 @@
+{
+  "num_nodes": 94,
+  "input_dim": 52,
+  "num_classes": 3,
+  "k_neighbors": 4,
+  "graph_rule": "bilateral homologue edges plus training-only within-hemisphere top-k volume correlations",
+  "label_mapping": {
+    "CN": 0,
+    "MCI": 1,
+    "AD": 2
+  }
+}

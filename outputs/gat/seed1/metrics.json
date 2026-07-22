@@ -1,0 +1,138 @@
+{
+  "model": "gat",
+  "seed": 1,
+  "device": "cpu",
+  "best_epoch": 39,
+  "best_valid_macro_f1": 0.6313346514910115,
+  "valid_loss": 0.8329255713356866,
+  "test_loss": 0.8023620625049019,
+  "valid_metrics": {
+    "accuracy": 0.642512077294686,
+    "balanced_accuracy": 0.6596203958138919,
+    "macro_f1": 0.6313346514910115,
+    "weighted_f1": 0.6338468413903333,
+    "confusion_matrix": [
+      [
+        142,
+        33,
+        6
+      ],
+      [
+        64,
+        81,
+        29
+      ],
+      [
+        7,
+        9,
+        43
+      ]
+    ],
+    "classification_report": {
+      "CN": {
+        "precision": 0.6666666666666666,
+        "recall": 0.7845303867403315,
+        "f1-score": 0.7208121827411168,
+        "support": 181.0
+      },
+      "MCI": {
+        "precision": 0.6585365853658537,
+        "recall": 0.46551724137931033,
+        "f1-score": 0.5454545454545454,
+        "support": 174.0
+      },
+      "AD": {
+        "precision": 0.5512820512820513,
+        "recall": 0.7288135593220338,
+        "f1-score": 0.6277372262773723,
+        "support": 59.0
+      },
+      "accuracy": 0.642512077294686,
+      "macro avg": {
+        "precision": 0.6254951011048572,
+        "recall": 0.6596203958138919,
+        "f1-score": 0.6313346514910115,
+        "support": 414.0
+      },
+      "weighted avg": {
+        "precision": 0.6468059747487107,
+        "recall": 0.642512077294686,
+        "f1-score": 0.6338468413903333,
+        "support": 414.0
+      }
+    },
+    "macro_ovr_roc_auc": 0.7621389497968432
+  },
+  "test_metrics": {
+    "accuracy": 0.5531400966183575,
+    "balanced_accuracy": 0.5548367386990402,
+    "macro_f1": 0.5249631071985559,
+    "weighted_f1": 0.5273243129854125,
+    "confusion_matrix": [
+      [
+        146,
+        35,
+        0
+      ],
+      [
+        89,
+        49,
+        36
+      ],
+      [
+        1,
+        24,
+        34
+      ]
+    ],
+    "classification_report": {
+      "CN": {
+        "precision": 0.6186440677966102,
+        "recall": 0.8066298342541437,
+        "f1-score": 0.7002398081534772,
+        "support": 181.0
+      },
+      "MCI": {
+        "precision": 0.4537037037037037,
+        "recall": 0.28160919540229884,
+        "f1-score": 0.3475177304964539,
+        "support": 174.0
+      },
+      "AD": {
+        "precision": 0.4857142857142857,
+        "recall": 0.576271186440678,
+        "f1-score": 0.5271317829457365,
+        "support": 59.0
+      },
+      "accuracy": 0.5531400966183575,
+      "macro avg": {
+        "precision": 0.5193540190715332,
+        "recall": 0.5548367386990402,
+        "f1-score": 0.5249631071985559,
+        "support": 414.0
+      },
+      "weighted avg": {
+        "precision": 0.5303772066975211,
+        "recall": 0.5531400966183575,
+        "f1-score": 0.5273243129854125,
+        "support": 414.0
+      }
+    },
+    "macro_ovr_roc_auc": 0.7363077046582389
+  },
+  "class_counts_train": [
+    845,
+    812,
+    275
+  ],
+  "class_weights": [
+    0.762130177514793,
+    0.7931034482758621,
+    2.341818181818182
+  ],
+  "num_nodes": 94,
+  "input_dim": 52,
+  "directed_edges_used": 750,
+  "output_dir": "F:\\9444project\\ADNI-ROI-GAT\\outputs\\gat\\seed1",
+  "parameter_dir": "F:\\9444project\\ADNI-ROI-GAT\\processed\\gat\\seed1"
+}

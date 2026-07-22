@@ -1,0 +1,138 @@
+{
+  "model": "graphsage_mean",
+  "seed": 42,
+  "device": "cpu",
+  "best_epoch": 80,
+  "best_valid_macro_f1": 0.6014323188865137,
+  "valid_loss": 0.946147328413627,
+  "test_loss": 0.8809789879886425,
+  "valid_metrics": {
+    "accuracy": 0.6183574879227053,
+    "balanced_accuracy": 0.6244159500921888,
+    "macro_f1": 0.6014323188865137,
+    "weighted_f1": 0.5927437946221226,
+    "confusion_matrix": [
+      [
+        157,
+        20,
+        4
+      ],
+      [
+        94,
+        60,
+        20
+      ],
+      [
+        10,
+        10,
+        39
+      ]
+    ],
+    "classification_report": {
+      "CN": {
+        "precision": 0.6015325670498084,
+        "recall": 0.8674033149171271,
+        "f1-score": 0.7104072398190046,
+        "support": 181.0
+      },
+      "MCI": {
+        "precision": 0.6666666666666666,
+        "recall": 0.3448275862068966,
+        "f1-score": 0.45454545454545453,
+        "support": 174.0
+      },
+      "AD": {
+        "precision": 0.6190476190476191,
+        "recall": 0.6610169491525424,
+        "f1-score": 0.639344262295082,
+        "support": 59.0
+      },
+      "accuracy": 0.6183574879227053,
+      "macro avg": {
+        "precision": 0.629082284254698,
+        "recall": 0.6244159500921888,
+        "f1-score": 0.6014323188865137,
+        "support": 414.0
+      },
+      "weighted avg": {
+        "precision": 0.6314038747821856,
+        "recall": 0.6183574879227053,
+        "f1-score": 0.5927437946221226,
+        "support": 414.0
+      }
+    },
+    "macro_ovr_roc_auc": 0.7535427549704211
+  },
+  "test_metrics": {
+    "accuracy": 0.5652173913043478,
+    "balanced_accuracy": 0.5478493078584783,
+    "macro_f1": 0.506216283083179,
+    "weighted_f1": 0.5129359361353358,
+    "confusion_matrix": [
+      [
+        168,
+        13,
+        0
+      ],
+      [
+        106,
+        36,
+        32
+      ],
+      [
+        3,
+        26,
+        30
+      ]
+    ],
+    "classification_report": {
+      "CN": {
+        "precision": 0.6064981949458483,
+        "recall": 0.9281767955801105,
+        "f1-score": 0.7336244541484717,
+        "support": 181.0
+      },
+      "MCI": {
+        "precision": 0.48,
+        "recall": 0.20689655172413793,
+        "f1-score": 0.2891566265060241,
+        "support": 174.0
+      },
+      "AD": {
+        "precision": 0.4838709677419355,
+        "recall": 0.5084745762711864,
+        "f1-score": 0.49586776859504134,
+        "support": 59.0
+      },
+      "accuracy": 0.5652173913043478,
+      "macro avg": {
+        "precision": 0.5234563875625946,
+        "recall": 0.5478493078584783,
+        "f1-score": 0.506216283083179,
+        "support": 414.0
+      },
+      "weighted avg": {
+        "precision": 0.5358564260434124,
+        "recall": 0.5652173913043478,
+        "f1-score": 0.5129359361353358,
+        "support": 414.0
+      }
+    },
+    "macro_ovr_roc_auc": 0.7346631475410246
+  },
+  "class_counts_train": [
+    845,
+    812,
+    275
+  ],
+  "class_weights": [
+    0.762130177514793,
+    0.7931034482758621,
+    2.341818181818182
+  ],
+  "num_nodes": 94,
+  "input_dim": 52,
+  "directed_edges_used": 656,
+  "output_dir": "F:\\9444project\\ADNI-ROI-GAT\\outputs\\graphsage_mean\\seed42",
+  "parameter_dir": "F:\\9444project\\ADNI-ROI-GAT\\processed\\graphsage_mean\\seed42"
+}
