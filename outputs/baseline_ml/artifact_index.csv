@@ -1,0 +1,10 @@
+path,purpose
+outputs/baseline_ml/metrics_all_splits.csv,train/valid/test metrics for all models
+outputs/baseline_ml/metrics_test_comparison.csv,test-set comparison table
+outputs/baseline_ml/predictions_all_models.csv,per-subject predictions and probabilities
+outputs/baseline_ml/hyperparameter_search_valid.csv,validation-set hyperparameter search log
+outputs/baseline_ml/confusion_matrix_*_test.csv,numeric confusion matrices
+outputs/baseline_ml/confusion_matrix_*_test.png,confusion matrix figures
+processed/baseline_ml/selected_hyperparameters.json,selected hyperparameters and metadata
+processed/baseline_ml/feature_list.csv,ROI feature column order used by models
+processed/baseline_ml/*.joblib,serialized fitted models
