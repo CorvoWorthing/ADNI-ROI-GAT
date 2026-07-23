@@ -1,0 +1,2 @@
+Model,Test Accuracy,Macro-ACC,Macro-F1,Macro Recall,Cohen Kappa,Parameters
+MLP,0.5435,0.5592,0.525,0.5592,0.269,38019
