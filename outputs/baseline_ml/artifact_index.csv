@@ -1,10 +1,16 @@
 path,purpose
+outputs/baseline_ml/metrics_summary_test.csv,"final test summary: macro-acc, accuracy, macro-F1, recall, kappa, parameters"
+outputs/baseline_ml/parameters_selected.csv,selected hyperparameters for each model
+outputs/baseline_ml/final_results_report.ipynb,ipynb report with final summary table and related figures
 outputs/baseline_ml/metrics_all_splits.csv,train/valid/test metrics for all models
-outputs/baseline_ml/metrics_test_comparison.csv,test-set comparison table
+outputs/baseline_ml/metrics_test_comparison.csv,detailed test-set comparison table
 outputs/baseline_ml/predictions_all_models.csv,per-subject predictions and probabilities
 outputs/baseline_ml/hyperparameter_search_valid.csv,validation-set hyperparameter search log
 outputs/baseline_ml/confusion_matrix_*_test.csv,numeric confusion matrices
 outputs/baseline_ml/confusion_matrix_*_test.png,confusion matrix figures
+outputs/baseline_ml/learning_curves_all.png,combined learning/convergence curves for all models
+outputs/baseline_ml/learning_curve_*.png,per-model learning/convergence curve figures
+outputs/baseline_ml/learning_curve_*.csv,numeric history behind each learning curve
 processed/baseline_ml/selected_hyperparameters.json,selected hyperparameters and metadata
 processed/baseline_ml/feature_list.csv,ROI feature column order used by models
 processed/baseline_ml/*.joblib,serialized fitted models
