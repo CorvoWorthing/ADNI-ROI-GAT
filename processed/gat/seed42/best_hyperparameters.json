@@ -16,7 +16,7 @@
   "num_workers": 0,
   "device": "auto",
   "best_epoch": 46,
-  "best_valid_macro_f1": 0.6432325118024018,
+  "best_valid_macro_f1": 0.6466840400575115,
   "class_weights": [
     0.762130177514793,
     0.7931034482758621,

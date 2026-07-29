@@ -15,8 +15,8 @@
   "attention_dropout": 0.2,
   "num_workers": 0,
   "device": "auto",
-  "best_epoch": 80,
-  "best_valid_macro_f1": 0.6014323188865137,
+  "best_epoch": 64,
+  "best_valid_macro_f1": 0.6233650646234811,
   "class_weights": [
     0.762130177514793,
     0.7931034482758621,

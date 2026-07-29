@@ -1,0 +1,4 @@
+,pred_CN,pred_MCI,pred_AD
+true_CN,163,18,0
+true_MCI,101,47,26
+true_AD,5,28,26
