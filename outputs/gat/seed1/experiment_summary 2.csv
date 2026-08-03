@@ -1,0 +1,9 @@
+indicator,test_value_or_file
+Learning convergence curve,learning_convergence_curve.png
+Confusion matrix,confusion_matrix.png
+Macro Accuracy,0.5548367386990402
+Test Accuracy,0.5531400966183575
+Macro-F1,0.5249631071985559
+Recall (Macro),0.5548367386990402
+Cohen's Kappa,0.2757994667070103
+Parameters (Trainable),16515

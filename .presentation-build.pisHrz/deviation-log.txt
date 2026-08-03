@@ -1,0 +1,11 @@
+Intentional deviations from the copied source slides
+
+- Slides 1–11: stale proposal-stage content is rewritten as final validation-stage content; original font and structural layout are preserved.
+- Slides 2–7: old presenter labels and source-template captions are deleted because they identify different presenters or obsolete content. Slide numbers are retained.
+- Slide 4: the original literature timeline remains, but its labels are rewritten around reproducibility and fair comparison. Supporting sources are placed in speaker notes.
+- Slide 6: original full-data counts are replaced by the frozen development-split counts (1,932 train; 414 validation; three classes), because these are the actual counts relevant to the reported validation results.
+- Slide 9: “GATv2” is removed from the comparison framing. The copied comparison flow now distinguishes the matched 94 x 56 neural comparison from the separate 193-feature tabular reference.
+- Slide 10: the original risk-control grid becomes the validation-claim boundary. It states the selected GAT validation result and that final-test data remain unread.
+- Slide 11: the copied conclusion cards become a final result and handoff slide. No test result is asserted.
+
+No new slides, template rebuilds, font substitutions, or replacement images are used.

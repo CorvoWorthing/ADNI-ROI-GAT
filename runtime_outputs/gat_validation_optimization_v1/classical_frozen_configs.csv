@@ -1,0 +1,4 @@
+model,params,valid_macro_f1,valid_mci_f1,n_features
+svm,"{""C"": 0.5, ""gamma"": ""scale""}",0.6383290251250232,0.5775075987841946,193
+random_forest,"{""max_depth"": 12, ""n_estimators"": 200}",0.6313055399105103,0.56875,193
+xgboost,"{""learning_rate"": 0.05, ""max_depth"": 5}",0.5880395461817695,0.5373134328358209,193

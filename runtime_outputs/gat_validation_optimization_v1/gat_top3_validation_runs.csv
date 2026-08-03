@@ -1,0 +1,10 @@
+candidate_rank,seed,valid_macro_f1,valid_mci_f1,parameters,best_epoch,model_name,k_neighbors,hidden_dim,dropout,attention_dropout,residual,feature_variant,graph_variant,covariance_edge_dropout,loss_name,focal_gamma,mci_weight_multiplier,learning_rate,weight_decay,epochs,patience,batch_size,run_label
+1,1,0.6311830918040687,0.5035971223021583,16771,42,gat_candidate,4,64,0.3,0.1,False,enhanced56,combined,0.0,weighted_ce,0.0,1.0,0.0007,0.0005,200,25,64,top_1
+1,42,0.6277845611178945,0.4981684981684982,16771,29,gat_candidate,4,64,0.3,0.1,False,enhanced56,combined,0.0,weighted_ce,0.0,1.0,0.0007,0.0005,200,25,64,top_1
+1,2026,0.628410972568239,0.5284280936454849,16771,43,gat_candidate,4,64,0.3,0.1,False,enhanced56,combined,0.0,weighted_ce,0.0,1.0,0.0007,0.0005,200,25,64,top_1
+2,1,0.6285023220507091,0.4696969696969697,19843,41,gat_candidate,4,64,0.3,0.1,True,base52,combined,0.0,weighted_ce,0.0,1.0,0.0007,0.0005,200,25,64,top_2
+2,42,0.628833412522437,0.55625,19843,51,gat_candidate,4,64,0.3,0.1,True,base52,combined,0.0,weighted_ce,0.0,1.0,0.0007,0.0005,200,25,64,top_2
+2,2026,0.6496942756348316,0.5498281786941581,19843,20,gat_candidate,4,64,0.3,0.1,True,base52,combined,0.0,weighted_ce,0.0,1.0,0.0007,0.0005,200,25,64,top_2
+3,1,0.6332630733714745,0.5333333333333333,20355,23,gat_candidate,2,64,0.3,0.1,True,enhanced56,combined,0.0,weighted_ce,0.0,1.0,0.0007,0.0005,200,25,64,top_3
+3,42,0.6246086243418943,0.5035460992907801,20355,35,gat_candidate,2,64,0.3,0.1,True,enhanced56,combined,0.0,weighted_ce,0.0,1.0,0.0007,0.0005,200,25,64,top_3
+3,2026,0.6138886156469278,0.4782608695652174,20355,50,gat_candidate,2,64,0.3,0.1,True,enhanced56,combined,0.0,weighted_ce,0.0,1.0,0.0007,0.0005,200,25,64,top_3

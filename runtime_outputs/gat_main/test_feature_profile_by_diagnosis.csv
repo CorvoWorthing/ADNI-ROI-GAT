@@ -1,0 +1,4 @@
+diagnosis,mean_abs_cn_volume_deviation,mean_abs_cn_thickness_deviation,mean_abs_bilateral_volume_difference,mean_abs_bilateral_thickness_difference
+AD,0.9294152,0.84798265,0.61152846,0.5288652
+CN,0.8074154,0.5666136,0.5379093,0.43161035
+MCI,0.8089832,0.633786,0.56044096,0.46437657

@@ -1,0 +1,5 @@
+model,params,valid_macro_f1,valid_mci_f1,n_features
+logistic_regression,"{""C"": 0.1, ""l1_ratio"": 0, ""solver"": ""lbfgs""}",0.6050111013984588,0.5283018867924528,193
+svm,"{""C"": 0.5, ""gamma"": ""scale"", ""kernel"": ""rbf""}",0.6383290251250232,0.5775075987841946,193
+random_forest,"{""max_depth"": 12, ""min_samples_leaf"": 2, ""n_estimators"": 200}",0.6313055399105103,0.56875,193
+xgboost,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.05, ""max_depth"": 5, ""n_estimators"": 300, ""subsample"": 0.9}",0.5880395461817695,0.5373134328358209,193

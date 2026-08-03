@@ -1,0 +1,2 @@
+Model,Test Accuracy,Macro-ACC,Macro-F1,Macro Recall,Cohen Kappa,Parameters
+GCN,0.5338,0.5159,0.4738,0.5159,0.2337,4515

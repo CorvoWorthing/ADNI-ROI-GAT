@@ -1,0 +1,188 @@
+{
+  "sourcePptx": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/doc/COMP9444_Presentation_TeamName.pptx",
+  "workspace": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz",
+  "outDir": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect",
+  "generatedAt": "2026-07-29T17:55:05.130Z",
+  "slideCount": 11,
+  "slideArtifacts": [
+    {
+      "slide": 1,
+      "previewPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/source-slides/source-slide-01.png",
+      "previewRelativePath": "template-inspect/source-slides/source-slide-01.png",
+      "layoutPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/layouts/source-slide-01.layout.json",
+      "layoutRelativePath": "template-inspect/layouts/source-slide-01.layout.json"
+    },
+    {
+      "slide": 2,
+      "previewPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/source-slides/source-slide-02.png",
+      "previewRelativePath": "template-inspect/source-slides/source-slide-02.png",
+      "layoutPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/layouts/source-slide-02.layout.json",
+      "layoutRelativePath": "template-inspect/layouts/source-slide-02.layout.json"
+    },
+    {
+      "slide": 3,
+      "previewPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/source-slides/source-slide-03.png",
+      "previewRelativePath": "template-inspect/source-slides/source-slide-03.png",
+      "layoutPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/layouts/source-slide-03.layout.json",
+      "layoutRelativePath": "template-inspect/layouts/source-slide-03.layout.json"
+    },
+    {
+      "slide": 4,
+      "previewPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/source-slides/source-slide-04.png",
+      "previewRelativePath": "template-inspect/source-slides/source-slide-04.png",
+      "layoutPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/layouts/source-slide-04.layout.json",
+      "layoutRelativePath": "template-inspect/layouts/source-slide-04.layout.json"
+    },
+    {
+      "slide": 5,
+      "previewPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/source-slides/source-slide-05.png",
+      "previewRelativePath": "template-inspect/source-slides/source-slide-05.png",
+      "layoutPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/layouts/source-slide-05.layout.json",
+      "layoutRelativePath": "template-inspect/layouts/source-slide-05.layout.json"
+    },
+    {
+      "slide": 6,
+      "previewPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/source-slides/source-slide-06.png",
+      "previewRelativePath": "template-inspect/source-slides/source-slide-06.png",
+      "layoutPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/layouts/source-slide-06.layout.json",
+      "layoutRelativePath": "template-inspect/layouts/source-slide-06.layout.json"
+    },
+    {
+      "slide": 7,
+      "previewPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/source-slides/source-slide-07.png",
+      "previewRelativePath": "template-inspect/source-slides/source-slide-07.png",
+      "layoutPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/layouts/source-slide-07.layout.json",
+      "layoutRelativePath": "template-inspect/layouts/source-slide-07.layout.json"
+    },
+    {
+      "slide": 8,
+      "previewPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/source-slides/source-slide-08.png",
+      "previewRelativePath": "template-inspect/source-slides/source-slide-08.png",
+      "layoutPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/layouts/source-slide-08.layout.json",
+      "layoutRelativePath": "template-inspect/layouts/source-slide-08.layout.json"
+    },
+    {
+      "slide": 9,
+      "previewPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/source-slides/source-slide-09.png",
+      "previewRelativePath": "template-inspect/source-slides/source-slide-09.png",
+      "layoutPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/layouts/source-slide-09.layout.json",
+      "layoutRelativePath": "template-inspect/layouts/source-slide-09.layout.json"
+    },
+    {
+      "slide": 10,
+      "previewPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/source-slides/source-slide-10.png",
+      "previewRelativePath": "template-inspect/source-slides/source-slide-10.png",
+      "layoutPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/layouts/source-slide-10.layout.json",
+      "layoutRelativePath": "template-inspect/layouts/source-slide-10.layout.json"
+    },
+    {
+      "slide": 11,
+      "previewPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/source-slides/source-slide-11.png",
+      "previewRelativePath": "template-inspect/source-slides/source-slide-11.png",
+      "layoutPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/layouts/source-slide-11.layout.json",
+      "layoutRelativePath": "template-inspect/layouts/source-slide-11.layout.json"
+    }
+  ],
+  "inspectPath": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/template-inspect.ndjson",
+  "inspectRelativePath": "template-inspect/template-inspect.ndjson",
+  "inspectTruncated": true,
+  "inspectMetadata": {
+    "revision": "eko4c1",
+    "target": {
+      "id": "pr/l7h1bc"
+    },
+    "kind": {
+      "requested": "slide,textbox,shape,image,table,chart",
+      "tokens": [
+        "slide",
+        "textbox",
+        "shape",
+        "image",
+        "table",
+        "chart"
+      ]
+    },
+    "include": {
+      "tokens": []
+    },
+    "exclude": {
+      "tokens": []
+    },
+    "notices": []
+  },
+  "extractedMedia": [
+    {
+      "entry": "ppt/media/image2.emf",
+      "path": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/assets/ppt/media/image2.emf",
+      "relativePath": "template-inspect/assets/ppt/media/image2.emf",
+      "bytes": 544788
+    },
+    {
+      "entry": "ppt/media/image3.png",
+      "path": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/assets/ppt/media/image3.png",
+      "relativePath": "template-inspect/assets/ppt/media/image3.png",
+      "bytes": 1049022
+    },
+    {
+      "entry": "ppt/media/image4.jpeg",
+      "path": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/assets/ppt/media/image4.jpeg",
+      "relativePath": "template-inspect/assets/ppt/media/image4.jpeg",
+      "bytes": 7821505
+    },
+    {
+      "entry": "ppt/media/image10.png",
+      "path": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/assets/ppt/media/image10.png",
+      "relativePath": "template-inspect/assets/ppt/media/image10.png",
+      "bytes": 205596
+    },
+    {
+      "entry": "ppt/media/image9.png",
+      "path": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/assets/ppt/media/image9.png",
+      "relativePath": "template-inspect/assets/ppt/media/image9.png",
+      "bytes": 125634
+    },
+    {
+      "entry": "ppt/media/image8.png",
+      "path": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/assets/ppt/media/image8.png",
+      "relativePath": "template-inspect/assets/ppt/media/image8.png",
+      "bytes": 71944
+    },
+    {
+      "entry": "ppt/media/image7.png",
+      "path": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/assets/ppt/media/image7.png",
+      "relativePath": "template-inspect/assets/ppt/media/image7.png",
+      "bytes": 331331
+    },
+    {
+      "entry": "ppt/media/image6.png",
+      "path": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/assets/ppt/media/image6.png",
+      "relativePath": "template-inspect/assets/ppt/media/image6.png",
+      "bytes": 173400
+    },
+    {
+      "entry": "ppt/media/image1.emf",
+      "path": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/assets/ppt/media/image1.emf",
+      "relativePath": "template-inspect/assets/ppt/media/image1.emf",
+      "bytes": 914468
+    },
+    {
+      "entry": "ppt/media/image5.png",
+      "path": "/Users/corvoworting/Documents/course/comp9444/Project/ADNI-ROI-GAT/.presentation-build.pisHrz/template-inspect/assets/ppt/media/image5.png",
+      "relativePath": "template-inspect/assets/ppt/media/image5.png",
+      "bytes": 64931
+    }
+  ],
+  "fonts": [
+    "+mj-lt",
+    "+mn-lt",
+    "Arial",
+    "Calibri",
+    "Calibri Light"
+  ],
+  "packageParts": {
+    "mediaCount": 10,
+    "slideXmlCount": 11,
+    "chartCount": 0,
+    "tableSlideCount": 0
+  }
+}

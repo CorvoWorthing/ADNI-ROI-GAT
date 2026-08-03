@@ -1,0 +1,221 @@
+{"kind":"deck","id":"pr/x3o87w","name":"Deck"}
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster1.xml","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout1.xml","name":"Title Slide","type":"title"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout2.xml","name":"1_Two Content"}
+{"kind":"slide","id":"sl/pdv5nv","slide":1,"title":"Graph Attention Network for Alzheimer's Disease Stage Classification Using AD...","textShapes":3}
+{"kind":"textbox","id":"sh/a9obuho7","slide":1,"name":"TextBox 1","text":"Graph Attention Network for Alzheimer's Disease Stage Classification Using ADNI FreeSurfer-Derived Brain ROI Features","textPreview":"Graph Attention Network for Alzheimer's Disease Stage Classification Using ADNI FreeSurfer-Derived Brain ROI Features","textChars":117,"textLines":1,"bbox":[-8.24,180.67,590.29,358.67]}
+{"kind":"textbox","id":"sh/baxc3mps","slide":1,"name":"TextBox 2","text":"Team: We need more GPUs","textPreview":"Team: We need more GPUs","textChars":23,"textLines":1,"bbox":[583.1,286.71,696.9,74.32]}
+{"kind":"textbox","id":"sh/do361o3a","slide":1,"name":"矩形 9","text":"Juchi He (z5618016)\nYihan Zhang（Z5638786）\nYuwen Zhang （z5671620）\nZongdian Han （z5549502）\nShirui Liu (z5558276)","textPreview":"Juchi He (z5618016) | Yihan Zhang（Z5638786） | Yuwen Zhang （z5671620） | Zongdian Han （z5549502） | Shirui Liu (z5558276)","textChars":110,"textLines":5,"bbox":[600.73,385.52,332.05,320.26]}
+{"kind":"image","id":"im/j2l0v2p8","slide":1,"name":"图片 7","geometry":"roundRect","bbox":[930.7,396.61,332.05,240]}
+{"kind":"image","id":"im/k3uho7qt","slide":1,"name":"图片 8","geometry":"roundRect","bbox":[600.73,14.22,496,248]}
+{"kind":"notes","id":"nt/pdv5nv","slide":1,"text":""}
+{"kind":"slide","id":"sl/ftxv5p","slide":2,"title":"AD progression involves distributed brain changes","textShapes":10}
+{"kind":"textbox","id":"sh/bex0zip0","slide":2,"name":"矩形 2","text":"AD progression involves distributed brain changes","textPreview":"AD progression involves distributed brain changes","textChars":49,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/adozqx8f","slide":2,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/k3qhw76h","slide":2,"name":"圆角矩形 3","text":"Distributed changes","textPreview":"Distributed changes","textChars":19,"textLines":1,"bbox":[805,160,330,46]}
+{"kind":"textbox","id":"sh/l4zi5c72","slide":2,"name":"圆角矩形 4","text":"Subtle MCI signals","textPreview":"Subtle MCI signals","textChars":18,"textLines":1,"bbox":[805,240,330,46]}
+{"kind":"textbox","id":"sh/yhozuxob","slide":2,"name":"圆角矩形 5","text":"ROI-level interpretation","textPreview":"ROI-level interpretation","textChars":24,"textLines":1,"bbox":[805,320,330,46]}
+{"kind":"textbox","id":"sh/zih032pw","slide":2,"name":"圆角矩形 6","text":"CN","textPreview":"CN","textChars":2,"textLines":1,"bbox":[828,450,76,54]}
+{"kind":"textbox","id":"sh/87qh076d","slide":2,"name":"圆角矩形 7","text":"MCI","textPreview":"MCI","textChars":3,"textLines":1,"bbox":[944,450,76,54]}
+{"kind":"textbox","id":"sh/98zi9c7y","slide":2,"name":"圆角矩形 8","text":"AD","textPreview":"AD","textChars":2,"textLines":1,"bbox":[1060,450,76,54]}
+{"kind":"shape","id":"sh/xg3edovu","slide":2,"name":"直线连接符 9","bbox":[904,477,40,0]}
+{"kind":"shape","id":"sh/cfux43e9","slide":2,"name":"直线连接符 10","bbox":[1020,477,40,0]}
+{"kind":"textbox","id":"sh/belwbydo","slide":2,"name":"矩形 11","text":"Image: Wikimedia Commons, Alzheimer's disease brain comparison","textPreview":"Image: Wikimedia Commons, Alzheimer's disease brain comparison","textChars":62,"textLines":1,"bbox":[38,622,920,18]}
+{"kind":"shape","id":"sh/adcf2tw3","slide":2,"name":"矩形 12","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/lkneh8vq","slide":2,"name":"矩形 13","text":"Presenter: Alan Blair","textPreview":"Presenter: Alan Blair","textChars":21,"textLines":1,"bbox":[18,661,620,22]}
+{"kind":"textbox","id":"sh/kjux83u5","slide":2,"name":"矩形 14","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/8fm1kj6p","slide":2,"name":"图片 18","geometry":"roundRect","bbox":[50,122.5,715,455]}
+{"kind":"image","id":"im/9gvidona","slide":2,"name":"图片 31","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/ftxv5p","slide":2,"text":""}
+{"kind":"slide","id":"sl/qvt5a0","slide":3,"title":"ROI graphs make the project feasible and interpretable","textShapes":7}
+{"kind":"textbox","id":"sh/b6hwjupw","slide":3,"name":"矩形 2","text":"ROI graphs make the project feasible and interpretable","textPreview":"ROI graphs make the project feasible and interpretable","textChars":54,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/a58vqpob","slide":3,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/5wjep47y","slide":3,"name":"圆角矩形 4","text":"Raw 3D MRI\ncomplex preprocessing\nharder to explain","textPreview":"Raw 3D MRI | complex preprocessing | harder to explain","textChars":50,"textLines":3,"bbox":[88,520,320,76]}
+{"kind":"textbox","id":"sh/itsvu9o7","slide":3,"name":"圆角矩形 5","text":"ADNI FreeSurfer\nROI features","textPreview":"ADNI FreeSurfer | ROI features","textChars":28,"textLines":2,"bbox":[520,318,250,92]}
+{"kind":"textbox","id":"sh/ju1wnups","slide":3,"name":"圆角矩形 6","text":"ROI Graph\nregion meaning\nbrain-region relations","textPreview":"ROI Graph | region meaning | brain-region relations","textChars":47,"textLines":3,"bbox":[860,520,330,76]}
+{"kind":"shape","id":"sh/0zqdkf69","slide":3,"name":"右箭头 7","bbox":[430,354,78,22]}
+{"kind":"shape","id":"sh/10zudk7u","slide":3,"name":"右箭头 8","bbox":[785,354,78,22]}
+{"kind":"textbox","id":"sh/l0zqx4jq","slide":3,"name":"矩形 9","text":"MRI and ROI graph images: Wikimedia Commons and project template assets","textPreview":"MRI and ROI graph images: Wikimedia Commons and project template assets","textChars":71,"textLines":1,"bbox":[38,622,920,18]}
+{"kind":"shape","id":"sh/0zq94ji5","slide":3,"name":"矩形 10","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/zyh8ve1k","slide":3,"name":"矩形 11","text":"Presenter: Alan Blair","textPreview":"Presenter: Alan Blair","textChars":21,"textLines":1,"bbox":[18,661,620,22]}
+{"kind":"textbox","id":"sh/yx8r290f","slide":3,"name":"矩形 12","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/ih0vetoz","slide":3,"name":"图片 16","geometry":"roundRect","bbox":[78,145,310,350]}
+{"kind":"image","id":"im/jitw7e5k","slide":3,"name":"图片 17","geometry":"roundRect","bbox":[845,223.94,315,192.13]}
+{"kind":"image","id":"im/4j2dgj65","slide":3,"name":"图片 27","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/qvt5a0","slide":3,"text":""}
+{"kind":"slide","id":"sl/7az7b9","slide":4,"title":"Prior work supports ROI extraction and fair evaluation","textShapes":16}
+{"kind":"textbox","id":"sh/6xk32hw3","slide":4,"name":"矩形 24","text":"Prior work supports ROI extraction and fair evaluation","textPreview":"Prior work supports ROI extraction and fair evaluation","textChars":54,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/32t4fe50","slide":4,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/ihkn694v","slide":4,"name":"矩形 2","text":"The literature motivates a path from reliable anatomical ROI extraction to graph-based reasoning.","textPreview":"The literature motivates a path from reliable anatomical ROI extraction to graph-based reasoning.","textChars":97,"textLines":1,"bbox":[68,118,980,42]}
+{"kind":"shape","id":"sh/hgbmd4na","slide":4,"name":"直线连接符 3","bbox":[115,343,1000,0]}
+{"kind":"textbox","id":"sh/gf254zmp","slide":4,"name":"圆角矩形 4","text":"Fischl\n2012","textPreview":"Fischl | 2012","textChars":11,"textLines":2,"bbox":[105,247,132,74]}
+{"kind":"shape","id":"sh/vet4bu54","slide":4,"name":"椭圆 5","bbox":[150,325,42,42]}
+{"kind":"textbox","id":"sh/udkn2p4j","slide":4,"name":"矩形 6","text":"FreeSurfer","textPreview":"FreeSurfer","textChars":10,"textLines":1,"bbox":[90,383,162,30]}
+{"kind":"textbox","id":"sh/1cf6pone","slide":4,"name":"圆角矩形 7","text":"Desikan\n2006","textPreview":"Desikan | 2006","textChars":12,"textLines":2,"bbox":[330,247,132,74]}
+{"kind":"shape","id":"sh/0b65g3mt","slide":4,"name":"椭圆 8","bbox":[375,325,42,42]}
+{"kind":"textbox","id":"sh/qhonylg7","slide":4,"name":"矩形 9","text":"ROI atlas","textPreview":"ROI atlas","textChars":9,"textLines":1,"bbox":[315,383,162,30]}
+{"kind":"textbox","id":"sh/rixorqxs","slide":4,"name":"圆角矩形 10","text":"Wen\n2020","textPreview":"Wen | 2020","textChars":8,"textLines":2,"bbox":[555,247,132,74]}
+{"kind":"shape","id":"sh/cj650vyd","slide":4,"name":"椭圆 11","bbox":[600,325,42,42]}
+{"kind":"textbox","id":"sh/dkf6t0fy","slide":4,"name":"矩形 12","text":"Fair split","textPreview":"Fair split","textChars":10,"textLines":1,"bbox":[540,383,162,30]}
+{"kind":"textbox","id":"sh/2t4nulgb","slide":4,"name":"圆角矩形 13","text":"Liu\n2018","textPreview":"Liu | 2018","textChars":8,"textLines":2,"bbox":[780,247,132,74]}
+{"kind":"shape","id":"sh/3udonqxg","slide":4,"name":"椭圆 14","bbox":[825,325,42,42]}
+{"kind":"textbox","id":"sh/4vm5wvy1","slide":4,"name":"矩形 15","text":"Local ROI","textPreview":"Local ROI","textChars":9,"textLines":1,"bbox":[765,383,162,30]}
+{"kind":"textbox","id":"sh/pwf6p0fm","slide":4,"name":"圆角矩形 16","text":"Zhang\n2023","textPreview":"Zhang | 2023","textChars":10,"textLines":2,"bbox":[1005,247,132,74]}
+{"kind":"shape","id":"sh/mp8n65gf","slide":4,"name":"椭圆 17","bbox":[1050,325,42,42]}
+{"kind":"textbox","id":"sh/nqhozax0","slide":4,"name":"矩形 18","text":"Graph model","textPreview":"Graph model","textChars":11,"textLines":1,"bbox":[990,383,162,30]}
+{"kind":"textbox","id":"sh/ju9kr2dc","slide":4,"name":"矩形 19","text":"Design implication","textPreview":"Design implication","textChars":18,"textLines":1,"bbox":[92,522,220,28]}
+{"kind":"textbox","id":"sh/yt03yxwr","slide":4,"name":"矩形 20","text":"Use subject-level splits, compare simple baselines, and treat attention as model evidence.","textPreview":"Use subject-level splits, compare simple baselines, and treat attention as model evidence.","textChars":90,"textLines":1,"bbox":[320,522,790,34]}
+{"kind":"shape","id":"sh/lwr2tcvi","slide":4,"name":"矩形 21","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/kvil07ex","slide":4,"name":"矩形 22","text":"Presenter: Fatemeh Morgani","textPreview":"Presenter: Fatemeh Morgani","textChars":26,"textLines":1,"bbox":[18,661,620,22]}
+{"kind":"textbox","id":"sh/7ytkvmd8","slide":4,"name":"矩形 23","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/ex0relsf","slide":4,"name":"图片 49","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/7az7b9","slide":4,"text":""}
+{"kind":"slide","id":"sl/c1w11g","slide":5,"title":"ADNI tables provide labels, demographics, and ROI features","textShapes":8}
+{"kind":"textbox","id":"sh/wb21s369","slide":5,"name":"矩形 13","text":"ADNI tables provide labels, demographics, and ROI features","textPreview":"ADNI tables provide labels, demographics, and ROI features","textChars":58,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/pcnmpgrm","slide":5,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/obelwbq1","slide":5,"name":"圆角矩形 2","text":"Image_Analyses.zip\nFreeSurfer ROI\nMUSE ROI","textPreview":"Image_Analyses.zip | FreeSurfer ROI | MUSE ROI","textChars":42,"textLines":3,"bbox":[70,190,285,124]}
+{"kind":"textbox","id":"sh/by54rqpc","slide":5,"name":"圆角矩形 3","text":"Data package\nDXSUM labels\nPTDEMOG fields","textPreview":"Data package | DXSUM labels | PTDEMOG fields","textChars":40,"textLines":3,"bbox":[70,390,285,124]}
+{"kind":"textbox","id":"sh/adw3yl8r","slide":5,"name":"圆角矩形 4","text":"Merge key\nRID + VISCODE2","textPreview":"Merge key | RID + VISCODE2","textChars":24,"textLines":2,"bbox":[450,292,250,112]}
+{"kind":"textbox","id":"sh/x07mt07i","slide":5,"name":"圆角矩形 5","text":"Model-ready table\nROI features + label\n+ quality fields","textPreview":"Model-ready table | ROI features + label | + quality fields","textChars":55,"textLines":3,"bbox":[800,292,330,112]}
+{"kind":"shape","id":"sh/czel0vqx","slide":5,"name":"右箭头 6","bbox":[367,243,71,18]}
+{"kind":"shape","id":"sh/z2p4vqpo","slide":5,"name":"右箭头 7","bbox":[367,443,71,18]}
+{"kind":"shape","id":"sh/y1g32l83","slide":5,"name":"右箭头 8","bbox":[712,339,76,18]}
+{"kind":"textbox","id":"sh/87i1oj6d","slide":5,"name":"矩形 9","text":"Main task labels: CN, MCI, AD","textPreview":"Main task labels: CN, MCI, AD","textChars":29,"textLines":1,"bbox":[808,448,310,30]}
+{"kind":"shape","id":"sh/98rixo7y","slide":5,"name":"矩形 10","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/m50jm9o7","slide":5,"name":"矩形 11","text":"Presenter: Hao Xue","textPreview":"Presenter: Hao Xue","textChars":18,"textLines":1,"bbox":[18,661,620,22]}
+{"kind":"textbox","id":"sh/7690veps","slide":5,"name":"矩形 12","text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/apsj6l4r","slide":5,"name":"图片 27","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/c1w11g","slide":5,"text":""}
+{"kind":"slide","id":"sl/oxpzyo","slide":6,"title":"The current data is large enough for supervised learning","textShapes":10}
+{"kind":"textbox","id":"sh/fm1knu5g","slide":6,"name":"矩形 2","text":"The current data is large enough for supervised learning","textPreview":"The current data is large enough for supervised learning","textChars":56,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/els3ep4v","slide":6,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"shape","id":"sh/sjalcfmp","slide":6,"name":"圆角矩形 3","bbox":[850,152,220,116]}
+{"kind":"textbox","id":"sh/dkj2lkna","slide":6,"name":"矩形 4","text":"8,519","textPreview":"8,519","textChars":5,"textLines":1,"bbox":[866,170,188,38]}
+{"kind":"textbox","id":"sh/qhs3a5oz","slide":6,"name":"矩形 5","text":"labeled visits","textPreview":"labeled visits","textChars":14,"textLines":1,"bbox":[866,216,188,38]}
+{"kind":"shape","id":"sh/ri1kja5k","slide":6,"name":"圆角矩形 6","bbox":[850,300,220,116]}
+{"kind":"textbox","id":"sh/cfelojm9","slide":6,"name":"矩形 7","text":"2,760","textPreview":"2,760","textChars":5,"textLines":1,"bbox":[866,318,188,38]}
+{"kind":"textbox","id":"sh/xgnmxonu","slide":6,"name":"矩形 8","text":"model-ready subjects","textPreview":"model-ready subjects","textChars":20,"textLines":1,"bbox":[866,364,188,38]}
+{"kind":"shape","id":"sh/hczipsv6","slide":6,"name":"圆角矩形 9","bbox":[850,448,220,116]}
+{"kind":"textbox","id":"sh/gbqhgnul","slide":6,"name":"矩形 10","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[866,466,188,38]}
+{"kind":"textbox","id":"sh/fahgnid0","slide":6,"name":"矩形 11","text":"classes: CN, MCI, AD","textPreview":"classes: CN, MCI, AD","textChars":20,"textLines":1,"bbox":[866,512,188,38]}
+{"kind":"textbox","id":"sh/u98zedcf","slide":6,"name":"矩形 12","text":"Chart generated from local ADNI FreeSurfer and DXSUM merge.","textPreview":"Chart generated from local ADNI FreeSurfer and DXSUM merge.","textChars":59,"textLines":1,"bbox":[38,622,920,18]}
+{"kind":"shape","id":"sh/t8zyl8vu","slide":6,"name":"矩形 13","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/s76hcnu9","slide":6,"name":"矩形 14","text":"Presenter: Hao Xue","textPreview":"Presenter: Hao Xue","textChars":18,"textLines":1,"bbox":[18,661,620,22]}
+{"kind":"textbox","id":"sh/76xgjid4","slide":6,"name":"矩形 15","text":"6","textPreview":"6","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/xoze1cne","slide":6,"name":"图片 19","bbox":[58,220.55,745,240.9]}
+{"kind":"image","id":"im/qp4vudoj","slide":6,"name":"图片 33","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/oxpzyo","slide":6,"text":""}
+{"kind":"slide","id":"sl/i3cyzz","slide":7,"title":"FreeSurfer features map naturally to ROI node attributes","textShapes":11}
+{"kind":"textbox","id":"sh/0v6h0fe1","slide":7,"name":"矩形 2","text":"FreeSurfer features map naturally to ROI node attributes","textPreview":"FreeSurfer features map naturally to ROI node attributes","textChars":56,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/lwfi9kf6","slide":7,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"shape","id":"sh/qp4zu5gj","slide":7,"name":"圆角矩形 4","bbox":[70,530,220,116]}
+{"kind":"textbox","id":"sh/dsfy50fa","slide":7,"name":"矩形 5","text":"193","textPreview":"193","textChars":3,"textLines":1,"bbox":[86,548,188,38]}
+{"kind":"textbox","id":"sh/crmhwfyp","slide":7,"name":"矩形 6","text":"harmonized ROI columns","textPreview":"harmonized ROI columns","textChars":22,"textLines":1,"bbox":[86,594,188,38]}
+{"kind":"shape","id":"sh/vmh0fuxo","slide":7,"name":"圆角矩形 7","bbox":[330,530,220,116]}
+{"kind":"textbox","id":"sh/al8z6pw3","slide":7,"name":"矩形 8","text":"94","textPreview":"94","textChars":2,"textLines":1,"bbox":[346,548,188,38]}
+{"kind":"textbox","id":"sh/0bql0rql","slide":7,"name":"矩形 9","text":"volume-like columns","textPreview":"volume-like columns","textChars":19,"textLines":1,"bbox":[346,594,188,38]}
+{"kind":"shape","id":"sh/1wzm9wr6","slide":7,"name":"圆角矩形 10","bbox":[590,530,220,116]}
+{"kind":"textbox","id":"sh/e983yh8v","slide":7,"name":"矩形 11","text":"70","textPreview":"70","textChars":2,"textLines":1,"bbox":[606,548,188,38]}
+{"kind":"textbox","id":"sh/fah47m9g","slide":7,"name":"矩形 12","text":"thickness columns","textPreview":"thickness columns","textChars":17,"textLines":1,"bbox":[606,594,188,38]}
+{"kind":"textbox","id":"sh/s7qlwrqp","slide":7,"name":"矩形 13","text":"Example nodes: hippocampus, amygdala, entorhinal cortex, ventricle","textPreview":"Example nodes: hippocampus, amygdala, entorhinal cortex, ventricle","textChars":66,"textLines":1,"bbox":[815,492,335,62]}
+{"kind":"textbox","id":"sh/d8zm5cra","slide":7,"name":"矩形 14","text":"Figures generated from local FreeSurfer ROI table.","textPreview":"Figures generated from local FreeSurfer ROI table.","textChars":50,"textLines":1,"bbox":[38,622,920,18]}
+{"kind":"shape","id":"sh/q5o3uh8j","slide":7,"name":"矩形 15","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/r6h43m94","slide":7,"name":"矩形 16","text":"Presenter: Jingying Gao","textPreview":"Presenter: Jingying Gao","textChars":23,"textLines":1,"bbox":[18,661,620,22]}
+{"kind":"textbox","id":"sh/436ls7qd","slide":7,"name":"矩形 17","text":"7","textPreview":"7","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/i503elkv","slide":7,"name":"图片 21","bbox":[44,169.07,735,281.86]}
+{"kind":"image","id":"im/ml8nmt43","slide":7,"name":"图片 22","bbox":[810,138.9,330,296.2]}
+{"kind":"image","id":"im/nmhovylo","slide":7,"name":"图片 37","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/i3cyzz","slide":7,"text":""}
+{"kind":"slide","id":"sl/c9o7wy","slide":8,"title":"Each subject visit becomes one graph","textShapes":13}
+{"kind":"textbox","id":"sh/ypobu14f","slide":8,"name":"矩形 17","text":"Each subject visit becomes one graph","textPreview":"Each subject visit becomes one graph","textChars":36,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/jqlwjup4","slide":8,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/ypcvqpoj","slide":8,"name":"圆角矩形 2","text":"Subject visit","textPreview":"Subject visit","textChars":13,"textLines":1,"bbox":[82,150,190,82]}
+{"kind":"textbox","id":"sh/twnep476","slide":8,"name":"圆角矩形 3","text":"ROI nodes","textPreview":"ROI nodes","textChars":9,"textLines":1,"bbox":[326,150,190,82]}
+{"kind":"shape","id":"sh/8vudgz6l","slide":8,"name":"右箭头 4","bbox":[284,182,30,18]}
+{"kind":"textbox","id":"sh/7ulwnupg","slide":8,"name":"圆角矩形 5","text":"Brain graph","textPreview":"Brain graph","textChars":11,"textLines":1,"bbox":[570,150,190,82]}
+{"kind":"shape","id":"sh/6tcvupov","slide":8,"name":"右箭头 6","bbox":[528,182,30,18]}
+{"kind":"textbox","id":"sh/hkneto7i","slide":8,"name":"圆角矩形 7","text":"CN / MCI / AD","textPreview":"CN / MCI / AD","textChars":13,"textLines":1,"bbox":[814,150,190,82]}
+{"kind":"shape","id":"sh/gzexkj6x","slide":8,"name":"右箭头 8","bbox":[772,182,30,18]}
+{"kind":"shape","id":"sh/uh8v2l4n","slide":8,"name":"椭圆 9","bbox":[406,382,58,58]}
+{"kind":"textbox","id":"sh/vihcbq58","slide":8,"name":"矩形 10","text":"Hippocampus","textPreview":"Hippocampus","textChars":11,"textLines":1,"bbox":[376,447,118,26]}
+{"kind":"shape","id":"sh/gjqd4vmt","slide":8,"name":"椭圆 11","bbox":[554,330,58,58]}
+{"kind":"textbox","id":"sh/hkzud03e","slide":8,"name":"矩形 12","text":"Entorhinal","textPreview":"Entorhinal","textChars":10,"textLines":1,"bbox":[524,395,118,26]}
+{"kind":"shape","id":"sh/ilsv654z","slide":8,"name":"椭圆 13","bbox":[660,430,58,58]}
+{"kind":"textbox","id":"sh/3m1cfqlk","slide":8,"name":"矩形 14","text":"Amygdala","textPreview":"Amygdala","textChars":8,"textLines":1,"bbox":[630,495,118,26]}
+{"kind":"shape","id":"sh/47ad8vmp","slide":8,"name":"椭圆 15","bbox":[500,490,58,58]}
+{"kind":"textbox","id":"sh/58juh03a","slide":8,"name":"矩形 16","text":"Ventricle","textPreview":"Ventricle","textChars":9,"textLines":1,"bbox":[470,555,118,26]}
+{"kind":"shape","id":"sh/4r6x8fix","slide":8,"name":"直线箭头连接符 44","bbox":[464,379.51,98.49,31.49]}
+{"kind":"shape","id":"sh/3qxgza1c","slide":8,"name":"直线箭头连接符 45","bbox":[603.51,379.51,64.99,58.99]}
+{"kind":"shape","id":"sh/2pof6p07","slide":8,"name":"直线箭头连接符 46","bbox":[455.51,431.51,52.99,66.99]}
+{"kind":"shape","id":"sh/9ojydoj2","slide":8,"name":"直线箭头连接符 47","bbox":[558,479.51,110.49,39.49]}
+{"kind":"textbox","id":"sh/9wvadc3y","slide":8,"name":"圆角矩形 21","text":"Graph_i = (V, E, X, y)","textPreview":"Graph_i = (V, E, X, y)","textChars":22,"textLines":1,"bbox":[800,360,330,82]}
+{"kind":"textbox","id":"sh/ovm9472d","slide":8,"name":"矩形 22","text":"V: ROIs    E: brain-region links    X: structural features    y: diagnosis","textPreview":"V: ROIs    E: brain-region links    X: structural features    y: diagnosis","textChars":74,"textLines":1,"bbox":[742,468,440,52]}
+{"kind":"shape","id":"sh/zqts7ilw","slide":8,"name":"矩形 23","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/epkryxkb","slide":8,"name":"矩形 24","text":"Presenter: Jingying Gao","textPreview":"Presenter: Jingying Gao","textChars":23,"textLines":1,"bbox":[18,661,620,22]}
+{"kind":"textbox","id":"sh/1sba9s32","slide":8,"name":"矩形 25","text":"8","textPreview":"8","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/n6lgzqt4","slide":8,"name":"图片 53","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/c9o7wy","slide":8,"text":""}
+{"kind":"slide","id":"sl/rq0st0","slide":9,"title":"We compare baselines with GCN, GAT, and GATv2","textShapes":10}
+{"kind":"textbox","id":"sh/knyxob21","slide":9,"name":"矩形 17","text":"We compare baselines with GCN, GAT, and GATv2","textPreview":"We compare baselines with GCN, GAT, and GATv2","textChars":45,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/5s32dsjy","slide":9,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/4rul47id","slide":9,"name":"圆角矩形 2","text":"Flattened ROI\nfeatures","textPreview":"Flattened ROI | features","textChars":22,"textLines":2,"bbox":[70,180,205,100]}
+{"kind":"textbox","id":"sh/ru5kf214","slide":9,"name":"圆角矩形 3","text":"Baseline\nLR / RF / MLP","textPreview":"Baseline | LR / RF / MLP","textChars":22,"textLines":2,"bbox":[345,180,225,100]}
+{"kind":"textbox","id":"sh/6tc36x0j","slide":9,"name":"圆角矩形 4","text":"ROI graph","textPreview":"ROI graph","textChars":9,"textLines":1,"bbox":[70,385,205,100]}
+{"kind":"textbox","id":"sh/twn2hcju","slide":9,"name":"圆角矩形 5","text":"GCN\nGAT\nGATv2","textPreview":"GCN | GAT | GATv2","textChars":13,"textLines":3,"bbox":[345,385,225,100]}
+{"kind":"textbox","id":"sh/svel87i9","slide":9,"name":"圆角矩形 6","text":"Global pooling","textPreview":"Global pooling","textChars":14,"textLines":1,"bbox":[660,282,205,100]}
+{"kind":"textbox","id":"sh/fy5kjm10","slide":9,"name":"圆角矩形 7","text":"Class probabilities\nCN / MCI / AD","textPreview":"Class probabilities | CN / MCI / AD","textChars":33,"textLines":2,"bbox":[940,282,230,100]}
+{"kind":"shape","id":"sh/exw3ah0f","slide":9,"name":"右箭头 8","bbox":[287,221,46,18]}
+{"kind":"shape","id":"sh/8vexgr2t","slide":9,"name":"右箭头 9","bbox":[287,426,46,18]}
+{"kind":"shape","id":"sh/9wnypcje","slide":9,"name":"右箭头 10","bbox":[582,221,66,18]}
+{"kind":"shape","id":"sh/mtwfehkn","slide":9,"name":"右箭头 11","bbox":[582,426,66,18]}
+{"kind":"shape","id":"sh/nu5wnm18","slide":9,"name":"右箭头 12","bbox":[877,323,51,18]}
+{"kind":"textbox","id":"sh/wzyxkr2p","slide":9,"name":"矩形 13","text":"Same RID-level split for all models","textPreview":"Same RID-level split for all models","textChars":35,"textLines":1,"bbox":[395,552,500,32]}
+{"kind":"shape","id":"sh/x07ytwja","slide":9,"name":"矩形 14","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/axwfihkz","slide":9,"name":"矩形 15","text":"Presenter: Zahra Donyavi","textPreview":"Presenter: Zahra Donyavi","textChars":24,"textLines":1,"bbox":[18,661,620,22]}
+{"kind":"textbox","id":"sh/vy5grm14","slide":9,"name":"矩形 16","text":"9","textPreview":"9","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/ml8nmpkv","slide":9,"name":"图片 35","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/rq0st0","slide":9,"text":""}
+{"kind":"slide","id":"sl/8rhxbp","slide":10,"title":"The main risks are leakage, imbalance, and over-claiming","textShapes":13}
+{"kind":"textbox","id":"sh/tgrq9gzi","slide":10,"name":"矩形 19","text":"The main risks are leakage, imbalance, and over-claiming","textPreview":"The main risks are leakage, imbalance, and over-claiming","textChars":56,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/hkzy583q","slide":10,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/wzqxc3m5","slide":10,"name":"圆角矩形 2","text":"Data leakage","textPreview":"Data leakage","textChars":12,"textLines":1,"bbox":[105,145,385,62]}
+{"kind":"textbox","id":"sh/7uxgzyl8","slide":10,"name":"圆角矩形 3","text":"Split by RID","textPreview":"Split by RID","textChars":12,"textLines":1,"bbox":[690,145,385,62]}
+{"kind":"shape","id":"sh/mtof6t43","slide":10,"name":"直线连接符 4","bbox":[506,176,168,0]}
+{"kind":"textbox","id":"sh/9wfy183e","slide":10,"name":"圆角矩形 5","text":"Class imbalance","textPreview":"Class imbalance","textChars":15,"textLines":1,"bbox":[105,241,385,62]}
+{"kind":"textbox","id":"sh/8v6x83mt","slide":10,"name":"圆角矩形 6","text":"Balanced metrics","textPreview":"Balanced metrics","textChars":16,"textLines":1,"bbox":[690,241,385,62]}
+{"kind":"shape","id":"sh/zqdwvelc","slide":10,"name":"直线连接符 7","bbox":[506,272,168,0]}
+{"kind":"textbox","id":"sh/yp4f294r","slide":10,"name":"圆角矩形 8","text":"ROI naming","textPreview":"ROI naming","textChars":10,"textLines":1,"bbox":[105,337,385,62]}
+{"kind":"textbox","id":"sh/or298bql","slide":10,"name":"圆角矩形 9","text":"Start with core ROIs","textPreview":"Start with core ROIs","textChars":20,"textLines":1,"bbox":[690,337,385,62]}
+{"kind":"shape","id":"sh/psbqhgr6","slide":10,"name":"直线连接符 10","bbox":[506,368,168,0]}
+{"kind":"textbox","id":"sh/2pkr618v","slide":10,"name":"圆角矩形 11","text":"Attention limits","textPreview":"Attention limits","textChars":16,"textLines":1,"bbox":[105,433,385,62]}
+{"kind":"textbox","id":"sh/3qt8f690","slide":10,"name":"圆角矩形 12","text":"Report model focus, not causality","textPreview":"Report model focus, not causality","textChars":33,"textLines":1,"bbox":[690,433,385,62]}
+{"kind":"shape","id":"sh/gni94rqp","slide":10,"name":"直线连接符 13","bbox":[506,464,168,0]}
+{"kind":"textbox","id":"sh/1obqdwra","slide":10,"name":"矩形 14","text":"Risk","textPreview":"Risk","textChars":4,"textLines":1,"bbox":[248,103,110,32]}
+{"kind":"textbox","id":"sh/el0r2h8j","slide":10,"name":"矩形 15","text":"Control","textPreview":"Control","textChars":7,"textLines":1,"bbox":[820,103,140,32]}
+{"kind":"shape","id":"sh/fm98bm94","slide":10,"name":"矩形 16","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/kjm9gvqt","slide":10,"name":"矩形 17","text":"Presenter: Zahra Donyavi","textPreview":"Presenter: Zahra Donyavi","textChars":24,"textLines":1,"bbox":[18,661,620,22]}
+{"kind":"textbox","id":"sh/lkvap07e","slide":10,"name":"矩形 18","text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/7u1sby14","slide":10,"name":"图片 39","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/8rhxbp","slide":10,"text":""}
+{"kind":"slide","id":"sl/fhutd8","slide":11,"title":"The proposal is feasible, testable, and interpretable","textShapes":12}
+{"kind":"textbox","id":"sh/uh4fulsj","slide":11,"name":"矩形 19","text":"The proposal is feasible, testable, and interpretable","textPreview":"The proposal is feasible, testable, and interpretable","textChars":53,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/4vqlwj6p","slide":11,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/pwzmpona","slide":11,"name":"圆角矩形 2","text":"Feasible\nADNI ROI features are already available","textPreview":"Feasible | ADNI ROI features are already available","textChars":48,"textLines":2,"bbox":[95,160,310,150]}
+{"kind":"textbox","id":"sh/upo3q9on","slide":11,"name":"圆角矩形 3","text":"Testable\nBaselines and GNNs use the same RID split","textPreview":"Testable | Baselines and GNNs use the same RID split","textChars":50,"textLines":2,"bbox":[485,160,310,150]}
+{"kind":"textbox","id":"sh/fqxkje58","slide":11,"name":"圆角矩形 4","text":"Interpretable\nAttention highlights candidate ROI patterns","textPreview":"Interpretable | Attention highlights candidate ROI patterns","textChars":57,"textLines":2,"bbox":[875,160,310,150]}
+{"kind":"shape","id":"sh/gr6lsj6t","slide":11,"name":"右箭头 5","bbox":[417,226,56,18]}
+{"kind":"shape","id":"sh/hszmlone","slide":11,"name":"右箭头 6","bbox":[807,226,56,18]}
+{"kind":"textbox","id":"sh/yls32d4r","slide":11,"name":"矩形 7","text":"Minimum viable project","textPreview":"Minimum viable project","textChars":22,"textLines":1,"bbox":[398,405,470,36]}
+{"kind":"textbox","id":"sh/zm14vi5c","slide":11,"name":"圆角矩形 8","text":"MLP","textPreview":"MLP","textChars":3,"textLines":1,"bbox":[210,475,170,82]}
+{"kind":"textbox","id":"sh/325k7ylc","slide":11,"name":"圆角矩形 9","text":"GCN","textPreview":"GCN","textChars":3,"textLines":1,"bbox":[434,475,170,82]}
+{"kind":"shape","id":"sh/2hw3yt4r","slide":11,"name":"右箭头 10","bbox":[392,507,30,18]}
+{"kind":"textbox","id":"sh/p4n2983i","slide":11,"name":"圆角矩形 11","text":"GATv2","textPreview":"GATv2","textChars":5,"textLines":1,"bbox":[658,475,170,82]}
+{"kind":"shape","id":"sh/o3el03mx","slide":11,"name":"右箭头 12","bbox":[616,507,30,18]}
+{"kind":"textbox","id":"sh/b6p4bilo","slide":11,"name":"圆角矩形 13","text":"ROI ranking","textPreview":"ROI ranking","textChars":11,"textLines":1,"bbox":[882,475,170,82]}
+{"kind":"shape","id":"sh/q5g32dk3","slide":11,"name":"右箭头 14","bbox":[840,507,30,18]}
+{"kind":"textbox","id":"sh/d87mds3u","slide":11,"name":"矩形 15","text":"Questions","textPreview":"Questions","textChars":9,"textLines":1,"bbox":[522,588,236,44]}
+{"kind":"shape","id":"sh/c7yl4n29","slide":11,"name":"矩形 16","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/zap4filk","slide":11,"name":"矩形 17","text":"COMP9444 Project Proposal","textPreview":"COMP9444 Project Proposal","textChars":25,"textLines":1,"bbox":[18,661,620,22]}
+{"kind":"textbox","id":"sh/y9g36dkz","slide":11,"name":"矩形 18","text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/gvqxsfeh","slide":11,"name":"图片 39","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/fhutd8","slide":11,"text":""}

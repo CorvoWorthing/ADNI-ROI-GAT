@@ -1,0 +1,14 @@
+rank,candidate,valid_macro_f1,valid_mci_f1,parameters,best_epoch,model_name,seed,k_neighbors,hidden_dim,dropout,attention_dropout,residual,feature_variant,graph_variant,covariance_edge_dropout,loss_name,focal_gamma,mci_weight_multiplier,learning_rate,weight_decay,epochs,patience,batch_size,run_label
+1,c01_base,0.6363150277343931,0.5109489051094891,16771,29,gat_candidate,42,4,64,0.3,0.1,False,enhanced56,combined,0.0,weighted_ce,0.0,1.0,0.0007,0.0005,100,15,64,c01_base
+2,c13_base52,0.6278962984779642,0.5364238410596026,19843,27,gat_candidate,42,4,64,0.3,0.1,True,base52,combined,0.0,weighted_ce,0.0,1.0,0.0007,0.0005,100,15,64,c13_base52
+3,c03_residual_k2,0.6241655884492336,0.5,20355,35,gat_candidate,42,2,64,0.3,0.1,True,enhanced56,combined,0.0,weighted_ce,0.0,1.0,0.0007,0.0005,100,15,64,c03_residual_k2
+4,c11_bilateral_only,0.6238995834740515,0.5177304964539007,20355,35,gat_candidate,42,4,64,0.3,0.1,True,enhanced56,self_bilateral,0.0,weighted_ce,0.0,1.0,0.0007,0.0005,100,15,64,c11_bilateral_only
+5,c06_residual_h96,0.6231706511416657,0.5476923076923077,39747,18,gat_candidate,42,4,96,0.3,0.1,True,enhanced56,combined,0.0,weighted_ce,0.0,1.0,0.0007,0.0001,100,15,64,c06_residual_h96
+6,c07_residual_mci125,0.6146487532658096,0.5161290322580645,20355,30,gat_candidate,42,4,64,0.3,0.1,True,enhanced56,combined,0.0,weighted_ce,0.0,1.25,0.0007,0.0005,100,15,64,c07_residual_mci125
+7,c10_cov_edge_drop,0.6144456323843651,0.47653429602888087,20355,30,gat_candidate,42,4,64,0.3,0.1,True,enhanced56,combined,0.1,weighted_ce,0.0,1.0,0.0007,0.0005,100,15,64,c10_cov_edge_drop
+8,c12_covariance_only,0.6071684155307849,0.45454545454545453,20355,10,gat_candidate,42,4,64,0.3,0.1,True,enhanced56,self_covariance,0.0,weighted_ce,0.0,1.0,0.0007,0.0005,100,15,64,c12_covariance_only
+9,c02_residual,0.6026567191945585,0.45692883895131087,20355,10,gat_candidate,42,4,64,0.3,0.1,True,enhanced56,combined,0.0,weighted_ce,0.0,1.0,0.0007,0.0005,100,15,64,c02_residual
+10,c08_focal_g1,0.6008472805199866,0.4581818181818182,20355,24,gat_candidate,42,4,64,0.3,0.1,True,enhanced56,combined,0.0,focal,1.0,1.0,0.0007,0.0005,100,15,64,c08_focal_g1
+11,c04_residual_k6,0.6003205295705949,0.4418604651162791,20355,10,gat_candidate,42,6,64,0.3,0.1,True,enhanced56,combined,0.0,weighted_ce,0.0,1.0,0.0007,0.0005,100,15,64,c04_residual_k6
+12,c09_focal_g2,0.5999158565012224,0.4581818181818182,20355,18,gat_candidate,42,4,64,0.3,0.1,True,enhanced56,combined,0.0,focal,2.0,1.0,0.0007,0.0005,100,15,64,c09_focal_g2
+13,c05_residual_drop04,0.586679044384647,0.43346007604562736,20355,4,gat_candidate,42,4,64,0.4,0.1,True,enhanced56,combined,0.0,weighted_ce,0.0,1.0,0.0007,0.0005,100,15,64,c05_residual_drop04

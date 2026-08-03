@@ -1,0 +1,72 @@
+{
+  "mlp": {
+    "model_name": "mlp",
+    "seed": 42,
+    "k_neighbors": 4,
+    "hidden_dim": 256,
+    "dropout": 0.3,
+    "attention_dropout": 0.2,
+    "learning_rate": 0.0007,
+    "weight_decay": 0.0001,
+    "epochs": 100,
+    "patience": 15,
+    "batch_size": 64,
+    "run_label": "screen_02"
+  },
+  "gnn": {
+    "model_name": "gnn",
+    "seed": 42,
+    "k_neighbors": 4,
+    "hidden_dim": 96,
+    "dropout": 0.3,
+    "attention_dropout": 0.2,
+    "learning_rate": 0.0007,
+    "weight_decay": 0.0001,
+    "epochs": 100,
+    "patience": 15,
+    "batch_size": 64,
+    "run_label": "screen_02"
+  },
+  "gcn": {
+    "model_name": "gcn",
+    "seed": 42,
+    "k_neighbors": 4,
+    "hidden_dim": 96,
+    "dropout": 0.3,
+    "attention_dropout": 0.2,
+    "learning_rate": 0.0007,
+    "weight_decay": 0.0001,
+    "epochs": 100,
+    "patience": 15,
+    "batch_size": 64,
+    "run_label": "screen_02"
+  },
+  "graphsage": {
+    "model_name": "graphsage",
+    "seed": 42,
+    "k_neighbors": 4,
+    "hidden_dim": 64,
+    "dropout": 0.3,
+    "attention_dropout": 0.2,
+    "learning_rate": 0.0007,
+    "weight_decay": 0.0005,
+    "epochs": 100,
+    "patience": 15,
+    "batch_size": 64,
+    "run_label": "screen_03"
+  },
+  "gat": {
+    "model_name": "gat",
+    "seed": 42,
+    "k_neighbors": 4,
+    "hidden_dim": 64,
+    "dropout": 0.3,
+    "attention_dropout": 0.1,
+    "learning_rate": 0.0007,
+    "weight_decay": 0.0005,
+    "epochs": 100,
+    "patience": 15,
+    "batch_size": 64,
+    "run_label": "screen_03"
+  }
+}

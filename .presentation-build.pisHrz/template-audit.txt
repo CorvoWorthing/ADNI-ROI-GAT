@@ -1,0 +1,31 @@
+Source deck audit — COMP9444_Presentation_TeamName.pptx
+
+Inventory
+- 11 slides; 1280 x 720 landscape; one master with title, content, and two-content layouts.
+- Theme: Calibri Light for titles and Calibri for body; accents include dark teal, orange, green, cyan, purple, and a yellow separator band.
+- Reusable patterns: title cover (slide 1), image-and-thesis (slides 2–3), literature timeline (slide 4), process flow (slide 5), metric cards plus chart (slides 6–7), graph schematic (slide 8), comparison flow (slide 9), risk/control matrix (slide 10), conclusion cards (slide 11).
+- Inherited layout art exists only on the title slide: yellow left wedge, rotated brain illustration, and small lower-left illustration. It will be retained.
+- Slide-local footer presenter labels and source-template labels are stale for the final presentation and will be deleted. The existing slide numbers remain because the final deck preserves source order.
+- Two EMF images could not be decoded by the inventory renderer, but the rendered title slide confirms their visual placement. No image is replaced.
+
+Typography and spacing contract
+- Keep existing font families, sizes, alignments, line spacing, insets, and yellow footer treatment when rewriting copied text.
+- Use short English copy within the existing frames; no text box is resized or restyled.
+- Keep the source deck's graphic assets and structure. No new slide, cover overlay, or generic redesign is introduced.
+
+Narrative mapping
+1. Final title and scope
+2. Clinical/modeling problem
+3. Why a fixed ROI graph
+4. Evaluation principles and literature support
+5. Data pipeline and label scope
+6. Frozen development split
+7. Shared 94 x 56 node representation
+8. Standard GAT pipeline
+9. Matched neural versus separate tabular comparison
+10. Validation result and claim boundaries
+11. Conclusion and one-time blind-test handoff
+
+Sources and notes
+- Slides containing non-trivial external claims receive [Sources] blocks in speaker notes.
+- Project-result slides cite local project output paths in notes for traceability; these are not external web claims.
