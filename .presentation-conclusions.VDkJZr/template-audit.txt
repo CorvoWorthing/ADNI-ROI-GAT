@@ -1,0 +1,13 @@
+Source deck: doc/COMP9444_GAT_Final_Presentation_with_Methods.pptx
+Source slide count: 17
+
+Template observations
+- The deck uses a 16:9 white canvas, dark navy title text, a short yellow title rule, a yellow footer, and the school logo.
+- The final narrative section uses source slide 16: a title and subtitle, three large conclusion cards, then a four-step lower workflow. This frame is suited to a bounded conclusion and clinical-validation pathway without changing the school template.
+- Source slide 17 is a separate Q&A ending and must remain unchanged.
+- Visible typefaces include Calibri and Aptos. Existing title, subtitle, card, arrow, footer, and logo geometry will be preserved.
+
+Insertion and editing contract
+- Preserve all 17 slides and their order.
+- Rewrite only source/output slide 16. Do not add slides, alter master/layout relationships, replace logos, or modify the Q&A slide.
+- The revised slide will distinguish model auditability from clinical interpretability, label attention outputs as hypotheses rather than causal proof, and state the clinical validation steps needed before any decision-support use.

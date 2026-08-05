@@ -18,7 +18,7 @@
     "epochs": 200,
     "patience": 25,
     "batch_size": 64,
-    "run_label": "baseline_validation"
+    "run_label": "comparison_validation"
   },
   "mlp_matched": {
     "model_name": "mlp_matched",
@@ -39,7 +39,7 @@
     "epochs": 200,
     "patience": 25,
     "batch_size": 64,
-    "run_label": "baseline_validation"
+    "run_label": "comparison_validation"
   },
   "gnn": {
     "model_name": "gnn",
@@ -60,7 +60,7 @@
     "epochs": 200,
     "patience": 25,
     "batch_size": 64,
-    "run_label": "baseline_validation"
+    "run_label": "comparison_validation"
   },
   "gcn": {
     "model_name": "gcn",
@@ -81,7 +81,7 @@
     "epochs": 200,
     "patience": 25,
     "batch_size": 64,
-    "run_label": "baseline_validation"
+    "run_label": "comparison_validation"
   },
   "graphsage": {
     "model_name": "graphsage",
@@ -102,10 +102,10 @@
     "epochs": 200,
     "patience": 25,
     "batch_size": 64,
-    "run_label": "baseline_validation"
+    "run_label": "comparison_validation"
   },
-  "gat_baseline": {
-    "model_name": "gat_baseline",
+  "gat": {
+    "model_name": "gat",
     "seed": 42,
     "k_neighbors": 4,
     "hidden_dim": 64,
@@ -123,6 +123,6 @@
     "epochs": 200,
     "patience": 25,
     "batch_size": 64,
-    "run_label": "baseline_validation"
+    "run_label": "comparison_validation"
   }
 }

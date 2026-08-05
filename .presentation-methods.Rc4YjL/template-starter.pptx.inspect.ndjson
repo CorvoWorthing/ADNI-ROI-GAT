@@ -1,0 +1,261 @@
+{"kind":"deck","id":"pr/t7ztok","name":"Deck"}
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster1.xml","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout1.xml","name":"Title Slide","type":"title"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout2.xml","name":"1_Two Content"}
+{"kind":"slide","id":"sl/echfyy","slide":1,"title":"Graph Attention Network for","textShapes":3}
+{"kind":"textbox","id":"sh/hgbuh0bi","slide":1,"name":"TextBox 1","text":"Graph Attention Network for\nCN / MCI / AD Classification\nwith Fixed ADNI ROI Graphs","textPreview":"Graph Attention Network for | CN / MCI / AD Classification | with Fixed ADNI ROI Graphs","textChars":83,"textLines":3,"bbox":[-8.24,180.67,590.29,358.67]}
+{"kind":"textbox","id":"sh/gfit8fax","slide":1,"name":"TextBox 2","text":"Validation results","textPreview":"Validation results","textChars":18,"textLines":1,"bbox":[583.1,286.71,696.9,74.32]}
+{"kind":"textbox","id":"sh/gbi9czm9","slide":1,"name":"矩形 9","text":"Team: We need more GPUs\nJuchi He · Yihan Zhang · Yuwen Zhang\nZongdian Han · Shirui Liu","textPreview":"Team: We need more GPUs | Juchi He · Yihan Zhang · Yuwen Zhang | Zongdian Han · Shirui Liu","textChars":86,"textLines":3,"bbox":[600.73,385.52,332.05,320.26]}
+{"kind":"image","id":"im/65orito7","slide":1,"name":"图片 7","geometry":"roundRect","bbox":[930.7,396.61,332.05,240]}
+{"kind":"image","id":"im/t8zqt87y","slide":1,"name":"图片 8","geometry":"roundRect","bbox":[600.73,14.22,496,248]}
+{"kind":"notes","id":"nt/echfyy","slide":1,"text":"Opening: state that standard GAT is the selected primary neural model.\n\nThis deck reports validation evidence only; the blind test is intentionally not shown because it has not been run."}
+{"kind":"slide","id":"sl/1r5nj8","slide":2,"title":"Why graph-based CN / MCI / AD?","textShapes":8}
+{"kind":"textbox","id":"sh/6tcjqtcn","slide":2,"name":"矩形 2","text":"Why graph-based CN / MCI / AD?","textPreview":"Why graph-based CN / MCI / AD?","textChars":30,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/7ulkzyd8","slide":2,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/hkn258va","slide":2,"name":"圆角矩形 3","text":"Distributed ROI\nchanges","textPreview":"Distributed ROI | changes","textChars":23,"textLines":2,"bbox":[805,160,330,46]}
+{"kind":"textbox","id":"sh/gjelw3up","slide":2,"name":"圆角矩形 4","text":"MCI is the\nhardest class","textPreview":"MCI is the | hardest class","textChars":24,"textLines":2,"bbox":[805,240,330,46]}
+{"kind":"textbox","id":"sh/fi5k3yd4","slide":2,"name":"圆角矩形 5","text":"ROI-level\ninterpretation","textPreview":"ROI-level | interpretation","textChars":24,"textLines":2,"bbox":[805,320,330,46]}
+{"kind":"textbox","id":"sh/uhw3utcj","slide":2,"name":"圆角矩形 6","text":"CN","textPreview":"CN","textChars":2,"textLines":1,"bbox":[828,450,76,54]}
+{"kind":"textbox","id":"sh/xo32tov6","slide":2,"name":"圆角矩形 7","text":"MCI","textPreview":"MCI","textChars":3,"textLines":1,"bbox":[944,450,76,54]}
+{"kind":"textbox","id":"sh/wna1kjel","slide":2,"name":"圆角矩形 8","text":"AD","textPreview":"AD","textChars":2,"textLines":1,"bbox":[1060,450,76,54]}
+{"kind":"shape","id":"sh/qh0b25cf","slide":2,"name":"直线连接符 9","bbox":[904,477,40,0]}
+{"kind":"shape","id":"sh/ri9cvat0","slide":2,"name":"直线连接符 10","bbox":[1020,477,40,0]}
+{"kind":"shape","id":"sh/dkrux0b6","slide":2,"name":"矩形 12","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/zm9czatc","slide":2,"name":"矩形 14","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/bidcnedc","slide":2,"name":"图片 18","geometry":"roundRect","bbox":[50,122.5,715,455]}
+{"kind":"image","id":"im/qh4bu9wr","slide":2,"name":"图片 31","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/1r5nj8","slide":2,"text":"The task is three-class stage classification, not causal inference.\n\n[Sources]\n- Alzheimer’s Disease Neuroimaging Initiative (ADNI), https://adni.loni.usc.edu/\n- Template-provided brain comparison image attributed in the source deck to Wikimedia Commons.\n[/Sources]"}
+{"kind":"slide","id":"sl/wt1y7e","slide":3,"title":"Why a fixed ROI graph?","textShapes":6}
+{"kind":"textbox","id":"sh/7yxgbihc","slide":3,"name":"矩形 2","text":"Why a fixed ROI graph?","textPreview":"Why a fixed ROI graph?","textChars":22,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/6xofid0r","slide":3,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/lwfy98z6","slide":3,"name":"圆角矩形 4","text":"Structural MRI\nFreeSurfer processing\nROI measurements","textPreview":"Structural MRI | FreeSurfer processing | ROI measurements","textChars":53,"textLines":3,"bbox":[88,520,320,76]}
+{"kind":"textbox","id":"sh/ytofet0f","slide":3,"name":"圆角矩形 5","text":"94 fixed ROI nodes\n47 per hemisphere","textPreview":"94 fixed ROI nodes | 47 per hemisphere","textChars":36,"textLines":2,"bbox":[520,318,250,92]}
+{"kind":"textbox","id":"sh/juxg7yh0","slide":3,"name":"圆角矩形 6","text":"Fixed graph\nself + bilateral +\ntraining covariance edges","textPreview":"Fixed graph | self + bilateral + | training covariance edges","textChars":56,"textLines":3,"bbox":[860,520,330,76]}
+{"kind":"shape","id":"sh/4rahsnyp","slide":3,"name":"右箭头 7","bbox":[430,354,78,22]}
+{"kind":"shape","id":"sh/5sjylsza","slide":3,"name":"右箭头 8","bbox":[785,354,78,22]}
+{"kind":"textbox","id":"sh/98bydw7q","slide":3,"name":"矩形 9","text":"Fixed node semantics make model outputs easier to audit.","textPreview":"Fixed node semantics make model outputs easier to audit.","textChars":56,"textLines":1,"bbox":[38,622,920,18]}
+{"kind":"shape","id":"sh/872xkr6l","slide":3,"name":"矩形 10","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/m50fihof","slide":3,"name":"矩形 12","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/ahgz6t43","slide":3,"name":"图片 16","geometry":"roundRect","bbox":[78,145,310,350]}
+{"kind":"image","id":"im/vi90zylo","slide":3,"name":"图片 17","geometry":"roundRect","bbox":[845,223.94,315,192.13]}
+{"kind":"image","id":"im/wjih83m9","slide":3,"name":"图片 27","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/wt1y7e","slide":3,"text":"Every subject uses the same node order. The graph is a fixed modeling scaffold; it is not an individual connectome.\n\n[Sources]\n- B. Fischl, “FreeSurfer,” NeuroImage, 2012.\n- R. S. Desikan et al., “An automated labeling system…,” NeuroImage, 2006.\n[/Sources]"}
+{"kind":"slide","id":"sl/3xakw5","slide":4,"title":"Credible comparison needs controls","textShapes":15}
+{"kind":"textbox","id":"sh/jqd4feh4","slide":4,"name":"矩形 24","text":"Credible comparison needs controls","textPreview":"Credible comparison needs controls","textChars":34,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/8falcj2p","slide":4,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/tgjm5oja","slide":4,"name":"矩形 2","text":"The final comparison isolates aggregation mechanisms instead of changing the information available to each neural model.","textPreview":"The final comparison isolates aggregation mechanisms instead of changing the information available to each neural model.","textChars":120,"textLines":1,"bbox":[68,118,980,42]}
+{"kind":"shape","id":"sh/uhs3etkv","slide":4,"name":"直线连接符 3","bbox":[115,343,1000,0]}
+{"kind":"textbox","id":"sh/vi147y1g","slide":4,"name":"圆角矩形 4","text":"Train-only\nstatistics","textPreview":"Train-only | statistics","textChars":21,"textLines":2,"bbox":[105,247,132,74]}
+{"kind":"shape","id":"sh/gjalg321","slide":4,"name":"椭圆 5","bbox":[150,325,42,42]}
+{"kind":"textbox","id":"sh/hkjm98jm","slide":4,"name":"矩形 6","text":"CN references","textPreview":"CN references","textChars":13,"textLines":1,"bbox":[90,383,162,30]}
+{"kind":"textbox","id":"sh/ilc3itkr","slide":4,"name":"圆角矩形 7","text":"Fixed ROI\nidentity","textPreview":"Fixed ROI | identity","textChars":18,"textLines":2,"bbox":[330,247,132,74]}
+{"kind":"shape","id":"sh/3ml4by1c","slide":4,"name":"椭圆 8","bbox":[375,325,42,42]}
+{"kind":"textbox","id":"sh/3yp0b6xs","slide":4,"name":"矩形 9","text":"94 nodes","textPreview":"94 nodes","textChars":8,"textLines":1,"bbox":[315,383,162,30]}
+{"kind":"textbox","id":"sh/2xgj21w7","slide":4,"name":"圆角矩形 10","text":"Subject-level\nsplit","textPreview":"Subject-level | split","textChars":19,"textLines":2,"bbox":[555,247,132,74]}
+{"kind":"shape","id":"sh/p0ridgfi","slide":4,"name":"椭圆 11","bbox":[600,325,42,42]}
+{"kind":"textbox","id":"sh/ozy14bex","slide":4,"name":"矩形 12","text":"No test\nselection","textPreview":"No test | selection","textChars":17,"textLines":2,"bbox":[540,383,162,30]}
+{"kind":"textbox","id":"sh/fap076xg","slide":4,"name":"圆角矩形 13","text":"Matched\n56-D input","textPreview":"Matched | 56-D input","textChars":18,"textLines":2,"bbox":[780,247,132,74]}
+{"kind":"shape","id":"sh/e9gzy1wv","slide":4,"name":"椭圆 14","bbox":[825,325,42,42]}
+{"kind":"textbox","id":"sh/1c7i9wfm","slide":4,"name":"矩形 15","text":"Same graph","textPreview":"Same graph","textChars":10,"textLines":1,"bbox":[765,383,162,30]}
+{"kind":"textbox","id":"sh/gby10re1","slide":4,"name":"圆角矩形 16","text":"Three\nseeds","textPreview":"Three | seeds","textChars":11,"textLines":2,"bbox":[1005,247,132,74]}
+{"kind":"shape","id":"sh/z690jqx0","slide":4,"name":"椭圆 17","bbox":[1050,325,42,42]}
+{"kind":"textbox","id":"sh/y50jalwf","slide":4,"name":"矩形 18","text":"Macro-F1","textPreview":"Macro-F1","textChars":8,"textLines":1,"bbox":[990,383,162,30]}
+{"kind":"textbox","id":"sh/a1432pgn","slide":4,"name":"矩形 19","text":"Design implication","textPreview":"Design implication","textChars":18,"textLines":1,"bbox":[92,522,220,28]}
+{"kind":"textbox","id":"sh/vmd4buh8","slide":4,"name":"矩形 20","text":"Freeze inputs, graph construction, seeds, and checkpoints before the one blind-test handoff.","textPreview":"Freeze inputs, graph construction, seeds, and checkpoints before the one blind-test handoff.","textChars":92,"textLines":1,"bbox":[320,522,790,34]}
+{"kind":"shape","id":"sh/wnml4zyd","slide":4,"name":"矩形 21","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/ip4369gj","slide":4,"name":"矩形 23","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/ralozqlg","slide":4,"name":"图片 49","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/3xakw5","slide":4,"text":"This slide defines the validity controls, not a performance result.\n\n[Sources]\n- J. Wen et al., “Convolutional neural networks for classification of Alzheimer’s disease: Overview and reproducible evaluation,” Medical Image Analysis, 2020.\n- P. Veličković et al., “Graph Attention Networks,” ICLR, 2018.\n[/Sources]"}
+{"kind":"slide","id":"sl/wrl61t","slide":5,"title":"One scan per subject","textShapes":7}
+{"kind":"textbox","id":"sh/m1szy9kj","slide":5,"name":"矩形 13","text":"One scan per subject","textPreview":"One scan per subject","textChars":20,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/na58fa9c","slide":5,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/29w765sr","slide":5,"name":"圆角矩形 2","text":"FreeSurfer ROI\nmeasurements","textPreview":"FreeSurfer ROI | measurements","textChars":27,"textLines":2,"bbox":[70,190,285,124]}
+{"kind":"textbox","id":"sh/183qd0r6","slide":5,"name":"圆角矩形 3","text":"Diagnosis labels\nCN / MCI / AD","textPreview":"Diagnosis labels | CN / MCI / AD","textChars":30,"textLines":2,"bbox":[70,390,285,124]}
+{"kind":"textbox","id":"sh/07up4val","slide":5,"name":"圆角矩形 4","text":"Subject-level\nfirst scan","textPreview":"Subject-level | first scan","textChars":24,"textLines":2,"bbox":[450,292,250,112]}
+{"kind":"textbox","id":"sh/f6l8bq9g","slide":5,"name":"圆角矩形 5","text":"Frozen model table\nROI features + label\n+ split","textPreview":"Frozen model table | ROI features + label | + split","textChars":47,"textLines":3,"bbox":[800,292,330,112]}
+{"kind":"shape","id":"sh/e5c725sv","slide":5,"name":"右箭头 6","bbox":[367,243,71,18]}
+{"kind":"shape","id":"sh/d43q90ra","slide":5,"name":"右箭头 7","bbox":[367,443,71,18]}
+{"kind":"shape","id":"sh/s3up0vap","slide":5,"name":"右箭头 8","bbox":[712,339,76,18]}
+{"kind":"textbox","id":"sh/apcj2tkv","slide":5,"name":"矩形 9","text":"No age, sex, education, or other clinical covariates are used.","textPreview":"No age, sex, education, or other clinical covariates are used.","textChars":62,"textLines":1,"bbox":[808,448,310,30]}
+{"kind":"shape","id":"sh/vql0vylg","slide":5,"name":"矩形 10","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/xs3ixo36","slide":5,"name":"矩形 12","text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/s72xsbih","slide":5,"name":"图片 27","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/wrl61t","slide":5,"text":"The project uses structural ROI features and diagnostic labels only.\n\n[Sources]\n- Alzheimer’s Disease Neuroimaging Initiative (ADNI), https://adni.loni.usc.edu/\n[/Sources]"}
+{"kind":"slide","id":"sl/rw54b4","slide":6,"title":"Frozen development split","textShapes":9}
+{"kind":"textbox","id":"sh/kji1ozah","slide":6,"name":"矩形 2","text":"Frozen development split","textPreview":"Frozen development split","textChars":24,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/5kr2h4b2","slide":6,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"shape","id":"sh/ve9kbat0","slide":6,"name":"圆角矩形 3","bbox":[850,152,220,116]}
+{"kind":"textbox","id":"sh/adgji5sf","slide":6,"name":"矩形 4","text":"1,932","textPreview":"1,932","textChars":5,"textLines":1,"bbox":[866,170,188,38]}
+{"kind":"textbox","id":"sh/xgr2dkb6","slide":6,"name":"矩形 5","text":"training subjects","textPreview":"training subjects","textChars":17,"textLines":1,"bbox":[866,216,188,38]}
+{"kind":"shape","id":"sh/wfi1kfal","slide":6,"name":"圆角矩形 6","bbox":[850,300,220,116]}
+{"kind":"textbox","id":"sh/nqpk7ato","slide":6,"name":"矩形 7","text":"414","textPreview":"414","textChars":3,"textLines":1,"bbox":[866,318,188,38]}
+{"kind":"textbox","id":"sh/mpgje5sj","slide":6,"name":"矩形 8","text":"validation subjects","textPreview":"validation subjects","textChars":19,"textLines":1,"bbox":[866,364,188,38]}
+{"kind":"shape","id":"sh/832d876l","slide":6,"name":"圆角矩形 9","bbox":[850,448,220,116]}
+{"kind":"textbox","id":"sh/9obehcn6","slide":6,"name":"矩形 10","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[866,466,188,38]}
+{"kind":"textbox","id":"sh/m1kv6xov","slide":6,"name":"矩形 11","text":"classes: CN, MCI, AD","textPreview":"classes: CN, MCI, AD","textChars":20,"textLines":1,"bbox":[866,512,188,38]}
+{"kind":"textbox","id":"sh/72twf25g","slide":6,"name":"矩形 12","text":"Background charts show source visits; cards define the frozen development split. Test rows remain unloaded.","textPreview":"Background charts show source visits; cards define the frozen development split. Test rows remain unloaded.","textChars":107,"textLines":1,"bbox":[38,622,920,18]}
+{"kind":"shape","id":"sh/kzid476p","slide":6,"name":"矩形 13","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/yx0vixoj","slide":6,"name":"矩形 15","text":"6","textPreview":"6","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/4jilwb21","slide":6,"name":"图片 19","bbox":[58,220.55,745,240.9]}
+{"kind":"image","id":"im/ned4fq1k","slide":6,"name":"图片 33","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/rw54b4","slide":6,"text":"Validation class counts: CN 181, MCI 174, AD 59. Training class counts: CN 845, MCI 812, AD 275. The test set is not loaded in the normal validation run."}
+{"kind":"slide","id":"sl/l1y86m","slide":7,"title":"Slide 7","textShapes":0}
+{"kind":"notes","id":"nt/l1y86m","slide":7,"text":"Review\nOther work"}
+{"kind":"slide","id":"sl/288g3c","slide":8,"title":"Shared 94 × 56 node input","textShapes":10}
+{"kind":"textbox","id":"sh/bydk7e1g","slide":8,"name":"矩形 2","text":"Shared 94 × 56 node input","textPreview":"Shared 94 × 56 node input","textChars":25,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/ax4je90v","slide":8,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"shape","id":"sh/9wb254ja","slide":8,"name":"圆角矩形 4","bbox":[70,530,220,116]}
+{"kind":"textbox","id":"sh/mtkja90z","slide":8,"name":"矩形 5","text":"193","textPreview":"193","textChars":3,"textLines":1,"bbox":[86,548,188,38]}
+{"kind":"textbox","id":"sh/nutk3e1k","slide":8,"name":"矩形 6","text":"tabular ROI features","textPreview":"tabular ROI features","textChars":20,"textLines":1,"bbox":[86,594,188,38]}
+{"kind":"shape","id":"sh/8r6lo3i9","slide":8,"name":"圆角矩形 7","bbox":[330,530,220,116]}
+{"kind":"textbox","id":"sh/tsf2h8ju","slide":8,"name":"矩形 8","text":"94","textPreview":"94","textChars":2,"textLines":1,"bbox":[346,548,188,38]}
+{"kind":"textbox","id":"sh/lcryt0zq","slide":8,"name":"矩形 9","text":"fixed graph nodes","textPreview":"fixed graph nodes","textChars":17,"textLines":1,"bbox":[346,594,188,38]}
+{"kind":"shape","id":"sh/0rixkfy5","slide":8,"name":"圆角矩形 10","bbox":[590,530,220,116]}
+{"kind":"textbox","id":"sh/zq9grahk","slide":8,"name":"矩形 11","text":"56","textPreview":"56","textChars":2,"textLines":1,"bbox":[606,548,188,38]}
+{"kind":"textbox","id":"sh/yp0fi5gz","slide":8,"name":"矩形 12","text":"channels per node","textPreview":"channels per node","textChars":17,"textLines":1,"bbox":[606,594,188,38]}
+{"kind":"textbox","id":"sh/doryp0ze","slide":8,"name":"矩形 13","text":"52 original channels + CN deviation (2) + bilateral difference (2)","textPreview":"52 original channels + CN deviation (2) + bilateral difference (2)","textChars":66,"textLines":1,"bbox":[815,492,335,62]}
+{"kind":"textbox","id":"sh/cnixgvyt","slide":8,"name":"矩形 14","text":"CN reference statistics and left/right differences are calculated with train-only controls.","textPreview":"CN reference statistics and left/right differences are calculated with train-only controls.","textChars":91,"textLines":1,"bbox":[38,622,920,18]}
+{"kind":"shape","id":"sh/bmpgnqh8","slide":8,"name":"矩形 15","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/xkby1kzi","slide":8,"name":"矩形 17","text":"7","textPreview":"7","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/nahonyhs","slide":8,"name":"图片 21","bbox":[44,169.07,735,281.86]}
+{"kind":"image","id":"im/jy1obyx0","slide":8,"name":"图片 22","bbox":[810,138.9,330,296.2]}
+{"kind":"image","id":"im/yxsnitgf","slide":8,"name":"图片 37","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/288g3c","slide":8,"text":"The shared 56-dimensional node tensor is the fairness control for the direct neural comparison. CN reference means and standard deviations come only from training CN subjects."}
+{"kind":"slide","id":"sl/dpv183","slide":9,"title":"Shared 94 × 56 node input","textShapes":10}
+{"kind":"textbox","id":"sh/wjehovy5","slide":9,"name":"矩形 2","text":"Shared 94 × 56 node input","textPreview":"Shared 94 × 56 node input","textChars":25,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/xknix0fq","slide":9,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"shape","id":"sh/mtwzilg3","slide":9,"name":"圆角矩形 4","bbox":[70,530,220,116]}
+{"kind":"textbox","id":"sh/9wnyt0fe","slide":9,"name":"矩形 5","text":"193","textPreview":"193","textChars":3,"textLines":1,"bbox":[86,548,188,38]}
+{"kind":"textbox","id":"sh/ovehkvyt","slide":9,"name":"矩形 6","text":"tabular ROI features","textPreview":"tabular ROI features","textChars":20,"textLines":1,"bbox":[86,594,188,38]}
+{"kind":"shape","id":"sh/zqlgn6xc","slide":9,"name":"圆角矩形 7","bbox":[330,530,220,116]}
+{"kind":"textbox","id":"sh/epczelgr","slide":9,"name":"矩形 8","text":"94","textPreview":"94","textChars":2,"textLines":1,"bbox":[346,548,188,38]}
+{"kind":"textbox","id":"sh/cbmtkzu9","slide":9,"name":"矩形 9","text":"fixed graph nodes","textPreview":"fixed graph nodes","textChars":17,"textLines":1,"bbox":[346,594,188,38]}
+{"kind":"shape","id":"sh/dcvud4vu","slide":9,"name":"圆角矩形 10","bbox":[590,530,220,116]}
+{"kind":"textbox","id":"sh/q94bi9cj","slide":9,"name":"矩形 11","text":"56","textPreview":"56","textChars":2,"textLines":1,"bbox":[606,548,188,38]}
+{"kind":"textbox","id":"sh/badcbud4","slide":9,"name":"矩形 12","text":"channels per node","textPreview":"channels per node","textChars":17,"textLines":1,"bbox":[606,594,188,38]}
+{"kind":"textbox","id":"sh/o72tgzud","slide":9,"name":"矩形 13","text":"52 original channels + CN deviation (2) + bilateral difference (2)","textPreview":"52 original channels + CN deviation (2) + bilateral difference (2)","textChars":66,"textLines":1,"bbox":[815,492,335,62]}
+{"kind":"textbox","id":"sh/p8bu94vy","slide":9,"name":"矩形 14","text":"CN reference statistics and left/right differences are calculated with train-only controls.","textPreview":"CN reference statistics and left/right differences are calculated with train-only controls.","textChars":91,"textLines":1,"bbox":[38,622,920,18]}
+{"kind":"shape","id":"sh/25kbepw7","slide":9,"name":"矩形 15","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/836tsjuh","slide":9,"name":"矩形 17","text":"7","textPreview":"7","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/u9sjqhcf","slide":9,"name":"图片 21","bbox":[44,169.07,735,281.86]}
+{"kind":"image","id":"im/i5832hw7","slide":9,"name":"图片 22","bbox":[810,138.9,330,296.2]}
+{"kind":"image","id":"im/j6hkvmds","slide":9,"name":"图片 37","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/dpv183","slide":9,"text":"The shared 56-dimensional node tensor is the fairness control for the direct neural comparison. CN reference means and standard deviations come only from training CN subjects."}
+{"kind":"slide","id":"sl/a8zgtr","slide":10,"title":"Why graph-based CN / MCI / AD?","textShapes":8}
+{"kind":"textbox","id":"sh/8j6lgfi1","slide":10,"name":"矩形 2","text":"Why graph-based CN / MCI / AD?","textPreview":"Why graph-based CN / MCI / AD?","textChars":30,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/94f29kjm","slide":10,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/v6xkba1s","slide":10,"name":"圆角矩形 3","text":"Distributed ROI\nchanges","textPreview":"Distributed ROI | changes","textChars":23,"textLines":2,"bbox":[805,160,330,46]}
+{"kind":"textbox","id":"sh/a5o3i507","slide":10,"name":"圆角矩形 4","text":"MCI is the\nhardest class","textPreview":"MCI is the | hardest class","textChars":24,"textLines":2,"bbox":[805,240,330,46]}
+{"kind":"textbox","id":"sh/x8z2dkzi","slide":10,"name":"圆角矩形 5","text":"ROI-level\ninterpretation","textPreview":"ROI-level | interpretation","textChars":24,"textLines":2,"bbox":[805,320,330,46]}
+{"kind":"textbox","id":"sh/w7qlkfix","slide":10,"name":"圆角矩形 6","text":"CN","textPreview":"CN","textChars":2,"textLines":1,"bbox":[828,450,76,54]}
+{"kind":"textbox","id":"sh/badkzq18","slide":10,"name":"圆角矩形 7","text":"MCI","textPreview":"MCI","textChars":3,"textLines":1,"bbox":[944,450,76,54]}
+{"kind":"textbox","id":"sh/q94j6l0n","slide":10,"name":"圆角矩形 8","text":"AD","textPreview":"AD","textChars":2,"textLines":1,"bbox":[1060,450,76,54]}
+{"kind":"shape","id":"sh/8r2tg7u9","slide":10,"name":"直线连接符 9","bbox":[904,477,40,0]}
+{"kind":"shape","id":"sh/tsbu9cbu","slide":10,"name":"直线连接符 10","bbox":[1020,477,40,0]}
+{"kind":"shape","id":"sh/7qtc72t4","slide":10,"name":"矩形 12","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/hwvudcb6","slide":10,"name":"矩形 14","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/xof6lovm","slide":10,"name":"图片 18","geometry":"roundRect","bbox":[50,122.5,715,455]}
+{"kind":"image","id":"im/cn6pcje1","slide":10,"name":"图片 31","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/a8zgtr","slide":10,"text":"The task is three-class stage classification, not causal inference.\n\n[Sources]\n- Alzheimer’s Disease Neuroimaging Initiative (ADNI), https://adni.loni.usc.edu/\n- Template-provided brain comparison image attributed in the source deck to Wikimedia Commons.\n[/Sources]"}
+{"kind":"slide","id":"sl/0khgvv","slide":11,"title":"Why graph-based CN / MCI / AD?","textShapes":8}
+{"kind":"textbox","id":"sh/kba5ofmp","slide":11,"name":"矩形 2","text":"Why graph-based CN / MCI / AD?","textPreview":"Why graph-based CN / MCI / AD?","textChars":30,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/lcjmxknu","slide":11,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/7e14zu50","slide":11,"name":"圆角矩形 3","text":"Distributed ROI\nchanges","textPreview":"Distributed ROI | changes","textChars":23,"textLines":2,"bbox":[805,160,330,46]}
+{"kind":"textbox","id":"sh/6dsnqp4f","slide":11,"name":"圆角矩形 4","text":"MCI is the\nhardest class","textPreview":"MCI is the | hardest class","textChars":24,"textLines":2,"bbox":[805,240,330,46]}
+{"kind":"textbox","id":"sh/tg3m1kn6","slide":11,"name":"圆角矩形 5","text":"ROI-level\ninterpretation","textPreview":"ROI-level | interpretation","textChars":24,"textLines":2,"bbox":[805,320,330,46]}
+{"kind":"textbox","id":"sh/8fa5sfml","slide":11,"name":"圆角矩形 6","text":"CN","textPreview":"CN","textChars":2,"textLines":1,"bbox":[828,450,76,54]}
+{"kind":"textbox","id":"sh/vil43u5c","slide":11,"name":"圆角矩形 7","text":"MCI","textPreview":"MCI","textChars":3,"textLines":1,"bbox":[944,450,76,54]}
+{"kind":"textbox","id":"sh/uhcnup4r","slide":11,"name":"圆角矩形 8","text":"AD","textPreview":"AD","textChars":2,"textLines":1,"bbox":[1060,450,76,54]}
+{"kind":"shape","id":"sh/4nutgjax","slide":11,"name":"直线连接符 9","bbox":[904,477,40,0]}
+{"kind":"shape","id":"sh/5o3u9ori","slide":11,"name":"直线连接符 10","bbox":[1020,477,40,0]}
+{"kind":"shape","id":"sh/j2lc7y9s","slide":11,"name":"矩形 12","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/tsnud8ru","slide":11,"name":"矩形 14","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/lkzy1gva","slide":11,"name":"图片 18","geometry":"roundRect","bbox":[50,122.5,715,455]}
+{"kind":"image","id":"im/0jqx8ve5","slide":11,"name":"图片 31","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/0khgvv","slide":11,"text":"The task is three-class stage classification, not causal inference.\n\n[Sources]\n- Alzheimer’s Disease Neuroimaging Initiative (ADNI), https://adni.loni.usc.edu/\n- Template-provided brain comparison image attributed in the source deck to Wikimedia Commons.\n[/Sources]"}
+{"kind":"slide","id":"sl/a8h3xf","slide":12,"title":"Standard GAT on a fixed graph","textShapes":12}
+{"kind":"textbox","id":"sh/ydkjqxg3","slide":12,"name":"矩形 17","text":"Standard GAT on a fixed graph","textPreview":"Standard GAT on a fixed graph","textChars":29,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/n6507itg","slide":12,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/m5cjyxsv","slide":12,"name":"圆角矩形 2","text":"Subject\nfeatures","textPreview":"Subject | features","textChars":16,"textLines":2,"bbox":[82,150,190,82]}
+{"kind":"textbox","id":"sh/143i5sba","slide":12,"name":"圆角矩形 3","text":"94 ROI\nnodes","textPreview":"94 ROI | nodes","textChars":12,"textLines":2,"bbox":[326,150,190,82]}
+{"kind":"shape","id":"sh/03u1wna5","slide":12,"name":"右箭头 4","bbox":[284,182,30,18]}
+{"kind":"textbox","id":"sh/z2l03itk","slide":12,"name":"圆角矩形 5","text":"Fixed graph\n3 edge types","textPreview":"Fixed graph | 3 edge types","textChars":24,"textLines":2,"bbox":[570,150,190,82]}
+{"kind":"shape","id":"sh/ehcjudsz","slide":12,"name":"右箭头 6","bbox":[528,182,30,18]}
+{"kind":"textbox","id":"sh/l072hcbu","slide":12,"name":"圆角矩形 7","text":"CN / MCI / AD\nlogits","textPreview":"CN / MCI / AD | logits","textChars":20,"textLines":2,"bbox":[814,150,190,82]}
+{"kind":"shape","id":"sh/kzy187a9","slide":12,"name":"右箭头 8","bbox":[772,182,30,18]}
+{"kind":"shape","id":"sh/ml0jidgv","slide":12,"name":"椭圆 9","bbox":[406,382,58,58]}
+{"kind":"textbox","id":"sh/nm90rixg","slide":12,"name":"矩形 10","text":"Self","textPreview":"Self","textChars":4,"textLines":1,"bbox":[376,447,118,26]}
+{"kind":"shape","id":"sh/o7i1kny1","slide":12,"name":"椭圆 11","bbox":[554,330,58,58]}
+{"kind":"textbox","id":"sh/98ritsfm","slide":12,"name":"矩形 12","text":"Bilateral","textPreview":"Bilateral","textChars":9,"textLines":1,"bbox":[524,395,118,26]}
+{"kind":"shape","id":"sh/ehgjedgz","slide":12,"name":"椭圆 13","bbox":[660,430,58,58]}
+{"kind":"textbox","id":"sh/zip0nih4","slide":12,"name":"矩形 14","text":"Covariance","textPreview":"Covariance","textChars":10,"textLines":1,"bbox":[630,495,118,26]}
+{"kind":"shape","id":"sh/0ji1g3yp","slide":12,"name":"椭圆 15","bbox":[500,490,58,58]}
+{"kind":"textbox","id":"sh/1krip8za","slide":12,"name":"矩形 16","text":"ROI node","textPreview":"ROI node","textChars":8,"textLines":1,"bbox":[470,555,118,26]}
+{"kind":"shape","id":"sh/k32pwf61","slide":12,"name":"直线箭头连接符 44","bbox":[464,379.51,98.49,31.49]}
+{"kind":"shape","id":"sh/qxwvqh0n","slide":12,"name":"直线箭头连接符 45","bbox":[603.51,379.51,64.99,58.99]}
+{"kind":"shape","id":"sh/bypwjmhs","slide":12,"name":"直线箭头连接符 46","bbox":[455.51,431.51,52.99,66.99]}
+{"kind":"shape","id":"sh/czydsrid","slide":12,"name":"直线箭头连接符 47","bbox":[558,479.51,110.49,39.49]}
+{"kind":"textbox","id":"sh/h836x0ru","slide":12,"name":"圆角矩形 21","text":"GAT: two layers · four heads","textPreview":"GAT: two layers · four heads","textChars":28,"textLines":1,"bbox":[800,360,330,82]}
+{"kind":"textbox","id":"sh/g7up4va9","slide":12,"name":"矩形 22","text":"LayerNorm · ELU · dropout · mean/max graph pooling","textPreview":"LayerNorm · ELU · dropout · mean/max graph pooling","textChars":50,"textLines":1,"bbox":[742,468,440,52]}
+{"kind":"shape","id":"sh/3aloza90","slide":12,"name":"矩形 23","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/5c3q1krq","slide":12,"name":"矩形 25","text":"8","textPreview":"8","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/ito7a5wn","slide":12,"name":"图片 53","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/a8h3xf","slide":12,"text":"Attention is normalized over incoming edges for each destination ROI. It supports adaptive neighbor weighting, not causal interpretation.\n\n[Sources]\n- P. Veličković et al., “Graph Attention Networks,” ICLR, 2018.\n[/Sources]"}
+{"kind":"slide","id":"sl/uc2wno","slide":13,"title":"Two comparison scopes","textShapes":9}
+{"kind":"textbox","id":"sh/gjmdo72t","slide":13,"name":"矩形 17","text":"Two comparison scopes","textPreview":"Two comparison scopes","textChars":21,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/h4f61wzm","slide":13,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/g3658ri1","slide":13,"name":"圆角矩形 2","text":"193 ROI\nfeatures","textPreview":"193 ROI | features","textChars":16,"textLines":2,"bbox":[70,180,205,100]}
+{"kind":"textbox","id":"sh/7edovmhk","slide":13,"name":"圆角矩形 3","text":"Tabular reference\nSVM / RF / XGBoost","textPreview":"Tabular reference | SVM / RF / XGBoost","textChars":36,"textLines":2,"bbox":[345,180,225,100]}
+{"kind":"textbox","id":"sh/6d4n2h0z","slide":13,"name":"圆角矩形 4","text":"Shared graph\n94 × 56 nodes","textPreview":"Shared graph | 94 × 56 nodes","textChars":26,"textLines":2,"bbox":[70,385,205,100]}
+{"kind":"textbox","id":"sh/tgf6xwzq","slide":13,"name":"圆角矩形 5","text":"MLP · GNN · GCN\nGraphSAGE · GAT","textPreview":"MLP · GNN · GCN | GraphSAGE · GAT","textChars":31,"textLines":2,"bbox":[345,385,225,100]}
+{"kind":"textbox","id":"sh/sf654ri5","slide":13,"name":"圆角矩形 6","text":"Common\ntraining protocol","textPreview":"Common | training protocol","textChars":24,"textLines":2,"bbox":[660,282,205,100]}
+{"kind":"textbox","id":"sh/raho76ho","slide":13,"name":"圆角矩形 7","text":"Validation metrics\nMacro-F1 · MCI F1","textPreview":"Validation metrics | Macro-F1 · MCI F1","textChars":36,"textLines":2,"bbox":[940,282,230,100]}
+{"kind":"shape","id":"sh/q98ne103","slide":13,"name":"右箭头 8","bbox":[287,221,46,18]}
+{"kind":"shape","id":"sh/cb6xwr21","slide":13,"name":"右箭头 9","bbox":[287,426,46,18]}
+{"kind":"shape","id":"sh/dcfepwjm","slide":13,"name":"右箭头 10","bbox":[582,221,66,18]}
+{"kind":"shape","id":"sh/q94fuhkv","slide":13,"name":"右箭头 11","bbox":[582,426,66,18]}
+{"kind":"shape","id":"sh/baxwnm1g","slide":13,"name":"右箭头 12","bbox":[877,323,51,18]}
+{"kind":"textbox","id":"sh/o7mxs72p","slide":13,"name":"矩形 13","text":"Direct neural table: same 94 × 56 input and fixed graph. Tabular models remain a separate 193-feature reference.","textPreview":"Direct neural table: same 94 × 56 input and fixed graph. Tabular models remain a separate 193-feature reference.","textChars":112,"textLines":1,"bbox":[395,552,500,32]}
+{"kind":"shape","id":"sh/p8velcja","slide":13,"name":"矩形 14","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/3mdwj214","slide":13,"name":"矩形 16","text":"9","textPreview":"9","textChars":1,"textLines":1,"bbox":[1082,660,30,22]}
+{"kind":"image","id":"im/u5cz61of","slide":13,"name":"图片 35","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/uc2wno","slide":13,"text":"Matched neural comparison: GAT, MLP, parameter-matched MLP, GNN, GCN, and GraphSAGE share the same 94 × 56 tensor. Tabular SVM/RF/XGBoost use 193 ROI columns and are not a mechanism ranking.\n\n[Sources]\n- W. Hamilton, R. Ying, and J. Leskovec, “Inductive Representation Learning on Large Graphs,” NeurIPS, 2017.\n- P. Veličković et al., “Graph Attention Networks,” ICLR, 2018.\n[/Sources]"}
+{"kind":"slide","id":"sl/zzpxtp","slide":14,"title":"GAT selected; test locked","textShapes":9}
+{"kind":"textbox","id":"sh/l47mh0va","slide":14,"name":"矩形 19","text":"GAT selected; test locked","textPreview":"GAT selected; test locked","textChars":25,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/d87e1oja","slide":14,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/s7yxsjip","slide":14,"name":"圆角矩形 2","text":"Primary result","textPreview":"Primary result","textChars":14,"textLines":1,"bbox":[105,145,385,62]}
+{"kind":"textbox","id":"sh/fapw3y10","slide":14,"name":"圆角矩形 3","text":"GAT: 0.6355 ± 0.0046","textPreview":"GAT: 0.6355 ± 0.0046","textChars":20,"textLines":1,"bbox":[690,145,385,62]}
+{"kind":"shape","id":"sh/e9gfut0f","slide":14,"name":"直线连接符 4","bbox":[506,176,168,0]}
+{"kind":"textbox","id":"sh/1c7e58j6","slide":14,"name":"圆角矩形 5","text":"Direct neural result","textPreview":"Direct neural result","textChars":20,"textLines":1,"bbox":[105,241,385,62]}
+{"kind":"textbox","id":"sh/0byxw3il","slide":14,"name":"圆角矩形 6","text":"GAT > GNN / MLP / GCN / SAGE","textPreview":"GAT > GNN / MLP / GCN / SAGE","textChars":28,"textLines":1,"bbox":[690,241,385,62]}
+{"kind":"shape","id":"sh/ne9w7yhc","slide":14,"name":"直线连接符 7","bbox":[506,272,168,0]}
+{"kind":"textbox","id":"sh/2d0fyt0r","slide":14,"name":"圆角矩形 8","text":"MCI remains difficult","textPreview":"MCI remains difficult","textChars":21,"textLines":1,"bbox":[105,337,385,62]}
+{"kind":"textbox","id":"sh/0r2dcfqp","slide":14,"name":"圆角矩形 9","text":"Report class-level metrics","textPreview":"Report class-level metrics","textChars":26,"textLines":1,"bbox":[690,337,385,62]}
+{"kind":"shape","id":"sh/1sbe5kra","slide":14,"name":"直线连接符 10","bbox":[506,368,168,0]}
+{"kind":"textbox","id":"sh/e5kva58j","slide":14,"name":"圆角矩形 11","text":"Final test status","textPreview":"Final test status","textChars":17,"textLines":1,"bbox":[105,433,385,62]}
+{"kind":"textbox","id":"sh/f6tw3a94","slide":14,"name":"圆角矩形 12","text":"Not executed — no test-set claim","textPreview":"Not executed — no test-set claim","textChars":32,"textLines":1,"bbox":[690,433,385,62]}
+{"kind":"shape","id":"sh/ov2dgzql","slide":14,"name":"直线连接符 13","bbox":[506,464,168,0]}
+{"kind":"shape","id":"sh/nutw7u90","slide":14,"name":"矩形 16","bbox":[0,648,1280,48]}
+{"kind":"image","id":"im/j2lozipg","slide":14,"name":"图片 39","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/zzpxtp","slide":14,"text":"Local project evidence: runtime_outputs/gat_validation_optimization_v1/neural_validation_summary.csv. GAT validation Macro-F1 is 0.6354721012 ± 0.0046166601 across seeds 1, 42, and 2026. Blind-test outputs do not exist because RUN_FINAL_TEST remains false."}
+{"kind":"slide","id":"sl/0p1iwv","slide":15,"title":"GAT selected for final testing","textShapes":11}
+{"kind":"textbox","id":"sh/a9c32d4r","slide":15,"name":"矩形 19","text":"GAT selected for final testing","textPreview":"GAT selected for final testing","textChars":30,"textLines":1,"bbox":[38,28,1120,56]}
+{"kind":"shape","id":"sh/4neh8vad","slide":15,"name":"矩形 1","bbox":[38,88,132,6]}
+{"kind":"textbox","id":"sh/5ony10ry","slide":15,"name":"圆角矩形 2","text":"Fair\nShared 94 × 56 neural input","textPreview":"Fair | Shared 94 × 56 neural input","textChars":32,"textLines":2,"bbox":[95,160,310,150]}
+{"kind":"textbox","id":"sh/qpwzalsj","slide":15,"name":"圆角矩形 3","text":"Selected\nHighest matched-input validation Macro-F1","textPreview":"Selected | Highest matched-input validation Macro-F1","textChars":50,"textLines":2,"bbox":[485,160,310,150]}
+{"kind":"textbox","id":"sh/rq5g3q94","slide":15,"name":"圆角矩形 4","text":"Bounded\nNo blind-test result yet","textPreview":"Bounded | No blind-test result yet","textChars":32,"textLines":2,"bbox":[875,160,310,150]}
+{"kind":"shape","id":"sh/sryhcvq9","slide":15,"name":"右箭头 5","bbox":[417,226,56,18]}
+{"kind":"shape","id":"sh/ds7y50ru","slide":15,"name":"右箭头 6","bbox":[807,226,56,18]}
+{"kind":"textbox","id":"sh/6tcfy1sz","slide":15,"name":"矩形 7","text":"One valid next step","textPreview":"One valid next step","textChars":19,"textLines":1,"bbox":[398,405,470,36]}
+{"kind":"textbox","id":"sh/7ulgr69k","slide":15,"name":"圆角矩形 8","text":"Freeze","textPreview":"Freeze","textChars":6,"textLines":1,"bbox":[210,475,170,82]}
+{"kind":"textbox","id":"sh/36pkr21c","slide":15,"name":"圆角矩形 9","text":"Handoff","textPreview":"Handoff","textChars":7,"textLines":1,"bbox":[434,475,170,82]}
+{"kind":"shape","id":"sh/i5w3yxkr","slide":15,"name":"右箭头 10","bbox":[392,507,30,18]}
+{"kind":"textbox","id":"sh/5872tcji","slide":15,"name":"圆角矩形 11","text":"Run once","textPreview":"Run once","textChars":8,"textLines":1,"bbox":[658,475,170,82]}
+{"kind":"shape","id":"sh/47yl072x","slide":15,"name":"右箭头 12","bbox":[616,507,30,18]}
+{"kind":"textbox","id":"sh/vi5knilg","slide":15,"name":"圆角矩形 13","text":"Report all outputs","textPreview":"Report all outputs","textChars":18,"textLines":1,"bbox":[882,475,170,82]}
+{"kind":"shape","id":"sh/uhwjuxkv","slide":15,"name":"右箭头 14","bbox":[840,507,30,18]}
+{"kind":"textbox","id":"sh/hkn2ps36","slide":15,"name":"矩形 15","text":"Questions","textPreview":"Questions","textChars":9,"textLines":1,"bbox":[522,588,236,44]}
+{"kind":"shape","id":"sh/gje1wn21","slide":15,"name":"矩形 16","bbox":[0,648,1280,48]}
+{"kind":"textbox","id":"sh/7elkjil4","slide":15,"name":"矩形 17","text":"Validation report · protected blind-test handoff","textPreview":"Validation report · protected blind-test handoff","textChars":48,"textLines":1,"bbox":[18,661,620,22]}
+{"kind":"image","id":"im/sfitsbe5","slide":15,"name":"图片 39","bbox":[1167.76,652,32.48,38]}
+{"kind":"notes","id":"nt/0p1iwv","slide":15,"text":"Close with the distinction between selection and generalization: GAT is selected by validation, but the next empirical conclusion must come from the one frozen blind-test run.\n\nLocal project evidence: frozen_validation_configs.json and classical_frozen_configs.csv."}

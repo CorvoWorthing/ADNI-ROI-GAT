@@ -1,0 +1,743 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/6lsnupw7",
+    "id": "6lsnupw7",
+    "slide": 14,
+    "layoutId": "/ppt/slideLayouts/slideLayout4.xml",
+    "layoutName": "DEFAULT",
+    "masterLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "fontScheme": {
+      "name": "Office",
+      "majorFont": {
+        "latinTypeface": "Calibri Light",
+        "eastAsianTypeface": "Calibri Light",
+        "complexScriptTypeface": "Calibri Light"
+      },
+      "minorFont": {
+        "latinTypeface": "Calibri",
+        "eastAsianTypeface": "Calibri",
+        "complexScriptTypeface": "Calibri"
+      }
+    },
+    "typefaces": [
+      "Aptos",
+      "Aptos Display",
+      "Calibri",
+      "Calibri Light"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "/ppt/slideLayouts/slideLayout4.xml",
+      "name": "DEFAULT",
+      "parentLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "/ppt/slideMasters/slideMaster1.xml",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wbydknq1",
+      "id": "3",
+      "name": "Text 1",
+      "bbox": [
+        43.2,
+        46.08,
+        1132.8,
+        40.32
+      ],
+      "geometry": "rect",
+      "text": "Training Behaviour: Early Stopping Selects the Checkpoint",
+      "textPreview": "Training Behaviour: Early Stopping Selects the Checkpoint",
+      "resolvedFontSize": 23.4,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "tx1",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "shrinkText",
+        "autoFitScale": 0.98,
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Training Behaviour: Early Stopping Selects the Checkpoint"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Training Behaviour: Early Stopping Selects the Checkpoint",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Training Behaviour: Early Stopping Selects the Checkpoint",
+              "fontSize": 34.67,
+              "typeface": "Aptos Display",
+              "color": "#1E2A3A",
+              "bold": true
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jepwf2pc",
+      "id": "4",
+      "name": "Shape 2",
+      "bbox": [
+        44.16,
+        99.84,
+        120,
+        5.76
+      ],
+      "geometry": "rect",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "tx1",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#F8D000",
+      "lineColor": "rgba(248, 208, 0, 0)",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/idgvmx8r",
+      "id": "5",
+      "name": "Text 3",
+      "bbox": [
+        43.2,
+        113.28,
+        1152,
+        33.6
+      ],
+      "geometry": "rect",
+      "text": "A representative GAT run shows learning progress and why the validation checkpoint is used.",
+      "textPreview": "A representative GAT run shows learning progress and why the validation checkpoint is used.",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "tx1",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "shrinkText",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "A representative GAT run shows learning progress and why the validation checkpoint is used."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "A representative GAT run shows learning progress and why the validation checkpoint is used.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "A representative GAT run shows learning progress and why the validation checkpoint is used.",
+              "fontSize": 17.33,
+              "typeface": "Aptos",
+              "color": "#667085"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5grehs7i",
+      "id": "6",
+      "name": "Shape 4",
+      "bbox": [
+        48,
+        149.28,
+        787.2,
+        486.72
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "tx1",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8DEE9",
+      "lineWidth": 1.07
+    },
+    {
+      "order": 5,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/bmlw7u10",
+      "id": "18",
+      "name": "Image 0",
+      "bbox": [
+        57.6,
+        202.73,
+        768,
+        353.67
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image20.png",
+        "contentType": "image/png",
+        "byteLength": 259676
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image20.png",
+        "contentType": "image/png",
+        "byteLength": 259676
+      }
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x4ni9ofy",
+      "id": "11",
+      "name": "Text 8",
+      "bbox": [
+        43.2,
+        679.68,
+        1171.2,
+        21.12
+      ],
+      "geometry": "rect",
+      "text": "This is one representative run, not the three-seed average.",
+      "textPreview": "This is one representative run, not the three-seed average.",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "tx1",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "This is one representative run, not the three-seed average."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "This is one representative run, not the three-seed average.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "This is one representative run, not the three-seed average.",
+              "fontSize": 11.33,
+              "typeface": "Aptos",
+              "color": "#667085"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a1wze9g7",
+      "id": "12",
+      "name": "圆角矩形 11",
+      "bbox": [
+        864,
+        131.53,
+        312.07,
+        119.07
+      ],
+      "geometry": "roundRect",
+      "text": "Representative run\nSeed 42\nselected by validation Macro-F1\n",
+      "textPreview": "Representative run | Seed 42 | selected by validation Macro-F1 |",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "tx1",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 5,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Representative run"
+          },
+          {
+            "index": 2,
+            "text": "Seed 42"
+          },
+          {
+            "index": 3,
+            "text": "selected by validation"
+          },
+          {
+            "index": 4,
+            "text": "Macro-F1"
+          },
+          {
+            "index": 5,
+            "text": ""
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Representative run\nSeed 42\nselected by validation Macro-F1",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#172A45",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Representative run\n",
+              "typeface": "Aptos",
+              "color": "#667085"
+            },
+            {
+              "index": 2,
+              "text": "Seed 42\n",
+              "typeface": "Aptos",
+              "color": "#10233E"
+            },
+            {
+              "index": 3,
+              "text": "selected by validation Macro-F1",
+              "typeface": "Aptos",
+              "color": "#667085"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8DEE8",
+      "lineWidth": 1
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kre1k3y9",
+      "id": "14",
+      "name": "圆角矩形 13",
+      "bbox": [
+        864,
+        291.87,
+        312.07,
+        206.33
+      ],
+      "geometry": "roundRect",
+      "text": "Reading the curve\n• Training loss generally decreases.\n• Validation loss fluctuates after early improvement.\n• Best checkpoint is retained instead of the final epoch.\n\n",
+      "textPreview": "Reading the curve | • Training loss generally decreases. | • Validation loss fluctuates after early improvement. | • Best checkpoint is r...",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "tx1",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 9,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Reading the curve"
+          },
+          {
+            "index": 2,
+            "text": "• Training loss generally"
+          },
+          {
+            "index": 3,
+            "text": "decreases."
+          },
+          {
+            "index": 4,
+            "text": "• Validation loss fluctuates"
+          },
+          {
+            "index": 5,
+            "text": "after early improvement."
+          },
+          {
+            "index": 6,
+            "text": "• Best checkpoint is retained"
+          },
+          {
+            "index": 7,
+            "text": "instead of the final epoch."
+          },
+          {
+            "index": 8,
+            "text": ""
+          },
+          {
+            "index": 9,
+            "text": ""
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Reading the curve\n• Training loss generally decreases.\n• Validation loss fluctuates after early improvement.\n• Best checkpoint is retained instead of the final epoch.\n",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#172A45",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Reading the curve\n",
+              "typeface": "Aptos",
+              "color": "#10233E"
+            },
+            {
+              "index": 2,
+              "text": "• Training loss generally decreases.\n• Validation loss fluctuates after early improvement.\n• Best checkpoint is retained instead of the final epoch.\n",
+              "typeface": "Aptos",
+              "color": "#1E2A3A"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8DEE8",
+      "lineWidth": 1
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ls7idofu",
+      "id": "15",
+      "name": "圆角矩形 14",
+      "bbox": [
+        864,
+        535.4,
+        312.07,
+        101.33
+      ],
+      "geometry": "roundRect",
+      "text": "Why this matters\n• It helps limit overfitting during model selection.\n\n\n\n",
+      "textPreview": "Why this matters | • It helps limit overfitting during model selection. |  |  |  |",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "tx1",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 7,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Why this matters"
+          },
+          {
+            "index": 2,
+            "text": "• It helps limit overfitting"
+          },
+          {
+            "index": 3,
+            "text": "during model selection."
+          },
+          {
+            "index": 4,
+            "text": ""
+          },
+          {
+            "index": 5,
+            "text": ""
+          },
+          {
+            "index": 6,
+            "text": ""
+          },
+          {
+            "index": 7,
+            "text": ""
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Why this matters\n• It helps limit overfitting during model selection.\n",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#172A45",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Why this matters\n",
+              "typeface": "Aptos",
+              "color": "#2E7D32"
+            },
+            {
+              "index": 2,
+              "text": "• ",
+              "typeface": "Aptos",
+              "color": "#1E2A3A"
+            },
+            {
+              "index": 3,
+              "text": "It helps limit overfitting during model selection.",
+              "typeface": "Aptos",
+              "color": "#1E2A3A"
+            },
+            {
+              "index": 4,
+              "text": "\n",
+              "typeface": "Aptos",
+              "color": "#1E2A3A"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#172A45",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "\n",
+              "typeface": "Aptos",
+              "color": "#1E2A3A"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8DEE8",
+      "lineWidth": 1
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z650byxo",
+      "id": "17",
+      "name": "矩形 16",
+      "bbox": [
+        0,
+        647.98,
+        1279.93,
+        48
+      ],
+      "geometry": "rect",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "tx1",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#FFD500",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/alcvepkf",
+      "id": "19",
+      "name": "图片 39",
+      "bbox": [
+        1167.7,
+        651.98,
+        32.47,
+        38
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image3.png",
+        "contentType": "image/png",
+        "byteLength": 64931
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image3.png",
+        "contentType": "image/png",
+        "byteLength": 64931
+      }
+    }
+  ],
+  "composeRuns": []
+}

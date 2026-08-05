@@ -1,0 +1,15 @@
+Source deck: doc/COMP9444_GAT_Final_Presentation.pptx
+Source slide count: 12
+
+Template observations
+- 16:9 white canvas with a dark title, short yellow rule, full-width yellow footer, page number, and school logo.
+- Primary typography: Calibri; titles are 34 px, bold, and positioned at x=38 / y=28.
+- Content slides use a large left visual panel and concise right-side callouts; the data-input slide adds three yellow metric cards.
+- Reusable source frames: slide 8 (two visual zones plus three metric cards) and slide 2 (one large visual zone, three callouts, and three compact bottom labels).
+
+Insertion contract
+- Preserve all 12 source slides in their original order and appearance.
+- Insert three methods slides after source slide 8, yielding output slides 9–11.
+- Output slide 9 duplicates source slide 8: replace its two inherited visual elements with the ROI edge schematic and graph-construction flow, then rewrite metric-card labels.
+- Output slides 10 and 11 duplicate source slide 2: replace its inherited large image and rewrite the three callouts and bottom labels.
+- Retain the title rule, footer, page number element, logo, image zones, card geometry, and margins from the template.

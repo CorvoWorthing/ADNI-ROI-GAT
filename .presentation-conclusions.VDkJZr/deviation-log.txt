@@ -1,0 +1,4 @@
+Output slide 16 (from source slide 16)
+- Rewrites the inherited title, subtitle, three conclusion cards, lower workflow label, and four inherited workflow boxes.
+- Preserves all card geometry, arrow geometry, typography settings, title rule, footer, page marker, and school logo.
+- The existing lower workflow is repurposed from project actions to clinical-validation gates, because the user's requested conclusion concerns medical feasibility.
