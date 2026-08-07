@@ -1,0 +1,11 @@
+Output slide 9 (from source slide 8)
+- Replaces inherited data-feature image zones with independently embedded project-generated ROI edge schematic and graph-construction flow to explain fixed graph topology. This preserves the shared source media on the original data-input slide.
+- Rewrites inherited metric-card labels from feature statistics to graph statistics; no template geometry is changed.
+
+Output slide 10 (from source slide 2)
+- Replaces the inherited MRI image zone with an independently embedded project-generated single-head attention diagram. This preserves the shared source media on the original motivation slide.
+- Rewrites inherited callouts and bottom labels to summarize projection, incoming-edge softmax, and weighted aggregation.
+
+Output slide 11 (from source slide 2)
+- Replaces the inherited MRI image zone with an independently embedded project-generated complete model architecture diagram. This preserves the shared source media on the original motivation slide.
+- Rewrites inherited callouts and bottom labels to summarize two GAT layers, four attention heads, graph readout, and the three-class output.

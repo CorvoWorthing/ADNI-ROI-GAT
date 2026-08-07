@@ -1,0 +1,39 @@
+{
+  "outputSlides": [
+    { "outputSlide": 1, "sourceSlide": 1, "narrativeRole": "preserve-only title slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 2, "sourceSlide": 2, "narrativeRole": "preserve-only project framing slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 3, "sourceSlide": 3, "narrativeRole": "preserve-only modelling rationale slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 4, "sourceSlide": 4, "narrativeRole": "preserve-only source slide 4", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 5, "sourceSlide": 5, "narrativeRole": "preserve-only literature review slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 6, "sourceSlide": 6, "narrativeRole": "preserve-only data overview slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 7, "sourceSlide": 7, "narrativeRole": "preserve-only data split slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 8, "sourceSlide": 8, "narrativeRole": "preserve-only node-input slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 9, "sourceSlide": 9, "narrativeRole": "preserve-only ROI graph construction slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 10, "sourceSlide": 10, "narrativeRole": "preserve-only attention head slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 11, "sourceSlide": 11, "narrativeRole": "preserve-only GAT architecture slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 12, "sourceSlide": 12, "narrativeRole": "preserve-only result overview slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 13, "sourceSlide": 13, "narrativeRole": "preserve-only validation result slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 14, "sourceSlide": 14, "narrativeRole": "preserve-only training behaviour slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 15, "sourceSlide": 15, "narrativeRole": "preserve-only source slide 15", "reuseMode": "duplicate-slide", "editTargets": [] },
+    {
+      "outputSlide": 16,
+      "sourceSlide": 16,
+      "narrativeRole": "attention interpretability and clinical feasibility conclusion",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        { "sourceElementId": "sh/mpgj6t8j", "action": "rewrite", "description": "Conclusion title" },
+        { "sourceElementId": "sh/ps3y5knq", "action": "rewrite", "description": "Conclusion subtitle" },
+        { "sourceElementId": "sh/9kby1g7m", "action": "rewrite", "description": "Auditable model card" },
+        { "sourceElementId": "sh/ytkf2h8j", "action": "rewrite", "description": "Testable attention card" },
+        { "sourceElementId": "sh/zutgvm94", "action": "rewrite", "description": "Clinical boundary card" },
+        { "sourceElementId": "sh/ip4zel83", "action": "rewrite", "description": "Clinical validation pathway label" },
+        { "sourceElementId": "sh/3qdg7qpo", "action": "rewrite", "description": "External cohort gate" },
+        { "sourceElementId": "sh/fm1gzq5o", "action": "rewrite", "description": "Site harmonisation gate" },
+        { "sourceElementId": "sh/nqlg3a5k", "action": "rewrite", "description": "Calibration and subgroup gate" },
+        { "sourceElementId": "sh/1ojy10ne", "action": "rewrite", "description": "Clinical review gate" }
+      ]
+    },
+    { "outputSlide": 17, "sourceSlide": 17, "narrativeRole": "preserve-only Q and A slide", "reuseMode": "duplicate-slide", "editTargets": [] }
+  ],
+  "omittedSourceSlides": []
+}

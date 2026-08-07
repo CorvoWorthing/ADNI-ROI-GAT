@@ -1,0 +1,75 @@
+{
+  "outputSlides": [
+    { "outputSlide": 1, "sourceSlide": 1, "narrativeRole": "preserve-only title slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 2, "sourceSlide": 2, "narrativeRole": "preserve-only motivation slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 3, "sourceSlide": 3, "narrativeRole": "preserve-only graph motivation slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 4, "sourceSlide": 4, "narrativeRole": "preserve-only source slide 4", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 5, "sourceSlide": 5, "narrativeRole": "preserve-only dataset scan slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 6, "sourceSlide": 6, "narrativeRole": "preserve-only split slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 7, "sourceSlide": 7, "narrativeRole": "preserve-only divider slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 8, "sourceSlide": 8, "narrativeRole": "preserve-only node-input slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    {
+      "outputSlide": 9,
+      "sourceSlide": 8,
+      "narrativeRole": "fixed ROI graph edges and construction",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        { "sourceElementId": "sh/g72x4zyd", "action": "rewrite", "description": "Methods title" },
+        { "sourceElementId": "im/mt47qt0z", "action": "delete", "description": "Copied image slot replaced by an independently embedded ROI edge schematic" },
+        { "sourceElementId": "im/yp8rix47", "action": "delete", "description": "Copied image slot replaced by an independently embedded graph construction flow" },
+        { "action": "add", "newPrimitiveAllowed": true, "mustNotOverlapInherited": true, "zone": { "left": 42, "top": 112, "width": 700, "height": 394 }, "reason": "The copied source media is shared with the preserved data-input slide; this independent project figure occupies the deleted inherited image zone." },
+        { "action": "add", "newPrimitiveAllowed": true, "mustNotOverlapInherited": true, "zone": { "left": 842, "top": 112, "width": 178, "height": 375 }, "reason": "The copied source media is shared with the preserved data-input slide; this independent project figure occupies the deleted inherited image zone." },
+        { "sourceElementId": "sh/tkby9kzm", "action": "rewrite", "description": "First metric" },
+        { "sourceElementId": "sh/sjix0zy1", "action": "rewrite", "description": "First metric label" },
+        { "sourceElementId": "sh/id0fu50z", "action": "rewrite", "description": "Second metric" },
+        { "sourceElementId": "sh/o7ydoret", "action": "rewrite", "description": "Second metric label" },
+        { "sourceElementId": "sh/m5gvmhwn", "action": "rewrite", "description": "Third metric" },
+        { "sourceElementId": "sh/n6pwfmd8", "action": "rewrite", "description": "Third metric label" },
+        { "sourceElementId": "sh/0jydkreh", "action": "rewrite", "description": "Topology constraint statement" },
+        { "sourceElementId": "sh/1k7edwv2", "action": "rewrite", "description": "Train-only attention note" },
+        { "sourceElementId": "sh/kfixwbe1", "action": "rewrite", "description": "Footer page number" }
+      ]
+    },
+    {
+      "outputSlide": 10,
+      "sourceSlide": 2,
+      "narrativeRole": "single GAT attention head computation",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        { "sourceElementId": "sh/ozy1ofad", "action": "rewrite", "description": "Methods title" },
+        { "sourceElementId": "im/xwne10je", "action": "delete", "description": "Copied image slot replaced by an independently embedded single-head attention diagram" },
+        { "action": "add", "newPrimitiveAllowed": true, "mustNotOverlapInherited": true, "zone": { "left": 50, "top": 131, "width": 715, "height": 392 }, "reason": "The copied source media is shared with the preserved motivation slide and the second methods slide; this independent project figure occupies the deleted inherited image zone." },
+        { "sourceElementId": "sh/b29kza94", "action": "rewrite", "description": "Projection callout" },
+        { "sourceElementId": "sh/a10jqpsj", "action": "rewrite", "description": "Softmax callout" },
+        { "sourceElementId": "sh/x4r21kru", "action": "rewrite", "description": "Aggregation callout" },
+        { "sourceElementId": "sh/w3i1sfa9", "action": "rewrite", "description": "Source-neighbour label" },
+        { "sourceElementId": "sh/r65knqtk", "action": "rewrite", "description": "Direction label" },
+        { "sourceElementId": "sh/q5wjelsz", "action": "rewrite", "description": "Target-node label" },
+        { "sourceElementId": "sh/xk7qlczu", "action": "rewrite", "description": "Footer page number" }
+      ]
+    },
+    {
+      "outputSlide": 11,
+      "sourceSlide": 2,
+      "narrativeRole": "complete multi-head GAT architecture",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        { "sourceElementId": "sh/ozy1ofad", "action": "rewrite", "description": "Methods title" },
+        { "sourceElementId": "im/xwne10je", "action": "delete", "description": "Copied image slot replaced by an independently embedded complete model architecture diagram" },
+        { "action": "add", "newPrimitiveAllowed": true, "mustNotOverlapInherited": true, "zone": { "left": 40, "top": 132, "width": 735, "height": 368 }, "reason": "The copied source media is shared with the preserved motivation slide and the first methods slide; this independent project figure occupies the deleted inherited image zone." },
+        { "sourceElementId": "sh/b29kza94", "action": "rewrite", "description": "Layer callout" },
+        { "sourceElementId": "sh/a10jqpsj", "action": "rewrite", "description": "Attention-head callout" },
+        { "sourceElementId": "sh/x4r21kru", "action": "rewrite", "description": "Readout callout" },
+        { "sourceElementId": "sh/w3i1sfa9", "action": "rewrite", "description": "Input shape label" },
+        { "sourceElementId": "sh/r65knqtk", "action": "rewrite", "description": "Readout shape label" },
+        { "sourceElementId": "sh/q5wjelsz", "action": "rewrite", "description": "Output class label" },
+        { "sourceElementId": "sh/xk7qlczu", "action": "rewrite", "description": "Footer page number" }
+      ]
+    },
+    { "outputSlide": 12, "sourceSlide": 9, "narrativeRole": "preserve-only model overview slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 13, "sourceSlide": 10, "narrativeRole": "preserve-only source slide 10", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 14, "sourceSlide": 11, "narrativeRole": "preserve-only selection slide", "reuseMode": "duplicate-slide", "editTargets": [] },
+    { "outputSlide": 15, "sourceSlide": 12, "narrativeRole": "preserve-only closing slide", "reuseMode": "duplicate-slide", "editTargets": [] }
+  ],
+  "omittedSourceSlides": []
+}

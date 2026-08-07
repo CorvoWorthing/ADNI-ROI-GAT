@@ -1,0 +1,9 @@
+External claims used only on revised slide 16:
+- Jain S, Wallace BC. Attention is not Explanation. NAACL 2019. https://aclanthology.org/N19-1357/
+- Jin D, et al. Generalizable, Reproducible, and Neuroscientifically Interpretable Imaging Biomarkers for Alzheimer's Disease. Advanced Science, 2020. PMID: 32714766. https://pubmed.ncbi.nlm.nih.gov/32714766/
+- Wen J, et al. Convolutional neural networks for classification of Alzheimer's disease: Overview and reproducible evaluation. Medical Image Analysis, 2020. PMID: 32417716. https://pubmed.ncbi.nlm.nih.gov/32417716/
+- van der Voort SR, et al. Cross-cohort generalizability of deep and conventional machine learning for MRI-based diagnosis and prediction of Alzheimer's disease. NeuroImage: Clinical, 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8203808/
+
+Interpretation policy for the slide:
+- Attention weights are presented as model-derived, testable prioritisation signals over permitted ROI-to-ROI messages, not as causal evidence or a standalone medical explanation.
+- The deck claims only validation evidence from this project and positions future use as research decision support pending external, clinical, and prospective validation.

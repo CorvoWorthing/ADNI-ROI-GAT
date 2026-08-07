@@ -1,0 +1,518 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/hgzapcr6",
+    "id": "hgzapcr6",
+    "slide": 13,
+    "layoutId": "/ppt/slideLayouts/slideLayout1.xml",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "fontScheme": {
+      "name": "Office",
+      "majorFont": {
+        "latinTypeface": "Calibri Light",
+        "eastAsianTypeface": "Calibri Light",
+        "complexScriptTypeface": "Calibri Light"
+      },
+      "minorFont": {
+        "latinTypeface": "Calibri",
+        "eastAsianTypeface": "Calibri",
+        "complexScriptTypeface": "Calibri"
+      }
+    },
+    "typefaces": [
+      "Aptos",
+      "Calibri",
+      "Calibri Light"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "/ppt/slideLayouts/slideLayout1.xml",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "/ppt/slideMasters/slideMaster1.xml",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cnqh8fux",
+      "id": "20",
+      "name": "矩形 19",
+      "bbox": [
+        38,
+        28.02,
+        1119.94,
+        56
+      ],
+      "geometry": "rect",
+      "text": "Validation Results: GAT Leads the Matched Neural Comparison",
+      "textPreview": "Validation Results: GAT Leads the Matched Neural Comparison",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "tx1",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Validation Results: GAT Leads the Matched Neural Comparison"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Validation Results: GAT Leads the Matched Neural Comparison",
+          "resolvedTextStyle": {
+            "fontSize": 34,
+            "color": "#1F2937",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Validation Results: GAT Leads the Matched Neural Comparison",
+              "color": "#1F2937",
+              "bold": true
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q50nydsj",
+      "id": "2",
+      "name": "矩形 1",
+      "bbox": [
+        38,
+        88.01,
+        131.99,
+        6
+      ],
+      "geometry": "rect",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "tx1",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#FFD500",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6l4fu547",
+      "id": "17",
+      "name": "矩形 16",
+      "bbox": [
+        0,
+        647.98,
+        1279.93,
+        48
+      ],
+      "geometry": "rect",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "tx1",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#FFD500",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/294fqhsb",
+      "id": "21",
+      "name": "图片 39",
+      "bbox": [
+        1167.7,
+        651.98,
+        32.47,
+        38
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image.png",
+        "contentType": "image/png",
+        "byteLength": 64931
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image.png",
+        "contentType": "image/png",
+        "byteLength": 64931
+      }
+    },
+    {
+      "order": 5,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/pcvy1cr2",
+      "id": "22",
+      "name": "图片 14",
+      "bbox": [
+        38,
+        187,
+        764.87,
+        344.27
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image15.png",
+        "contentType": "image/png",
+        "byteLength": 40187
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image15.png",
+        "contentType": "image/png",
+        "byteLength": 40187
+      }
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bq9orito",
+      "id": "3",
+      "name": "文本框 2",
+      "bbox": [
+        38,
+        102.4,
+        833.67,
+        32.2
+      ],
+      "geometry": "rect",
+      "text": "Matched neural models use the same 94 × 56 input representation and validation protocol.",
+      "textPreview": "Matched neural models use the same 94 × 56 input representation and validation protocol.",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "tx1",
+        "alignment": "left",
+        "wrap": "square",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Matched neural models use the same 94 × 56 input representation and validation protocol."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Matched neural models use the same 94 × 56 input representation and validation protocol.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Matched neural models use the same 94 × 56 input representation and validation protocol.",
+              "fontSize": 18.67,
+              "typeface": "Aptos",
+              "color": "#667085"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/p4r6p8by",
+      "id": "5",
+      "name": "圆角矩形 4",
+      "bbox": [
+        871.67,
+        102.4,
+        352.4,
+        179.67
+      ],
+      "geometry": "roundRect",
+      "text": "GAT validation Macro-F1\n0.6355 ± 0.0046\nmean ± SD across seeds 1, 42, 2026\n",
+      "textPreview": "GAT validation Macro-F1 | 0.6355 ± 0.0046 | mean ± SD across seeds 1, 42, 2026 |",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "tx1",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 5,
+        "lines": [
+          {
+            "index": 1,
+            "text": "GAT validation Macro-F1"
+          },
+          {
+            "index": 2,
+            "text": "0.6355 ± 0.0046"
+          },
+          {
+            "index": 3,
+            "text": "mean ± SD across seeds 1, 42,"
+          },
+          {
+            "index": 4,
+            "text": "2026"
+          },
+          {
+            "index": 5,
+            "text": ""
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "GAT validation Macro-F1\n0.6355 ± 0.0046\nmean ± SD across seeds 1, 42, 2026",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#172A45",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "GAT validation Macro-F1\n",
+              "typeface": "Aptos",
+              "color": "#667085"
+            },
+            {
+              "index": 2,
+              "text": "0.6355 ± 0.0046\n",
+              "typeface": "Aptos",
+              "color": "#10233E"
+            },
+            {
+              "index": 3,
+              "text": "mean ± SD across seeds 1, 42, 2026",
+              "typeface": "Aptos",
+              "color": "#667085"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8DEE8",
+      "lineWidth": 1
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1076lobm",
+      "id": "9",
+      "name": "圆角矩形 8",
+      "bbox": [
+        871.67,
+        351.47,
+        352.33,
+        227.13
+      ],
+      "geometry": "roundRect",
+      "text": "What the result means\n• GAT achieves the highest matched-input validation Macro-F1.\n• The error bars report variability across random seeds, not a single best run.\n• The internal label “gat_baseline” is the selected standard GAT in this comparison.\n",
+      "textPreview": "What the result means | • GAT achieves the highest matched-input validation Macro-F1. | • The error bars report variability across random...",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "tx1",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 10,
+        "lines": [
+          {
+            "index": 1,
+            "text": "What the result means"
+          },
+          {
+            "index": 2,
+            "text": "• GAT achieves the highest"
+          },
+          {
+            "index": 3,
+            "text": "matched-input validation Macro-F1."
+          },
+          {
+            "index": 4,
+            "text": "• The error bars report variability"
+          },
+          {
+            "index": 5,
+            "text": "across random seeds, not a single"
+          },
+          {
+            "index": 6,
+            "text": "best run."
+          },
+          {
+            "index": 7,
+            "text": "• The internal label “gat_baseline” is"
+          },
+          {
+            "index": 8,
+            "text": "the selected standard GAT in this"
+          },
+          {
+            "index": 9,
+            "text": "comparison."
+          },
+          {
+            "index": 10,
+            "text": ""
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "What the result means\n• GAT achieves the highest matched-input validation Macro-F1.\n• The error bars report variability across random seeds, not a single best run.\n• The internal label “gat_baseline” is the selected standard GAT in this comparison.\n",
+          "runs": [
+            {
+              "index": 1,
+              "text": "What the result means\n",
+              "fontSize": 18,
+              "typeface": "Aptos",
+              "color": "#10233E",
+              "bold": true
+            },
+            {
+              "index": 2,
+              "text": "• GAT achieves the highest matched-input validation Macro-F1.\n• The error bars report variability across random seeds, not a single best run.\n• The internal label “gat_baseline” is the selected standard GAT in this comparison.\n",
+              "fontSize": 18,
+              "typeface": "Aptos",
+              "color": "#1E2A3A"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8DEE8",
+      "lineWidth": 1
+    }
+  ],
+  "composeRuns": []
+}
