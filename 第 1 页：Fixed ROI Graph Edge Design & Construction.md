@@ -1,3 +1,9 @@
+阿尔茨海默病的结构性 MRI 差异往往不是单一脑区的孤立变化，而可能分布在多个脑区；尤其 MCI 介于 CN 和 AD 之间，其 ROI 特征更容易重叠，因此分类最困难。若只把各脑区特征独立处理，可能忽略脑区间的关联信息。我们将每位受试者表示为固定的 ROI 图，在保留区域测量的同时建模脑区关系，并检验 GAT 的自适应邻居加权能否在相同输入与相同数据划分下改善阶段分类。
+
+
+
+Alzheimer’s disease stage classification is challenging because structural MRI differences may be subtle and distributed across multiple brain regions, especially for MCI. Treating ROI measurements as isolated features can miss informative relationships between regions. We therefore model each subject as a fixed ROI graph and test whether GAT’s adaptive neighbour weighting improves classification under the same input and evaluation setting.
+
 ### 第 1 页：Fixed ROI Graph: Edge Design & Construction
 
 中文：
@@ -68,6 +74,16 @@ MRI 是“磁共振成像”。你可以把它理解成一种不用开刀、也�
 
 ROI 是 “Region of Interest”，意思是“感兴趣区域”。在这里，它指一个具体的脑区。
 
+
+
+MRI stands for "Magnetic Resonance Imaging". You can think of it as a non-invasive and X-ray-free examination method: when a person lies inside the scanner, the machine uses a strong magnetic field and radio signals to create clear images of the inside of the body. 
+In this project, structural MRI was used. The focus was on observing the shape and structure of the brain, such as whether there were any changes in the volume and thickness of certain brain regions. Changes related to Alzheimer's disease often affect areas like the hippocampus and the entorhinal cortex. 
+ROI stands for "Region of Interest", which means "region of interest". Here, it refers to a specific brain area.
+
+
+
+
+
 通俗比喻：
 
 - MRI 像一张高分辨率的大脑照片。
@@ -78,6 +94,16 @@ ROI 是 “Region of Interest”，意思是“感兴趣区域”。在这里，
 你讲的时候可以这样说：
 
 > MRI 是一种无创的大脑成像技术，可以提供脑部结构图像。ROI 指我们在 MRI 中关注的具体脑区，例如海马和杏仁核。我们先用 FreeSurfer 把整张 MRI 划分成多个 ROI，并提取每个脑区的结构特征；模型最后学习的是这些脑区的特征和它们之间的关系。
+
+
+
+可以把它们理解为认知状态的一条连续谱：**CN → MCI → AD**，但这不是每个人都必然经历的固定路径。
+
+| 缩写    | 全称                      | 简单解释                                                     |
+| ------- | ------------------------- | ------------------------------------------------------------ |
+| **CN**  | Cognitively Normal        | 认知正常组：记忆、思考能力与日常生活功能没有明显临床损害。   |
+| **MCI** | Mild Cognitive Impairment | 轻度认知障碍：记忆或思考能力比同龄人更明显地下降，但通常仍能独立完成日常活动。它可能是 AD 的早期风险状态，但并非所有 MCI 都会发展为 AD。 [NIA: MCI](https://www.nia.nih.gov/health/memory-loss-and-forgetfulness/what-mild-cognitive-impairment) |
+| **AD**  | Alzheimer’s Disease       | 阿尔茨海默病：一种逐渐损害记忆和思维能力的脑部疾病，认知下降已明显影响日常生活。 |
 
 
 

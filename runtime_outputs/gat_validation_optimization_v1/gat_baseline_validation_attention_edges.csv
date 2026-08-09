@@ -1,0 +1,751 @@
+source_node,destination_node,mean_attention,source_roi,destination_roi
+0,1,0.22560844,Left Accumbens,Right Accumbens
+40,84,0.19673094,Left inferiorparietal,Left superiorparietal
+60,61,0.19670302,Left parahippocampal,Right parahippocampal
+0,18,0.1917483,Left Accumbens,Left Putamen
+0,0,0.19163609,Left Accumbens,Left Accumbens
+40,42,0.19096771,Left inferiorparietal,Left inferiortemporal
+40,24,0.1890308,Left inferiorparietal,Left bankssts
+24,25,0.18844415,Left bankssts,Right bankssts
+90,91,0.18568866,Left temporalpole,Right temporalpole
+76,62,0.18149449,Left precuneus,Left parsopercularis
+85,59,0.18062927,Right superiorparietal,Right paracentral
+84,84,0.1795261,Left superiorparietal,Left superiorparietal
+43,37,0.17946327,Right inferiortemporal,Right frontalpole
+30,31,0.1786708,Left choroid plexus,Right choroid plexus
+8,9,0.17829,Left Cerebellum White Matter,Right Cerebellum White Matter
+12,13,0.17802802,Left Inf Lat Vent,Right Inf Lat Vent
+56,0,0.17789806,Left middletemporal,Left Accumbens
+2,90,0.1774616,Left Amygdala,Left temporalpole
+60,60,0.1770685,Left parahippocampal,Left parahippocampal
+10,90,0.17705053,Left Hippocampus,Left temporalpole
+86,92,0.17693383,Left superiortemporal,Left transversetemporal
+88,92,0.17657667,Left supramarginal,Left transversetemporal
+68,69,0.17605835,Left pericalcarine,Right pericalcarine
+32,33,0.17562439,Left cuneus,Right cuneus
+64,65,0.17517103,Left parsorbitalis,Right parsorbitalis
+30,14,0.17503612,Left choroid plexus,Left Lateral Ventricle
+52,53,0.17495196,Left lingual,Right lingual
+48,32,0.17448124,Left lateraloccipital,Left cuneus
+92,93,0.1742193,Left transversetemporal,Right transversetemporal
+48,68,0.17408551,Left lateraloccipital,Left pericalcarine
+48,52,0.1740617,Left lateraloccipital,Left lingual
+12,14,0.17396216,Left Inf Lat Vent,Left Lateral Ventricle
+2,60,0.17395239,Left Amygdala,Left parahippocampal
+14,15,0.17384489,Left Lateral Ventricle,Right Lateral Ventricle
+62,63,0.1738016,Left parsopercularis,Right parsopercularis
+41,25,0.17379113,Right inferiorparietal,Right bankssts
+36,37,0.17367163,Left frontalpole,Right frontalpole
+26,27,0.1736096,Left caudalanteriorcingulate,Right caudalanteriorcingulate
+44,78,0.17331779,Left insula,Left rostralanteriorcingulate
+10,60,0.17323974,Left Hippocampus,Left parahippocampal
+30,30,0.17320226,Left choroid plexus,Left choroid plexus
+56,24,0.1731658,Left middletemporal,Left bankssts
+80,26,0.17314897,Left rostralmiddlefrontal,Left caudalanteriorcingulate
+30,12,0.1729063,Left choroid plexus,Left Inf Lat Vent
+82,72,0.1725386,Left superiorfrontal,Left posteriorcingulate
+78,79,0.17225584,Left rostralanteriorcingulate,Right rostralanteriorcingulate
+89,93,0.17211898,Right supramarginal,Right transversetemporal
+12,12,0.17200191,Left Inf Lat Vent,Left Inf Lat Vent
+12,30,0.17192373,Left Inf Lat Vent,Left choroid plexus
+80,78,0.17186198,Left rostralmiddlefrontal,Left rostralanteriorcingulate
+8,8,0.17140962,Left Cerebellum White Matter,Left Cerebellum White Matter
+24,24,0.17122091,Left bankssts,Left bankssts
+2,0,0.17104732,Left Amygdala,Left Accumbens
+2,42,0.17103699,Left Amygdala,Left inferiortemporal
+20,8,0.1709868,Left Thalamus Proper,Left Cerebellum White Matter
+42,42,0.17087916,Left inferiortemporal,Left inferiortemporal
+82,64,0.17079046,Left superiorfrontal,Left parsorbitalis
+1,1,0.17074406,Right Accumbens,Right Accumbens
+68,68,0.17054063,Left pericalcarine,Left pericalcarine
+45,79,0.17047717,Right insula,Right rostralanteriorcingulate
+44,64,0.17031391,Left insula,Left parsorbitalis
+68,32,0.1701647,Left pericalcarine,Left cuneus
+44,66,0.17007577,Left insula,Left parstriangularis
+58,59,0.1698978,Left paracentral,Right paracentral
+82,28,0.1697991,Left superiorfrontal,Left caudalmiddlefrontal
+80,72,0.16971357,Left rostralmiddlefrontal,Left posteriorcingulate
+25,25,0.16969523,Right bankssts,Right bankssts
+68,52,0.1696388,Left pericalcarine,Left lingual
+32,32,0.16928484,Left cuneus,Left cuneus
+10,0,0.1692402,Left Hippocampus,Left Accumbens
+56,42,0.16920479,Left middletemporal,Left inferiortemporal
+15,15,0.16919763,Right Lateral Ventricle,Right Lateral Ventricle
+74,28,0.16909531,Left precentral,Left caudalmiddlefrontal
+50,26,0.16908637,Left lateralorbitofrontal,Left caudalanteriorcingulate
+36,36,0.1690676,Left frontalpole,Left frontalpole
+28,28,0.16900618,Left caudalmiddlefrontal,Left caudalmiddlefrontal
+80,66,0.16885246,Left rostralmiddlefrontal,Left parstriangularis
+22,8,0.16881779,Left VentralDC,Left Cerebellum White Matter
+31,15,0.16869889,Right choroid plexus,Right Lateral Ventricle
+72,26,0.16869074,Left posteriorcingulate,Left caudalanteriorcingulate
+44,62,0.16862567,Left insula,Left parsopercularis
+32,52,0.16860846,Left cuneus,Left lingual
+73,27,0.16858603,Right posteriorcingulate,Right caudalanteriorcingulate
+80,28,0.16843647,Left rostralmiddlefrontal,Left caudalmiddlefrontal
+67,63,0.1683915,Right parstriangularis,Right parsopercularis
+34,90,0.1683422,Left entorhinal,Left temporalpole
+87,93,0.16834156,Right superiortemporal,Right transversetemporal
+80,64,0.16833353,Left rostralmiddlefrontal,Left parsorbitalis
+82,36,0.16831566,Left superiorfrontal,Left frontalpole
+90,90,0.16830789,Left temporalpole,Left temporalpole
+15,13,0.16828793,Right Lateral Ventricle,Right Inf Lat Vent
+13,15,0.16824168,Right Inf Lat Vent,Right Lateral Ventricle
+15,31,0.16817312,Right Lateral Ventricle,Right choroid plexus
+52,52,0.1680578,Left lingual,Left lingual
+44,36,0.16791466,Left insula,Left frontalpole
+67,65,0.16790524,Right parstriangularis,Right parsorbitalis
+32,68,0.16785862,Left cuneus,Left pericalcarine
+52,32,0.16785122,Left lingual,Left cuneus
+50,78,0.16777512,Left lateralorbitofrontal,Left rostralanteriorcingulate
+23,9,0.16774741,Right VentralDC,Right Cerebellum White Matter
+31,13,0.16772507,Right choroid plexus,Right Inf Lat Vent
+31,31,0.1675054,Right choroid plexus,Right choroid plexus
+26,26,0.16747868,Left caudalanteriorcingulate,Left caudalanteriorcingulate
+29,63,0.16741736,Right caudalmiddlefrontal,Right parsopercularis
+13,13,0.16736916,Right Inf Lat Vent,Right Inf Lat Vent
+9,9,0.16732173,Right Cerebellum White Matter,Right Cerebellum White Matter
+14,30,0.16725883,Left Lateral Ventricle,Left choroid plexus
+49,33,0.16724105,Right lateraloccipital,Right cuneus
+49,53,0.16722682,Right lateraloccipital,Right lingual
+66,66,0.16719726,Left parstriangularis,Left parstriangularis
+14,14,0.1671868,Left Lateral Ventricle,Left Lateral Ventricle
+13,31,0.16712174,Right Inf Lat Vent,Right choroid plexus
+49,69,0.16705868,Right lateraloccipital,Right pericalcarine
+81,27,0.166951,Right rostralmiddlefrontal,Right caudalanteriorcingulate
+81,79,0.16691548,Right rostralmiddlefrontal,Right rostralanteriorcingulate
+37,37,0.16690117,Right frontalpole,Right frontalpole
+14,12,0.16688803,Left Lateral Ventricle,Left Inf Lat Vent
+52,68,0.16682805,Left lingual,Left pericalcarine
+64,64,0.16679265,Left parsorbitalis,Left parsorbitalis
+72,72,0.16651075,Left posteriorcingulate,Left posteriorcingulate
+62,66,0.16637348,Left parsopercularis,Left parstriangularis
+6,8,0.16628774,Left Cerebellum Cortex,Left Cerebellum White Matter
+50,72,0.16613853,Left lateralorbitofrontal,Left posteriorcingulate
+26,78,0.16603796,Left caudalanteriorcingulate,Left rostralanteriorcingulate
+54,36,0.16601914,Left medialorbitofrontal,Left frontalpole
+65,65,0.16595483,Right parsorbitalis,Right parsorbitalis
+7,9,0.16586319,Right Cerebellum Cortex,Right Cerebellum White Matter
+80,36,0.1656824,Left rostralmiddlefrontal,Left frontalpole
+55,65,0.16568123,Right medialorbitofrontal,Right parsorbitalis
+92,92,0.16564225,Left transversetemporal,Left transversetemporal
+93,93,0.16550493,Right transversetemporal,Right transversetemporal
+62,62,0.16538309,Left parsopercularis,Left parsopercularis
+11,91,0.16533795,Right Hippocampus,Right temporalpole
+69,53,0.16524102,Right pericalcarine,Right lingual
+69,33,0.16522877,Right pericalcarine,Right cuneus
+50,66,0.16520683,Left lateralorbitofrontal,Left parstriangularis
+66,62,0.16510625,Left parstriangularis,Left parsopercularis
+69,69,0.16510096,Right pericalcarine,Right pericalcarine
+78,78,0.16498923,Left rostralanteriorcingulate,Left rostralanteriorcingulate
+78,26,0.16498645,Left rostralanteriorcingulate,Left caudalanteriorcingulate
+16,8,0.16496995,Left Pallidum,Left Cerebellum White Matter
+59,59,0.16486432,Right paracentral,Right paracentral
+38,90,0.1648313,Left fusiform,Left temporalpole
+34,60,0.16481866,Left entorhinal,Left parahippocampal
+53,53,0.16453882,Right lingual,Right lingual
+50,64,0.16446146,Left lateralorbitofrontal,Left parsorbitalis
+33,33,0.16443044,Right cuneus,Right cuneus
+26,72,0.16443004,Left caudalanteriorcingulate,Left posteriorcingulate
+33,53,0.16442905,Right cuneus,Right lingual
+83,63,0.16439284,Right superiorfrontal,Right parsopercularis
+80,68,0.16434868,Left rostralmiddlefrontal,Left pericalcarine
+33,69,0.16425751,Right cuneus,Right pericalcarine
+53,33,0.16423018,Right lingual,Right cuneus
+53,69,0.16418721,Right lingual,Right pericalcarine
+81,65,0.16415747,Right rostralmiddlefrontal,Right parsorbitalis
+70,28,0.16400395,Left postcentral,Left caudalmiddlefrontal
+51,27,0.16399275,Right lateralorbitofrontal,Right caudalanteriorcingulate
+63,63,0.16379051,Right parsopercularis,Right parsopercularis
+51,79,0.16373166,Right lateralorbitofrontal,Right rostralanteriorcingulate
+43,91,0.16372663,Right inferiortemporal,Right temporalpole
+50,62,0.16364172,Left lateralorbitofrontal,Left parsopercularis
+47,53,0.16361237,Right isthmuscingulate,Right lingual
+4,12,0.1636095,Left Caudate,Left Inf Lat Vent
+75,59,0.16360363,Right precentral,Right paracentral
+84,85,0.16351348,Left superiorparietal,Right superiorparietal
+27,27,0.16349338,Right caudalanteriorcingulate,Right caudalanteriorcingulate
+4,30,0.16347657,Left Caudate,Left choroid plexus
+6,12,0.16345324,Left Cerebellum Cortex,Left Inf Lat Vent
+79,79,0.16342817,Right rostralanteriorcingulate,Right rostralanteriorcingulate
+79,27,0.16336724,Right rostralanteriorcingulate,Right caudalanteriorcingulate
+47,69,0.16333723,Right isthmuscingulate,Right pericalcarine
+47,33,0.1632452,Right isthmuscingulate,Right cuneus
+4,14,0.1632383,Left Caudate,Left Lateral Ventricle
+27,79,0.16319168,Right caudalanteriorcingulate,Right rostralanteriorcingulate
+6,30,0.16303489,Left Cerebellum Cortex,Left choroid plexus
+37,36,0.16300051,Right frontalpole,Left frontalpole
+25,24,0.16298297,Right bankssts,Left bankssts
+15,14,0.16291398,Right Lateral Ventricle,Left Lateral Ventricle
+82,92,0.16278385,Left superiorfrontal,Left transversetemporal
+3,91,0.16278288,Right Amygdala,Right temporalpole
+35,91,0.16266437,Right entorhinal,Right temporalpole
+7,15,0.16258354,Right Cerebellum Cortex,Right Lateral Ventricle
+39,61,0.16252548,Right fusiform,Right parahippocampal
+61,61,0.16241424,Right parahippocampal,Right parahippocampal
+38,60,0.16232683,Left fusiform,Left parahippocampal
+67,66,0.16229418,Right parstriangularis,Left parstriangularis
+51,63,0.16220617,Right lateralorbitofrontal,Right parsopercularis
+75,93,0.16216852,Right precentral,Right transversetemporal
+46,52,0.1619855,Left isthmuscingulate,Left lingual
+7,13,0.1617899,Right Cerebellum Cortex,Right Inf Lat Vent
+7,31,0.16168377,Right Cerebellum Cortex,Right choroid plexus
+71,59,0.16153416,Right postcentral,Right paracentral
+46,32,0.16149674,Left isthmuscingulate,Left cuneus
+74,92,0.16130018,Left precentral,Left transversetemporal
+13,12,0.161141,Right Inf Lat Vent,Left Inf Lat Vent
+51,65,0.16113022,Right lateralorbitofrontal,Right parsorbitalis
+31,30,0.16110373,Right choroid plexus,Left choroid plexus
+11,61,0.16097157,Right Hippocampus,Right parahippocampal
+55,37,0.16096069,Right medialorbitofrontal,Right frontalpole
+73,72,0.16066849,Right posteriorcingulate,Left posteriorcingulate
+85,84,0.16043136,Right superiorparietal,Left superiorparietal
+21,9,0.16041178,Right Thalamus Proper,Right Cerebellum White Matter
+17,9,0.16036588,Right Pallidum,Right Cerebellum White Matter
+38,48,0.160232,Left fusiform,Left lateraloccipital
+40,40,0.15981734,Left inferiorparietal,Left inferiorparietal
+91,91,0.15979947,Right temporalpole,Right temporalpole
+81,37,0.15970859,Right rostralmiddlefrontal,Right frontalpole
+29,28,0.159659,Right caudalmiddlefrontal,Left caudalmiddlefrontal
+88,84,0.15949358,Left supramarginal,Left superiorparietal
+83,59,0.15947078,Right superiorfrontal,Right paracentral
+65,64,0.15930797,Right parsorbitalis,Left parsorbitalis
+83,37,0.1592946,Right superiorfrontal,Right frontalpole
+3,61,0.15925348,Right Amygdala,Right parahippocampal
+35,61,0.15813218,Right entorhinal,Right parahippocampal
+89,25,0.15782563,Right supramarginal,Right bankssts
+58,14,0.15766263,Left paracentral,Left Lateral Ventricle
+53,52,0.15764774,Right lingual,Left lingual
+83,93,0.15764667,Right superiorfrontal,Right transversetemporal
+9,8,0.15752806,Right Cerebellum White Matter,Left Cerebellum White Matter
+40,41,0.15747134,Left inferiorparietal,Right inferiorparietal
+5,15,0.15743336,Right Caudate,Right Lateral Ventricle
+11,1,0.15725893,Right Hippocampus,Right Accumbens
+5,31,0.15684511,Right Caudate,Right choroid plexus
+5,13,0.1568,Right Caudate,Right Inf Lat Vent
+93,92,0.15676312,Right transversetemporal,Left transversetemporal
+33,32,0.15672128,Right cuneus,Left cuneus
+27,26,0.15660872,Right caudalanteriorcingulate,Left caudalanteriorcingulate
+57,25,0.15649436,Right middletemporal,Right bankssts
+3,1,0.15635227,Right Amygdala,Right Accumbens
+69,68,0.15633853,Right pericalcarine,Left pericalcarine
+79,78,0.15601791,Right rostralanteriorcingulate,Left rostralanteriorcingulate
+76,84,0.15590066,Left precuneus,Left superiorparietal
+63,62,0.15574884,Right parsopercularis,Left parsopercularis
+14,58,0.1551404,Left Lateral Ventricle,Left paracentral
+1,19,0.15440096,Right Accumbens,Right Putamen
+76,54,0.15426993,Left precuneus,Left medialorbitofrontal
+87,25,0.15374961,Right superiortemporal,Right bankssts
+88,24,0.15323909,Left supramarginal,Left bankssts
+38,42,0.15316361,Left fusiform,Left inferiortemporal
+41,85,0.15309055,Right inferiorparietal,Right superiorparietal
+48,49,0.15297893,Left lateraloccipital,Right lateraloccipital
+76,58,0.15249552,Left precuneus,Left paracentral
+39,49,0.15198386,Right fusiform,Right lateraloccipital
+16,17,0.15127848,Left Pallidum,Right Pallidum
+60,34,0.15127373,Left parahippocampal,Left entorhinal
+18,19,0.15040089,Left Putamen,Right Putamen
+86,24,0.1503604,Left superiortemporal,Left bankssts
+28,29,0.15017699,Left caudalmiddlefrontal,Right caudalmiddlefrontal
+57,73,0.15004598,Right middletemporal,Right posteriorcingulate
+1,0,0.14960392,Right Accumbens,Left Accumbens
+2,34,0.1493203,Left Amygdala,Left entorhinal
+10,34,0.14873755,Left Hippocampus,Left entorhinal
+66,67,0.14870833,Left parstriangularis,Right parstriangularis
+61,60,0.14859387,Right parahippocampal,Left parahippocampal
+87,73,0.14814787,Right superiortemporal,Right posteriorcingulate
+82,84,0.1479174,Left superiorfrontal,Left superiorparietal
+92,74,0.14748609,Left transversetemporal,Left precentral
+57,1,0.14714018,Right middletemporal,Right Accumbens
+8,16,0.14694703,Left Cerebellum White Matter,Left Pallidum
+20,16,0.14684878,Left Thalamus Proper,Left Pallidum
+8,22,0.14645383,Left Cerebellum White Matter,Left VentralDC
+76,48,0.1462428,Left precuneus,Left lateraloccipital
+20,22,0.14619572,Left Thalamus Proper,Left VentralDC
+72,73,0.14615917,Left posteriorcingulate,Right posteriorcingulate
+22,16,0.14594525,Left VentralDC,Left Pallidum
+84,40,0.14571658,Left superiorparietal,Left inferiorparietal
+23,17,0.14571339,Right VentralDC,Right Pallidum
+82,74,0.14550245,Left superiorfrontal,Left precentral
+9,17,0.14519571,Right Cerebellum White Matter,Right Pallidum
+28,74,0.14518537,Left caudalmiddlefrontal,Left precentral
+42,40,0.14490727,Left inferiortemporal,Left inferiorparietal
+22,22,0.14481126,Left VentralDC,Left VentralDC
+43,42,0.14474769,Right inferiortemporal,Left inferiortemporal
+48,48,0.14471978,Left lateraloccipital,Left lateraloccipital
+23,19,0.14467688,Right VentralDC,Right Putamen
+85,85,0.14450592,Right superiorparietal,Right superiorparietal
+75,29,0.14436518,Right precentral,Right caudalmiddlefrontal
+56,40,0.14418173,Left middletemporal,Left inferiorparietal
+36,54,0.1441127,Left frontalpole,Left medialorbitofrontal
+67,67,0.14404546,Right parstriangularis,Right parstriangularis
+91,90,0.14400648,Right temporalpole,Left temporalpole
+74,74,0.14399119,Left precentral,Left precentral
+82,54,0.1439477,Left superiorfrontal,Left medialorbitofrontal
+18,16,0.1439473,Left Putamen,Left Pallidum
+45,67,0.14380541,Right insula,Right parstriangularis
+18,22,0.14324588,Left Putamen,Left VentralDC
+4,16,0.14292714,Left Caudate,Left Pallidum
+19,1,0.14289619,Right Putamen,Right Accumbens
+41,40,0.14281504,Right inferiorparietal,Left inferiorparietal
+16,16,0.14279331,Left Pallidum,Left Pallidum
+6,22,0.14278878,Left Cerebellum Cortex,Left VentralDC
+29,29,0.14270146,Right caudalmiddlefrontal,Right caudalmiddlefrontal
+47,73,0.14250961,Right isthmuscingulate,Right posteriorcingulate
+34,34,0.14245163,Left entorhinal,Left entorhinal
+65,67,0.14240399,Right parsorbitalis,Right parstriangularis
+82,58,0.142376,Left superiorfrontal,Left paracentral
+54,54,0.14234073,Left medialorbitofrontal,Left medialorbitofrontal
+71,29,0.14227706,Right postcentral,Right caudalmiddlefrontal
+77,49,0.1422187,Right precuneus,Right lateraloccipital
+80,54,0.14190494,Left rostralmiddlefrontal,Left medialorbitofrontal
+34,35,0.14146695,Left entorhinal,Right entorhinal
+58,74,0.14133132,Left paracentral,Left precentral
+16,22,0.14124338,Left Pallidum,Left VentralDC
+24,40,0.14098765,Left bankssts,Left inferiorparietal
+74,58,0.14083397,Left precentral,Left paracentral
+81,29,0.14073353,Right rostralmiddlefrontal,Right caudalmiddlefrontal
+81,67,0.14069405,Right rostralmiddlefrontal,Right parstriangularis
+90,34,0.14067917,Left temporalpole,Left entorhinal
+18,0,0.14057441,Left Putamen,Left Accumbens
+83,67,0.1405189,Right superiorfrontal,Right parstriangularis
+73,73,0.14034133,Right posteriorcingulate,Right posteriorcingulate
+49,49,0.14025171,Right lateraloccipital,Right lateraloccipital
+83,29,0.14012422,Right superiorfrontal,Right caudalmiddlefrontal
+68,48,0.13994665,Left pericalcarine,Left lateraloccipital
+38,34,0.13991533,Left fusiform,Left entorhinal
+20,18,0.13988636,Left Thalamus Proper,Left Putamen
+24,88,0.13987918,Left bankssts,Left supramarginal
+63,67,0.13982382,Right parsopercularis,Right parstriangularis
+19,17,0.13981466,Right Putamen,Right Pallidum
+70,74,0.13969481,Left postcentral,Left precentral
+63,29,0.13962156,Right parsopercularis,Right caudalmiddlefrontal
+17,17,0.13957727,Right Pallidum,Right Pallidum
+21,17,0.13953285,Right Thalamus Proper,Right Pallidum
+84,88,0.13941489,Left superiorparietal,Left supramarginal
+89,85,0.1391526,Right supramarginal,Right superiorparietal
+5,17,0.13888766,Right Caudate,Right Pallidum
+50,54,0.13873729,Left lateralorbitofrontal,Left medialorbitofrontal
+32,48,0.13865174,Left cuneus,Left lateraloccipital
+22,18,0.13854952,Left VentralDC,Left Putamen
+58,58,0.13843097,Left paracentral,Left paracentral
+52,48,0.13824497,Left lingual,Left lateraloccipital
+19,19,0.13808869,Right Putamen,Right Putamen
+69,49,0.13804297,Right pericalcarine,Right lateraloccipital
+17,19,0.13776518,Right Pallidum,Right Putamen
+21,19,0.13762905,Right Thalamus Proper,Right Putamen
+33,49,0.1372808,Right cuneus,Right lateraloccipital
+53,49,0.13724305,Right lingual,Right lateraloccipital
+18,18,0.1371677,Left Putamen,Left Putamen
+5,19,0.1370384,Right Caudate,Right Putamen
+75,74,0.13680877,Right precentral,Left precentral
+51,73,0.13666528,Right lateralorbitofrontal,Right posteriorcingulate
+70,58,0.13638191,Left postcentral,Left paracentral
+27,73,0.1361308,Right caudalanteriorcingulate,Right posteriorcingulate
+77,85,0.1358938,Right precuneus,Right superiorparietal
+2,3,0.13533904,Left Amygdala,Right Amygdala
+4,18,0.13528387,Left Caudate,Left Putamen
+23,22,0.13526109,Right VentralDC,Left VentralDC
+55,54,0.13468674,Right medialorbitofrontal,Left medialorbitofrontal
+16,18,0.13464305,Left Pallidum,Left Putamen
+76,70,0.13459869,Left precuneus,Left postcentral
+59,58,0.13434121,Right paracentral,Left paracentral
+22,23,0.13309614,Left VentralDC,Right VentralDC
+76,46,0.13269378,Left precuneus,Left isthmuscingulate
+59,85,0.13238227,Right paracentral,Right superiorparietal
+49,48,0.13196205,Right lateraloccipital,Left lateraloccipital
+30,6,0.13194063,Left choroid plexus,Left Cerebellum Cortex
+42,43,0.1317775,Left inferiortemporal,Right inferiortemporal
+75,85,0.13146138,Right precentral,Right superiorparietal
+44,45,0.13108131,Left insula,Right insula
+89,71,0.1308611,Right supramarginal,Right postcentral
+57,45,0.13061206,Right middletemporal,Right insula
+17,16,0.1305912,Right Pallidum,Left Pallidum
+12,6,0.1305075,Left Inf Lat Vent,Left Cerebellum Cortex
+0,10,0.12975901,Left Accumbens,Left Hippocampus
+57,47,0.12960452,Right middletemporal,Right isthmuscingulate
+11,23,0.12918153,Right Hippocampus,Right VentralDC
+87,45,0.12896757,Right superiortemporal,Right insula
+41,41,0.12884279,Right inferiorparietal,Right inferiorparietal
+32,46,0.12808678,Left cuneus,Left isthmuscingulate
+77,71,0.1280495,Right precuneus,Right postcentral
+35,34,0.12762229,Right entorhinal,Left entorhinal
+77,47,0.12762217,Right precuneus,Right isthmuscingulate
+52,46,0.12755091,Left lingual,Left isthmuscingulate
+23,23,0.1274436,Right VentralDC,Right VentralDC
+8,6,0.12723221,Left Cerebellum White Matter,Left Cerebellum Cortex
+46,47,0.1272178,Left isthmuscingulate,Right isthmuscingulate
+20,6,0.12690395,Left Thalamus Proper,Left Cerebellum Cortex
+70,71,0.12677373,Left postcentral,Right postcentral
+82,70,0.12627153,Left superiorfrontal,Left postcentral
+22,6,0.12609799,Left VentralDC,Left Cerebellum Cortex
+28,70,0.12606929,Left caudalmiddlefrontal,Left postcentral
+74,70,0.12597576,Left precentral,Left postcentral
+9,23,0.12567854,Right Cerebellum White Matter,Right VentralDC
+25,41,0.12535502,Right bankssts,Right inferiorparietal
+82,46,0.12522829,Left superiorfrontal,Left isthmuscingulate
+61,35,0.124970265,Right parahippocampal,Right entorhinal
+59,71,0.12487301,Right paracentral,Right postcentral
+88,88,0.12474025,Left supramarginal,Left supramarginal
+7,23,0.1245965,Right Cerebellum Cortex,Right VentralDC
+38,39,0.12441992,Left fusiform,Right fusiform
+69,47,0.12412535,Right pericalcarine,Right isthmuscingulate
+67,45,0.12404929,Right parstriangularis,Right insula
+86,88,0.124027304,Left superiortemporal,Left supramarginal
+39,35,0.12398228,Right fusiform,Right entorhinal
+75,71,0.12392475,Right precentral,Right postcentral
+11,35,0.123874865,Right Hippocampus,Right entorhinal
+45,45,0.12380371,Right insula,Right insula
+80,46,0.12379128,Left rostralmiddlefrontal,Left isthmuscingulate
+6,6,0.12374855,Left Cerebellum Cortex,Left Cerebellum Cortex
+53,47,0.12364534,Right lingual,Right isthmuscingulate
+58,70,0.12363394,Left paracentral,Left postcentral
+33,47,0.12344158,Right cuneus,Right isthmuscingulate
+50,70,0.12328585,Left lateralorbitofrontal,Left postcentral
+47,47,0.12290921,Right isthmuscingulate,Right isthmuscingulate
+43,35,0.12281966,Right inferiortemporal,Right entorhinal
+29,71,0.12280398,Right caudalmiddlefrontal,Right postcentral
+19,18,0.12272121,Right Putamen,Left Putamen
+85,41,0.12249324,Right superiorparietal,Right inferiorparietal
+46,46,0.122409634,Left isthmuscingulate,Left isthmuscingulate
+41,39,0.12223403,Right inferiorparietal,Right fusiform
+71,71,0.12219681,Right postcentral,Right postcentral
+55,45,0.12218171,Right medialorbitofrontal,Right insula
+70,70,0.12205407,Left postcentral,Left postcentral
+56,38,0.121855706,Left middletemporal,Left fusiform
+35,35,0.121832155,Right entorhinal,Right entorhinal
+3,35,0.1215859,Right Amygdala,Right entorhinal
+76,40,0.12157436,Left precuneus,Left inferiorparietal
+10,20,0.12146693,Left Hippocampus,Left Thalamus Proper
+73,47,0.121434025,Right posteriorcingulate,Right isthmuscingulate
+76,88,0.12138124,Left precuneus,Left supramarginal
+42,38,0.12130084,Left inferiortemporal,Left fusiform
+50,46,0.12128047,Left lateralorbitofrontal,Left isthmuscingulate
+56,10,0.12081217,Left middletemporal,Left Hippocampus
+83,45,0.120695695,Right superiorfrontal,Right insula
+41,43,0.12064661,Right inferiorparietal,Right inferiortemporal
+83,71,0.12051712,Right superiorfrontal,Right postcentral
+19,23,0.120239146,Right Putamen,Right VentralDC
+10,11,0.12006861,Left Hippocampus,Right Hippocampus
+85,75,0.12006827,Right superiorparietal,Right precentral
+88,89,0.11993765,Left supramarginal,Right supramarginal
+21,23,0.11991772,Right Thalamus Proper,Right VentralDC
+17,23,0.11984684,Right Pallidum,Right VentralDC
+39,41,0.119661786,Right fusiform,Right inferiorparietal
+91,35,0.119467884,Right temporalpole,Right entorhinal
+89,88,0.11917111,Right supramarginal,Left supramarginal
+25,89,0.11899372,Right bankssts,Right supramarginal
+47,46,0.11895885,Right isthmuscingulate,Left isthmuscingulate
+79,45,0.11860866,Right rostralanteriorcingulate,Right insula
+1,3,0.11847692,Right Accumbens,Right Amygdala
+60,38,0.118406035,Left parahippocampal,Left fusiform
+43,41,0.11825596,Right inferiortemporal,Right inferiorparietal
+71,70,0.11811084,Right postcentral,Left postcentral
+30,4,0.117793344,Left choroid plexus,Left Caudate
+0,2,0.117446035,Left Accumbens,Left Amygdala
+50,6,0.11705888,Left lateralorbitofrontal,Left Cerebellum Cortex
+92,88,0.11659975,Left transversetemporal,Left supramarginal
+7,6,0.116510235,Right Cerebellum Cortex,Left Cerebellum Cortex
+4,5,0.11649717,Left Caudate,Right Caudate
+12,4,0.11642992,Left Inf Lat Vent,Left Caudate
+54,55,0.11640382,Left medialorbitofrontal,Right medialorbitofrontal
+77,55,0.11628146,Right precuneus,Right medialorbitofrontal
+15,5,0.1158622,Right Lateral Ventricle,Right Caudate
+31,5,0.11581502,Right choroid plexus,Right Caudate
+13,5,0.115316845,Right Inf Lat Vent,Right Caudate
+74,75,0.11510727,Left precentral,Right precentral
+57,41,0.11501534,Right middletemporal,Right inferiorparietal
+6,7,0.115014985,Left Cerebellum Cortex,Right Cerebellum Cortex
+85,89,0.11497166,Right superiorparietal,Right supramarginal
+60,10,0.11480537,Left parahippocampal,Left Hippocampus
+82,88,0.11478627,Left superiorfrontal,Left supramarginal
+15,7,0.11460013,Right Lateral Ventricle,Right Cerebellum Cortex
+31,7,0.11456923,Right choroid plexus,Right Cerebellum Cortex
+13,7,0.113990046,Right Inf Lat Vent,Right Cerebellum Cortex
+2,10,0.11369983,Left Amygdala,Left Hippocampus
+37,55,0.11322088,Right frontalpole,Right medialorbitofrontal
+20,4,0.11302454,Left Thalamus Proper,Left Caudate
+77,41,0.112904504,Right precuneus,Right inferiorparietal
+61,39,0.11282508,Right parahippocampal,Right fusiform
+14,4,0.11276677,Left Lateral Ventricle,Left Caudate
+10,10,0.11257743,Left Hippocampus,Left Hippocampus
+34,38,0.11224288,Left entorhinal,Left fusiform
+90,38,0.111713514,Left temporalpole,Left fusiform
+93,75,0.11162697,Right transversetemporal,Right precentral
+18,4,0.11146328,Left Putamen,Left Caudate
+23,7,0.111084834,Right VentralDC,Right Cerebellum Cortex
+21,75,0.11096585,Right Thalamus Proper,Right precentral
+45,55,0.1109104,Right insula,Right medialorbitofrontal
+39,39,0.110860944,Right fusiform,Right fusiform
+89,89,0.11075032,Right supramarginal,Right supramarginal
+9,7,0.11059831,Right Cerebellum White Matter,Right Cerebellum Cortex
+61,3,0.11054414,Right parahippocampal,Right Amygdala
+39,43,0.11031734,Right fusiform,Right inferiortemporal
+4,4,0.110269785,Left Caudate,Left Caudate
+16,4,0.11026588,Left Pallidum,Left Caudate
+35,39,0.11024375,Right entorhinal,Right fusiform
+59,75,0.11017395,Right paracentral,Right precentral
+35,43,0.10991572,Right entorhinal,Right inferiortemporal
+65,55,0.10985757,Right parsorbitalis,Right medialorbitofrontal
+7,7,0.1097137,Right Cerebellum Cortex,Right Cerebellum Cortex
+43,39,0.1096604,Right inferiortemporal,Right fusiform
+57,89,0.109649085,Right middletemporal,Right supramarginal
+55,55,0.10962462,Right medialorbitofrontal,Right medialorbitofrontal
+11,3,0.10958084,Right Hippocampus,Right Amygdala
+43,43,0.10940368,Right inferiortemporal,Right inferiortemporal
+75,75,0.10933571,Right precentral,Right precentral
+38,38,0.108999565,Left fusiform,Left fusiform
+3,3,0.10863435,Right Amygdala,Right Amygdala
+29,75,0.108605064,Right caudalmiddlefrontal,Right precentral
+0,56,0.10857828,Left Accumbens,Left middletemporal
+81,55,0.108536825,Right rostralmiddlefrontal,Right medialorbitofrontal
+83,55,0.10845644,Right superiorfrontal,Right medialorbitofrontal
+19,5,0.10825508,Right Putamen,Right Caudate
+40,56,0.10821927,Left inferiorparietal,Left middletemporal
+77,89,0.10815851,Right precuneus,Right supramarginal
+87,89,0.1079766,Right superiortemporal,Right supramarginal
+21,5,0.1079338,Right Thalamus Proper,Right Caudate
+17,5,0.10792414,Right Pallidum,Right Caudate
+71,75,0.10780324,Right postcentral,Right precentral
+91,43,0.10774668,Right temporalpole,Right inferiortemporal
+35,3,0.10752702,Right entorhinal,Right Amygdala
+80,4,0.107526354,Left rostralmiddlefrontal,Left Caudate
+34,10,0.10728961,Left entorhinal,Left Hippocampus
+5,5,0.10724803,Right Caudate,Right Caudate
+51,55,0.10670798,Right lateralorbitofrontal,Right medialorbitofrontal
+93,89,0.10656729,Right transversetemporal,Right supramarginal
+21,7,0.106565036,Right Thalamus Proper,Right Cerebellum Cortex
+83,75,0.106313676,Right superiorfrontal,Right precentral
+42,2,0.10592044,Left inferiortemporal,Left Amygdala
+90,10,0.10574302,Left temporalpole,Left Hippocampus
+91,3,0.10552803,Right temporalpole,Right Amygdala
+56,2,0.10539194,Left middletemporal,Left Amygdala
+1,11,0.10522608,Right Accumbens,Right Hippocampus
+83,5,0.10514767,Right superiorfrontal,Right Caudate
+57,39,0.10505596,Right middletemporal,Right fusiform
+50,51,0.104963616,Left lateralorbitofrontal,Right lateralorbitofrontal
+57,43,0.10490492,Right middletemporal,Right inferiortemporal
+56,86,0.104356796,Left middletemporal,Left superiortemporal
+2,86,0.104230404,Left Amygdala,Left superiortemporal
+39,38,0.10392571,Right fusiform,Left fusiform
+83,7,0.103863746,Right superiorfrontal,Right Cerebellum Cortex
+77,43,0.10362552,Right precuneus,Right inferiortemporal
+24,86,0.103400126,Left bankssts,Left superiortemporal
+57,3,0.10315094,Right middletemporal,Right Amygdala
+71,89,0.102995165,Right postcentral,Right supramarginal
+87,39,0.10298554,Right superiortemporal,Right fusiform
+60,2,0.10271482,Left parahippocampal,Left Amygdala
+86,38,0.10205223,Left superiortemporal,Left fusiform
+23,11,0.10180793,Right VentralDC,Right Hippocampus
+2,2,0.10178896,Left Amygdala,Left Amygdala
+49,39,0.101714395,Right lateraloccipital,Right fusiform
+37,43,0.10166195,Right frontalpole,Right inferiortemporal
+10,2,0.101333104,Left Hippocampus,Left Amygdala
+87,3,0.10121872,Right superiortemporal,Right Amygdala
+65,51,0.10103049,Right parsorbitalis,Right lateralorbitofrontal
+73,51,0.10094709,Right posteriorcingulate,Right lateralorbitofrontal
+41,77,0.10093973,Right inferiorparietal,Right precuneus
+55,51,0.10083885,Right medialorbitofrontal,Right lateralorbitofrontal
+20,20,0.1006577,Left Thalamus Proper,Left Thalamus Proper
+86,44,0.100655496,Left superiortemporal,Left insula
+8,20,0.10058633,Left Cerebellum White Matter,Left Thalamus Proper
+5,4,0.10046012,Right Caudate,Left Caudate
+22,20,0.0998527,Left VentralDC,Left Thalamus Proper
+81,51,0.099752106,Right rostralmiddlefrontal,Right lateralorbitofrontal
+83,51,0.09967878,Right superiorfrontal,Right lateralorbitofrontal
+48,38,0.09950354,Left lateraloccipital,Left fusiform
+61,11,0.09943465,Right parahippocampal,Right Hippocampus
+20,10,0.09940502,Left Thalamus Proper,Left Hippocampus
+63,51,0.0993254,Right parsopercularis,Right lateralorbitofrontal
+25,87,0.09900121,Right bankssts,Right superiortemporal
+6,20,0.09892847,Left Cerebellum Cortex,Left Thalamus Proper
+86,87,0.0986285,Left superiortemporal,Right superiortemporal
+11,11,0.09843833,Right Hippocampus,Right Hippocampus
+18,20,0.098106176,Left Putamen,Left Thalamus Proper
+51,51,0.09803835,Right lateralorbitofrontal,Right lateralorbitofrontal
+20,21,0.09803524,Left Thalamus Proper,Right Thalamus Proper
+27,51,0.09774157,Right caudalanteriorcingulate,Right lateralorbitofrontal
+3,11,0.09774064,Right Amygdala,Right Hippocampus
+79,51,0.09768373,Right rostralanteriorcingulate,Right lateralorbitofrontal
+82,20,0.09758879,Left superiorfrontal,Left Thalamus Proper
+4,20,0.097340524,Left Caudate,Left Thalamus Proper
+35,11,0.09722581,Right entorhinal,Right Hippocampus
+16,20,0.09697599,Left Pallidum,Left Thalamus Proper
+76,77,0.096973255,Left precuneus,Right precuneus
+34,2,0.09620188,Left entorhinal,Left Amygdala
+38,86,0.09607158,Left fusiform,Left superiortemporal
+11,10,0.09590847,Right Hippocampus,Left Hippocampus
+85,77,0.09577425,Right superiorparietal,Right precuneus
+90,2,0.09543244,Left temporalpole,Left Amygdala
+91,11,0.09487098,Right temporalpole,Right Hippocampus
+39,87,0.09468484,Right fusiform,Right superiortemporal
+11,21,0.094477445,Right Hippocampus,Right Thalamus Proper
+42,56,0.09409613,Left inferiortemporal,Left middletemporal
+57,11,0.09405744,Right middletemporal,Right Hippocampus
+10,56,0.09398262,Left Hippocampus,Left middletemporal
+23,21,0.093611844,Right VentralDC,Right Thalamus Proper
+3,87,0.093514904,Right Amygdala,Right superiortemporal
+43,77,0.09349272,Right inferiortemporal,Right precuneus
+56,56,0.09327842,Left middletemporal,Left middletemporal
+2,56,0.093235575,Left Amygdala,Left middletemporal
+9,21,0.09280301,Right Cerebellum White Matter,Right Thalamus Proper
+24,56,0.09263642,Left bankssts,Left middletemporal
+40,76,0.09248989,Left inferiorparietal,Left precuneus
+36,44,0.092240505,Left frontalpole,Left insula
+7,21,0.09222272,Right Cerebellum Cortex,Right Thalamus Proper
+44,44,0.091893695,Left insula,Left insula
+82,44,0.09188807,Left superiorfrontal,Left insula
+89,77,0.09177966,Right supramarginal,Right precuneus
+89,87,0.091730885,Right supramarginal,Right superiortemporal
+21,11,0.09112951,Right Thalamus Proper,Right Hippocampus
+88,86,0.09108342,Left supramarginal,Left superiortemporal
+80,44,0.09065969,Left rostralmiddlefrontal,Left insula
+57,87,0.09048648,Right middletemporal,Right superiortemporal
+66,44,0.089875944,Left parstriangularis,Left insula
+77,77,0.08979498,Right precuneus,Right precuneus
+64,44,0.089595295,Left parsorbitalis,Left insula
+62,44,0.08947448,Left parsopercularis,Left insula
+57,81,0.08913364,Right middletemporal,Right rostralmiddlefrontal
+87,87,0.08910849,Right superiortemporal,Right superiortemporal
+86,86,0.08906712,Left superiortemporal,Left superiortemporal
+19,21,0.08880916,Right Putamen,Right Thalamus Proper
+49,77,0.088783145,Right lateraloccipital,Right precuneus
+75,21,0.088749014,Right precentral,Right Thalamus Proper
+21,21,0.08871222,Right Thalamus Proper,Right Thalamus Proper
+17,21,0.08863633,Right Pallidum,Right Thalamus Proper
+50,44,0.08862492,Left lateralorbitofrontal,Left insula
+21,20,0.08849637,Right Thalamus Proper,Left Thalamus Proper
+5,21,0.088195994,Right Caudate,Right Thalamus Proper
+93,87,0.08814843,Right transversetemporal,Right superiortemporal
+80,81,0.088059604,Left rostralmiddlefrontal,Right rostralmiddlefrontal
+86,2,0.087795645,Left superiortemporal,Left Amygdala
+45,44,0.087738335,Right insula,Left insula
+78,44,0.087353565,Left rostralanteriorcingulate,Left insula
+47,77,0.08658663,Right isthmuscingulate,Right precuneus
+3,2,0.08597478,Right Amygdala,Left Amygdala
+45,87,0.085860744,Right insula,Right superiortemporal
+83,21,0.08574699,Right superiorfrontal,Right Thalamus Proper
+55,77,0.08572792,Right medialorbitofrontal,Right precuneus
+71,77,0.08564695,Right postcentral,Right precuneus
+37,81,0.08553314,Right frontalpole,Right rostralmiddlefrontal
+73,87,0.08497124,Right posteriorcingulate,Right superiortemporal
+38,56,0.08455902,Left fusiform,Left middletemporal
+83,77,0.084500775,Right superiorfrontal,Right precuneus
+56,76,0.083987996,Left middletemporal,Left precuneus
+83,87,0.08386426,Right superiorfrontal,Right superiortemporal
+67,81,0.083802335,Right parstriangularis,Right rostralmiddlefrontal
+92,86,0.08362944,Left transversetemporal,Left superiortemporal
+29,81,0.08346226,Right caudalmiddlefrontal,Right rostralmiddlefrontal
+84,76,0.08291638,Left superiorparietal,Left precuneus
+65,81,0.082847215,Right parsorbitalis,Right rostralmiddlefrontal
+87,86,0.0827759,Right superiortemporal,Left superiortemporal
+55,81,0.08259135,Right medialorbitofrontal,Right rostralmiddlefrontal
+44,86,0.08252554,Left insula,Left superiortemporal
+81,81,0.08187785,Right rostralmiddlefrontal,Right rostralmiddlefrontal
+83,81,0.08173406,Right superiorfrontal,Right rostralmiddlefrontal
+82,86,0.081543565,Left superiorfrontal,Left superiortemporal
+80,86,0.08131612,Left rostralmiddlefrontal,Left superiortemporal
+51,81,0.08041982,Right lateralorbitofrontal,Right rostralmiddlefrontal
+27,81,0.08027948,Right caudalanteriorcingulate,Right rostralmiddlefrontal
+79,81,0.080259174,Right rostralanteriorcingulate,Right rostralmiddlefrontal
+56,57,0.07952129,Left middletemporal,Right middletemporal
+86,56,0.07824478,Left superiortemporal,Left middletemporal
+76,56,0.07702601,Left precuneus,Left middletemporal
+57,56,0.07614346,Right middletemporal,Left middletemporal
+6,50,0.0737044,Left Cerebellum Cortex,Left lateralorbitofrontal
+88,76,0.07313885,Left supramarginal,Left precuneus
+41,57,0.07288216,Right inferiorparietal,Right middletemporal
+48,76,0.07132018,Left lateraloccipital,Left precuneus
+76,76,0.070846006,Left precuneus,Left precuneus
+25,57,0.070780344,Right bankssts,Right middletemporal
+1,57,0.07064953,Right Accumbens,Right middletemporal
+11,57,0.06868124,Right Hippocampus,Right middletemporal
+82,50,0.0682161,Left superiorfrontal,Left lateralorbitofrontal
+44,50,0.068125226,Left insula,Left lateralorbitofrontal
+39,57,0.06739364,Right fusiform,Right middletemporal
+3,57,0.06731649,Right Amygdala,Right middletemporal
+80,50,0.06726888,Left rostralmiddlefrontal,Left lateralorbitofrontal
+54,50,0.06722588,Left medialorbitofrontal,Left lateralorbitofrontal
+77,76,0.06697234,Right precuneus,Left precuneus
+66,50,0.066896036,Left parstriangularis,Left lateralorbitofrontal
+64,50,0.06659039,Left parsorbitalis,Left lateralorbitofrontal
+43,57,0.06654232,Right inferiortemporal,Right middletemporal
+46,50,0.0664931,Left isthmuscingulate,Left lateralorbitofrontal
+62,50,0.06642688,Left parsopercularis,Left lateralorbitofrontal
+82,76,0.06641156,Left superiorfrontal,Left precuneus
+80,76,0.066297315,Left rostralmiddlefrontal,Left precuneus
+54,76,0.066215195,Left medialorbitofrontal,Left precuneus
+70,50,0.06602524,Left postcentral,Left lateralorbitofrontal
+72,50,0.0658503,Left posteriorcingulate,Left lateralorbitofrontal
+50,50,0.06578616,Left lateralorbitofrontal,Left lateralorbitofrontal
+89,57,0.065532416,Right supramarginal,Right middletemporal
+62,76,0.06544685,Left parsopercularis,Left precuneus
+26,50,0.065325476,Left caudalanteriorcingulate,Left lateralorbitofrontal
+46,76,0.06508617,Left isthmuscingulate,Left precuneus
+58,76,0.06497268,Left paracentral,Left precuneus
+78,50,0.06468544,Left rostralanteriorcingulate,Left lateralorbitofrontal
+57,57,0.06459676,Right middletemporal,Right middletemporal
+70,76,0.06389855,Left postcentral,Left precuneus
+87,57,0.06345923,Right superiortemporal,Right middletemporal
+84,82,0.06174673,Left superiorparietal,Left superiorfrontal
+51,50,0.061380442,Right lateralorbitofrontal,Left lateralorbitofrontal
+47,57,0.061220232,Right isthmuscingulate,Right middletemporal
+45,57,0.061001014,Right insula,Right middletemporal
+86,80,0.060934976,Left superiortemporal,Left rostralmiddlefrontal
+73,57,0.0604222,Right posteriorcingulate,Right middletemporal
+81,57,0.060001146,Right rostralmiddlefrontal,Right middletemporal
+76,80,0.05995221,Left precuneus,Left rostralmiddlefrontal
+4,80,0.058338415,Left Caudate,Left rostralmiddlefrontal
+68,80,0.05787842,Left pericalcarine,Left rostralmiddlefrontal
+36,80,0.0560289,Left frontalpole,Left rostralmiddlefrontal
+7,83,0.055821422,Right Cerebellum Cortex,Right superiorfrontal
+44,80,0.055805564,Left insula,Left rostralmiddlefrontal
+28,80,0.055784706,Left caudalmiddlefrontal,Left rostralmiddlefrontal
+82,80,0.055698857,Left superiorfrontal,Left rostralmiddlefrontal
+82,83,0.055362727,Left superiorfrontal,Right superiorfrontal
+54,80,0.055052713,Left medialorbitofrontal,Left rostralmiddlefrontal
+80,80,0.055049952,Left rostralmiddlefrontal,Left rostralmiddlefrontal
+66,80,0.054732382,Left parstriangularis,Left rostralmiddlefrontal
+64,80,0.054457705,Left parsorbitalis,Left rostralmiddlefrontal
+77,83,0.054338902,Right precuneus,Right superiorfrontal
+46,80,0.054337814,Left isthmuscingulate,Left rostralmiddlefrontal
+88,82,0.05427533,Left supramarginal,Left superiorfrontal
+87,83,0.054235764,Right superiortemporal,Right superiorfrontal
+72,80,0.05393824,Left posteriorcingulate,Left rostralmiddlefrontal
+50,80,0.053784583,Left lateralorbitofrontal,Left rostralmiddlefrontal
+26,80,0.05357296,Left caudalanteriorcingulate,Left rostralmiddlefrontal
+93,83,0.05351224,Right transversetemporal,Right superiorfrontal
+86,82,0.05350216,Left superiortemporal,Left superiorfrontal
+37,83,0.053199705,Right frontalpole,Right superiorfrontal
+21,83,0.053125143,Right Thalamus Proper,Right superiorfrontal
+20,82,0.05310813,Left Thalamus Proper,Left superiorfrontal
+78,80,0.053088907,Left rostralanteriorcingulate,Left rostralmiddlefrontal
+5,83,0.05293033,Right Caudate,Right superiorfrontal
+59,83,0.05284609,Right paracentral,Right superiorfrontal
+76,82,0.05251374,Left precuneus,Left superiorfrontal
+75,83,0.052445605,Right precentral,Right superiorfrontal
+67,83,0.05216127,Right parstriangularis,Right superiorfrontal
+45,83,0.05208319,Right insula,Right superiorfrontal
+29,83,0.051854365,Right caudalmiddlefrontal,Right superiorfrontal
+71,83,0.05170371,Right postcentral,Right superiorfrontal
+81,80,0.051562656,Right rostralmiddlefrontal,Left rostralmiddlefrontal
+55,83,0.051517215,Right medialorbitofrontal,Right superiorfrontal
+81,83,0.05107272,Right rostralmiddlefrontal,Right superiorfrontal
+83,83,0.050840963,Right superiorfrontal,Right superiorfrontal
+63,83,0.0507308,Right parsopercularis,Right superiorfrontal
+51,83,0.050217807,Right lateralorbitofrontal,Right superiorfrontal
+92,82,0.050046083,Left transversetemporal,Left superiorfrontal
+36,82,0.049859308,Left frontalpole,Left superiorfrontal
+44,82,0.049435124,Left insula,Left superiorfrontal
+28,82,0.04903065,Left caudalmiddlefrontal,Left superiorfrontal
+74,82,0.048961002,Left precentral,Left superiorfrontal
+82,82,0.04885166,Left superiorfrontal,Left superiorfrontal
+54,82,0.048744973,Left medialorbitofrontal,Left superiorfrontal
+80,82,0.04859068,Left rostralmiddlefrontal,Left superiorfrontal
+64,82,0.048174776,Left parsorbitalis,Left superiorfrontal
+46,82,0.047991857,Left isthmuscingulate,Left superiorfrontal
+72,82,0.04791338,Left posteriorcingulate,Left superiorfrontal
+58,82,0.047759783,Left paracentral,Left superiorfrontal
+50,82,0.047548003,Left lateralorbitofrontal,Left superiorfrontal
+70,82,0.047026552,Left postcentral,Left superiorfrontal
+83,82,0.044920083,Right superiorfrontal,Left superiorfrontal

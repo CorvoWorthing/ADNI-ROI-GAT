@@ -1,0 +1,39 @@
+{"kind":"deck","id":"pr/oc0df3","name":"Deck"}
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster1.xml","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout1.xml","name":"Title Slide","type":"title"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout2.xml","name":"1_Two Content"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout3.xml","name":"base","placeholders":[{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout4.xml","name":"DEFAULT"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout5.xml","name":"1_Title Slide","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"text placeholder 2","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"dateTime","type":"dateTime"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"slide","id":"sl/y90nupkv","slide":1,"title":"Concept illustration — attention reflects model reliance, not medical causality.","textShapes":16}
+{"kind":"textbox","id":"sh/wn6dc7eh","slide":1,"name":"矩形 9","text":"Concept illustration — attention reflects model reliance, not medical causality.","textPreview":"Concept illustration — attention reflects model reliance, not medical causality.","textChars":80,"textLines":1,"bbox":[24.15,631.07,920,18]}
+{"kind":"shape","id":"sh/hofulsf2","slide":1,"name":"矩形 10","bbox":[0,660,1280,43.03]}
+{"kind":"shape","id":"sh/vmdcj2xw","slide":1,"name":"矩形 12","bbox":[1082,660,30,22]}
+{"kind":"textbox","id":"sh/ul4vaxgb","slide":1,"name":"Text 0","text":"Motivation: why model ROI relationships?","textPreview":"Motivation: why model ROI relationships?","textChars":40,"textLines":1,"bbox":[49.99,22.05,777.6,41.28]}
+{"kind":"shape","id":"sh/5sfepcfe","slide":1,"name":"Shape 1","bbox":[51.91,73.89,100.8,7.68]}
+{"kind":"textbox","id":"sh/3qxwn2x8","slide":1,"name":"Text 2","text":"MCI is subtle; relevant patterns may be distributed across regions.","textPreview":"MCI is subtle; relevant patterns may be distributed across regions.","textChars":67,"textLines":1,"bbox":[52.87,93.09,412.8,21.12]}
+{"kind":"textbox","id":"sh/e94v2hon","slide":1,"name":"Text 3","text":"Structural MRI\nROI measurements","textPreview":"Structural MRI | ROI measurements","textChars":31,"textLines":2,"bbox":[73.99,335.01,192,42.24]}
+{"kind":"shape","id":"sh/ozmd8r65","slide":1,"name":"Shape 4","bbox":[302.47,214.05,23.04,23.04]}
+{"kind":"shape","id":"sh/mx4v6hoz","slide":1,"name":"Shape 5","bbox":[349.51,182.37,147.84,34.56]}
+{"kind":"textbox","id":"sh/uxgjq907","slide":1,"name":"Text 6","text":"Distributed signals","textPreview":"Distributed signals","textChars":19,"textLines":1,"bbox":[341.83,191.01,167.04,17.28]}
+{"kind":"textbox","id":"sh/wzy1szid","slide":1,"name":"Text 7","text":"weak patterns\nacross regions","textPreview":"weak patterns | across regions","textChars":28,"textLines":2,"bbox":[336.07,233.25,178.56,30.72]}
+{"kind":"shape","id":"sh/i1gje90j","slide":1,"name":"Shape 8","bbox":[532.87,211.22,23.04,23.04]}
+{"kind":"textbox","id":"sh/y5wjip0z","slide":1,"name":"Text 9","text":"Fixed ROI graph\nfeatures + relationships","textPreview":"Fixed ROI graph | features + relationships","textChars":40,"textLines":2,"bbox":[445.51,331.17,278.4,42.24]}
+{"kind":"shape","id":"sh/z2xgf6to","slide":1,"name":"Shape 10","bbox":[902.27,81.63,273.6,34.56]}
+{"kind":"textbox","id":"sh/14fyhgbe","slide":1,"name":"Text 11","text":"Distributed patterns","textPreview":"Distributed patterns","textChars":20,"textLines":1,"bbox":[909.95,90.27,258.24,17.28]}
+{"kind":"textbox","id":"sh/nqxgjqtk","slide":1,"name":"Text 12","text":"Subtle variation can appear across several ROIs.","textPreview":"Subtle variation can appear across several ROIs.","textChars":48,"textLines":1,"bbox":[909.95,123.87,259.2,38.4]}
+{"kind":"shape","id":"sh/9sfylgbq","slide":1,"name":"Shape 13","bbox":[902.27,200.67,273.6,34.56]}
+{"kind":"textbox","id":"sh/buh0nqtg","slide":1,"name":"Text 14","text":"MCI is ambiguous","textPreview":"MCI is ambiguous","textChars":16,"textLines":1,"bbox":[909.95,209.31,258.24,17.28]}
+{"kind":"textbox","id":"sh/8zqx4vq9","slide":1,"name":"Text 15","text":"MCI may overlap with both CN and AD in ROI features.","textPreview":"MCI may overlap with both CN and AD in ROI features.","textChars":52,"textLines":1,"bbox":[909.95,242.91,259.2,38.4]}
+{"kind":"shape","id":"sh/6x8f2583","slide":1,"name":"Shape 16","bbox":[902.27,319.71,273.6,34.56]}
+{"kind":"textbox","id":"sh/kvqx0vqd","slide":1,"name":"Text 17","text":"Neighbour importance","textPreview":"Neighbour importance","textChars":20,"textLines":1,"bbox":[909.95,328.35,258.24,17.28]}
+{"kind":"textbox","id":"sh/yt8fyl87","slide":1,"name":"Text 18","text":"Independent ROI features can miss useful regional relationships.","textPreview":"Independent ROI features can miss useful regional relationships.","textChars":64,"textLines":1,"bbox":[909.95,361.95,259.2,38.4]}
+{"kind":"shape","id":"sh/wr6xwbq1","slide":1,"name":"Shape 19","bbox":[78.79,419.49,810.72,51.84]}
+{"kind":"textbox","id":"sh/dc7md8fe","slide":1,"name":"Text 20","text":"Key idea: Same 94 × 56 input; learn which neighbouring ROIs deserve more weight.","textPreview":"Key idea: Same 94 × 56 input; learn which neighbouring ROIs deserve more weight.","textChars":80,"textLines":1,"bbox":[88.87,430.53,800.64,25.92]}
+{"kind":"shape","id":"sh/ra54bix8","slide":1,"name":"Shape 21","bbox":[78.79,490.53,1099.2,128.64]}
+{"kind":"textbox","id":"sh/5onm98f2","slide":1,"name":"Text 23","text":"Signals may be weak and distributed, particularly for MCI. Treating ROIs independently can miss informative relationships.\n\nWe use a fixed 94-ROI graph to test adaptive neighbour weighting. Attention indicates model reliance—not medical causality.","textPreview":"Signals may be weak and distributed, particularly for MCI. Treating ROIs independently can miss informative relationships. |  | We use a ...","textChars":247,"textLines":3,"bbox":[102.01,504.93,1053.12,111.26]}
+{"kind":"textbox","id":"sh/3m547yxw","slide":1,"name":"文本框 65","text":"Presenter: Yihan Zhang   z5638786","textPreview":"Presenter: Yihan Zhang   z5638786","textChars":33,"textLines":1,"bbox":[24.15,666.97,276.36,29.08]}
+{"kind":"image","id":"im/14fi1wr6","slide":1,"name":"图片 27","bbox":[1211.4,662.52,32.48,38]}
+{"kind":"image","id":"im/6x4z2hsj","slide":1,"name":"Image 0","bbox":[73.99,135.33,192,184.32]}
+{"kind":"image","id":"im/ryd0vm9o","slide":1,"name":"Image 1","alt":"Conceptual brain network with distributed regional signals","prompt":"Conceptual illustration for distributed ROI patterns; not medical evidence.","bbox":[563.59,135.33,283.31,172.8]}
+{"kind":"notes","id":"nt/y90nupkv","slide":1,"text":"[Sources]\n- Reused source layout and structural MRI asset: COMP9444_GAT_Final_Presentation_with_Methods.pptx, slide 3.\n- B. Fischl, “FreeSurfer,” NeuroImage, 2012.\n- R. S. Desikan et al., “An automated labeling system…,” NeuroImage, 2006.\n- Conceptual network-brain illustration generated for this slide; explanatory visual only, not medical evidence.\n[/Sources]"}
